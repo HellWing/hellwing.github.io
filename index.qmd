@@ -161,7 +161,7 @@ Selected funded projects in numerical cosmology, gravity and the cosmic environm
 
 ### VErTIGO
 
-Galaxy velocity statistics and complementary tests of gravity.
+How the motion of galaxies and nonlinear clustering can constrain gravity, with complementary dynamical and statistical observables.
 :::
 
 ::: {.home-project}
@@ -169,7 +169,7 @@ Galaxy velocity statistics and complementary tests of gravity.
 
 ### LUSTRE
 
-Constrained Local-Universe simulations and alternative gravity models.
+Numerical experiments on the observed cosmic neighbourhood, using constrained simulations to test gravity and dark energy.
 :::
 
 ::: {.home-project}
@@ -177,11 +177,11 @@ Constrained Local-Universe simulations and alternative gravity models.
 
 ### COLAB
 
-Cosmic-web environments and dark matter.
+The role of the cosmic environment in the interplay between dark matter, baryons and galaxy formation.
 :::
 ::::
 
-[View the official NCN project record](https://projekty.ncn.gov.pl/en/?kierownik_id=192){.home-link}
+[Explore research projects](projects.qmd){.home-link} · [Official NCN project record](https://projekty.ncn.gov.pl/en/?kierownik_id=192)
 
 :::: {.home-lower}
 ::: {.home-detail}
@@ -189,9 +189,9 @@ Cosmic-web environments and dark matter.
 
 ## Computational Cosmology Group {#people}
 
-Our group at CFT PAN brings together numerical cosmology, theoretical modelling and analysis for galaxy surveys.
+Our group at CFT PAN combines large cosmological simulations with physical modelling and statistical analysis to understand dark matter, gravity and galaxy formation.
 
-[Institutional group page](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/) · [Supervision](supervision.qmd)
+[Research group and supervision](supervision.qmd) · [Institutional group page](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/)
 :::
 
 ::: {.home-detail}
@@ -201,7 +201,7 @@ Our group at CFT PAN brings together numerical cosmology, theoretical modelling 
 
 After research appointments in Durham and Portsmouth and a Marie Skłodowska-Curie Individual Fellowship, I established an independent research programme in Warsaw.
 
-[Academic CV](cv.qmd)
+[Academic profile](about.qmd) · [Academic CV](cv.qmd)
 :::
 
 ::: {.home-detail}
@@ -209,9 +209,9 @@ After research appointments in Durham and Portsmouth and a Marie Skłodowska-Cur
 
 ## Cosmology for everyone {#outreach}
 
-Public lectures, educational initiatives and science communication.
+I enjoy communicating the physics behind the cosmic web, dark matter and the evolution of the Universe, through public talks, interviews and education.
 
-[Watch the CosmoVerse Kraków talk on YouTube](https://www.youtube.com/watch?v=XQ7lCcKRS9U) · [News](news.qmd) · [Teaching](teaching.qmd)
+[Science outreach and recorded talks](outreach.qmd) · [News](news.qmd) · [Teaching](teaching.qmd)
 :::
 
 ::: {.home-detail}

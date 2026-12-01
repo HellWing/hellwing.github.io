@@ -1,0 +1,26 @@
+---
+title: "Science outreach"
+description: "Public talks, interviews and accessible explanations of cosmology."
+---
+
+Cosmology asks questions that are both scientifically demanding and immediately recognisable: how did the Universe acquire its structure, what is dark matter, and how can we use observations to test the laws of gravity? Numerical simulations are especially useful for communicating these ideas, because they turn mathematical predictions into evolving, visible structures.
+
+## Watch and listen
+
+### The cosmic web and computer simulations
+
+**To Bardziej Skomplikowane · 10 June 2026 · Polish**
+
+A conversation about the largest structures in the Universe, from the formation of the cosmic web to the numerical techniques used to study it. The discussion also covers the role of dark matter, the limitations of supercomputers and the emerging applications of machine learning in cosmology.
+
+[Watch the full conversation on YouTube](https://www.youtube.com/watch?v=2MqmDSssTVY)
+
+## Scientific talks
+
+[CosmoVerse Kraków — recorded talk](https://www.youtube.com/watch?v=XQ7lCcKRS9U)
+
+## Explore the science
+
+For a more technical introduction to the topics behind these discussions, the [Research page](research.qmd) connects the scientific questions to selected published studies. The [publications page](publications.qmd) provides the underlying literature.
+
+[Contact](contact.qmd) for invitations and enquiries about science communication.

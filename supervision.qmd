@@ -1,6 +1,30 @@
 ---
-title: Supervision
+title: "Research group and supervision"
+description: "Computational Cosmology Group at CFT PAN, research training and collaboration."
 ---
 
-PhD students, postdocs, and projects with short descriptions, outcomes, and links to theses or key papers.
+## Computational Cosmology Group
 
+The Computational Cosmology Group at the Center for Theoretical Physics of the Polish Academy of Sciences brings together cosmological simulations, physical modelling and the statistical interpretation of galaxy surveys. Our work spans the properties of dark matter and galaxy-scale structures, gravity and cosmic dynamics, and the role of the cosmic web.
+
+I lead the group, with Maciej Bilicki as co-leader. The institute maintains the [group profile and member directory](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/).
+
+## Research training
+
+Computational cosmology offers a way to connect fundamental questions in physics to concrete numerical experiments. Research projects in this area can involve designing simulations, developing numerical and statistical methods, analysing large data sets, and interpreting results in terms of physical models.
+
+Examples of research directions include:
+
+- Galaxy velocity statistics and cosmological tests of gravity.
+- Dark matter halo and subhalo populations.
+- The geometry and dynamics of the cosmic web.
+- Constrained simulations of the nearby Universe.
+- Cosmological inference and the interpretation of galaxy surveys.
+
+See the [Research page](research.qmd) for published examples and the [research projects](projects.qmd) for the funded programme.
+
+## Prospective students and collaborators
+
+For enquiries about research collaboration or supervision, please [contact me](contact.qmd). A short description of your scientific interests and research experience is a useful starting point. Formal opportunities and recruitment conditions are governed by the relevant institutional announcements.
+
+[Institutional group page](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/) · [Teaching](teaching.qmd) · [Publications](publications.qmd)

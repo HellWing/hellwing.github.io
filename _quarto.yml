@@ -21,15 +21,15 @@ website:
       - text: Research
         href: research.qmd
       - text: Projects
-        href: index.qmd#projects
+        href: projects.qmd
       - text: Publications
         href: publications.qmd
       - text: People
-        href: index.qmd#people
+        href: supervision.qmd
       - text: Profile
-        href: index.qmd#profile
+        href: about.qmd
       - text: Outreach
-        href: index.qmd#outreach
+        href: outreach.qmd
       - text: More
         menu:
           - text: Software
