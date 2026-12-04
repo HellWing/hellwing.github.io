@@ -1,13 +1,13 @@
 ---
 title: "Academic profile"
-description: "Wojciech A. Hellwing — computational cosmologist, research group leader and scientific career."
+description: "Wojciech A. Hellwing — Professor of Astronomy, computational cosmologist and research group leader at CFT PAN in Warsaw."
 ---
 
 ::: {.columns}
 ::: {.column width="72%"}
 ## Wojciech A. Hellwing
 
-I am a computational cosmologist and head of the Computational Cosmology Group at the Center for Theoretical Physics of the Polish Academy of Sciences (CFT PAN) in Warsaw.
+I am a Professor of Astronomy, a computational cosmologist, and head of the Computational Cosmology Group at the Center for Theoretical Physics of the Polish Academy of Sciences (CFT PAN) in Warsaw.
 
 My research is driven by a question at the intersection of fundamental physics and astrophysics: what can the distribution and motion of galaxies tell us about the dark components of the Universe and the laws of gravity? To address it, I combine large-scale numerical experiments with physical models and statistical methods. The aim is to connect predictions for nonlinear structure formation to quantities that can be measured in astronomical surveys.
 
@@ -44,7 +44,7 @@ A galaxy or halo is part of a larger dynamical system. In [Caught in the Cosmic 
 
 My research group brings together numerical cosmology, modelling and statistical analysis. Its scientific programme spans gravity, dark matter, galaxy formation and the interpretation of survey data. I have held principal-investigator roles in projects funded by Poland's National Science Centre (NCN), including SONATA BIS, BEETHOVEN and OPUS, and an individual fellowship supported by the European Commission.
 
-I served on the Executive Board of the Polish Astronomical Society from 2017 to 2021. Scientific training and communicating cosmology beyond the specialist community are also important parts of my academic activity.
+I served on the Executive Board of the Polish Astronomical Society from 2017 to 2021. In 2020 I initiated *Astronomia w Twoim domu*, the Society's series of online public lectures and discussions. My outreach also includes podcasts, television conversations and articles in *Delta*, *Urania* and *Academia*.
 
 [Research projects](projects.qmd) · [Group and supervision](supervision.qmd) · [Public outreach](outreach.qmd)
 

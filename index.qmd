@@ -1,7 +1,7 @@
 ---
 title: ""
-pagetitle: "Understanding the dark Universe"
-description: "Wojciech A. Hellwing studies gravity, dark matter and the cosmic web through numerical simulations, theoretical modelling and statistical methods."
+pagetitle: "Wojciech A. Hellwing — Professor of Astronomy"
+description: "Wojciech A. Hellwing, Professor of Astronomy and computational cosmologist at CFT PAN in Warsaw. Research on gravity, dark matter and the cosmic web."
 page-layout: full
 toc: false
 anchor-sections: false
@@ -16,22 +16,22 @@ include-after-body:
 :::: {.home-hero-copy}
 [Computational cosmology · Warsaw, Poland]{.home-kicker}
 
-# Understanding [the dark Universe]{.home-hero-title-line}
+# Wojciech A. Hellwing
 
-[I investigate the fundamental physics of the dark Universe through the formation, evolution and dynamics of cosmic structure — combining numerical simulations, theoretical modelling and statistical methods.]{.home-lead}
+[Professor of Astronomy]{.home-hero-subtitle}
+
+[I study what the distribution and motion of galaxies can tell us about gravity, dark matter and the evolution of the Universe. My research combines cosmological simulations, physical modelling and statistical methods to connect the dark Universe to what we can observe.]{.home-lead}
 
 ::: {.home-role}
-**Prof. Wojciech A. Hellwing**\
-Head of the Computational Cosmology Group\
+**Head of the Computational Cosmology Group**\
 {{< var affiliation >}}, Warsaw
 :::
 
 ::: {.home-actions}
-[Explore my research](#research){.home-button .home-button-primary} [Publications](publications.qmd){.home-button} [CV (PDF)](assets/W_Hellwing_CV.pdf){.home-button}
+[Explore my research](#research){.home-button .home-button-primary} [About me](about.qmd){.home-button} [Publications](publications.qmd){.home-button} [CV](cv.qmd){.home-button}
 :::
 ::::
 
-![Wojciech A. Hellwing · CFT PAN](assets/portrait.jpg){.home-portrait fig-alt="Portrait of Wojciech A. Hellwing" width="488" height="529" fetchpriority="high"}
 :::::
 ::::::
 
@@ -209,7 +209,7 @@ After research appointments in Durham and Portsmouth and a Marie Skłodowska-Cur
 
 ## Cosmology for everyone {#outreach}
 
-I enjoy communicating the physics behind the cosmic web, dark matter and the evolution of the Universe, through public talks, interviews and education.
+I initiated *Astronomia w Twoim domu* and share cosmology through public lectures, podcasts, television conversations and popular science articles.
 
 [Science outreach and recorded talks](outreach.qmd) · [News](news.qmd) · [Teaching](teaching.qmd)
 :::
@@ -219,7 +219,7 @@ I enjoy communicating the physics behind the cosmic web, dark matter and the evo
 
 ## Simulations, software & data {#resources}
 
-Numerical experiments and reproducible analysis tools underpin the research programme.
+Explore COWS for cosmic filaments, MIMIC for constrained initial conditions, Avcorr for higher-order clustering, and documented routes to simulation data and reproducible analyses.
 
 [Software](software.qmd) · [Data](data.qmd)
 :::

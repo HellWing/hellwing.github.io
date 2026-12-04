@@ -1,30 +1,71 @@
 ---
-title: "Research group and supervision"
-description: "Computational Cosmology Group at CFT PAN, research training and collaboration."
+title: "People and supervision"
+description: "The Computational Cosmology Group in Warsaw, doctoral research, and the work of former students and postdoctoral colleagues."
 ---
 
-## Computational Cosmology Group
+## Computational Cosmology Group {#group}
 
-The Computational Cosmology Group at the Center for Theoretical Physics of the Polish Academy of Sciences brings together cosmological simulations, physical modelling and the statistical interpretation of galaxy surveys. Our work spans the properties of dark matter and galaxy-scale structures, gravity and cosmic dynamics, and the role of the cosmic web.
+I lead the Computational Cosmology Group at the Center for Theoretical Physics of the Polish Academy of Sciences in Warsaw, with [Maciej Bilicki](https://www.cft.edu.pl/pracownik/mbilicki/) as co-leader. We bring together numerical simulations, physical modelling and astronomical surveys to investigate dark matter, gravity and the formation of cosmic structure.
 
-I lead the group, with Maciej Bilicki as co-leader. The institute maintains the [group profile and member directory](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/).
+The connection between theory and observations is central to this work. Simulations let us follow dark matter and galaxy motions in controlled numerical experiments; survey catalogues let us ask whether those predictions describe the observed Universe. Our research combines these approaches with statistical methods and machine learning.
 
-## Research training
+### Colleagues and researchers in Warsaw
 
-Computational cosmology offers a way to connect fundamental questions in physics to concrete numerical experiments. Research projects in this area can involve designing simulations, developing numerical and statistical methods, analysing large data sets, and interpreting results in terms of physical models.
+| Researcher | Role and research |
+|:--|:--|
+| [Maciej Bilicki](https://www.cft.edu.pl/pracownik/mbilicki/) | Group co-leader; observational cosmology, galaxy surveys and cosmological applications of photometric data. |
+| [Szymon Nakoneczny](https://www.cft.edu.pl/pracownik/dr-szymon-nakoneczny/) | Researcher in the group and the PACIS project; observational cosmology, machine learning, photometric redshifts and inference from large astronomical data sets. |
+| [Gursharanjit Kaur](https://www.cft.edu.pl/pracownik/gursharanjitk/) | Doctoral researcher; automated classification and target selection for the 4MOST WAVES survey. |
 
-Examples of research directions include:
+The institute also lists [Victoria Bryke](https://www.cft.edu.pl/en/pracownik/victoria-bryke/), [Jakub Marek](https://www.cft.edu.pl/en/pracownik/jakub-marek/) and [Jan Szypulski](https://www.cft.edu.pl/en/pracownik/jan-szypulski/) as interns associated with the group. Institutional roles and contact information are available in the [CFT personnel directory](https://www.cft.edu.pl/en/pracownicy/) and [group profile](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/).
 
-- Galaxy velocity statistics and cosmological tests of gravity.
-- Dark matter halo and subhalo populations.
-- The geometry and dynamics of the cosmic web.
-- Constrained simulations of the nearby Universe.
-- Cosmological inference and the interpretation of galaxy surveys.
+## Doctoral research {#doctoral-research}
 
-See the [Research page](research.qmd) for published examples and the [research projects](projects.qmd) for the funded programme.
+Doctoral projects connect a specific scientific question to the numerical and statistical tools needed to answer it. The theses below span tests of gravity, higher-order clustering statistics, photometric surveys and the influence of the cosmic web on dark matter substructure.
 
-## Prospective students and collaborators
+### Completed doctoral theses
 
-For enquiries about research collaboration or supervision, please [contact me](contact.qmd). A short description of your scientific interests and research experience is a useful starting point. Formal opportunities and recruitment conditions are governed by the relevant institutional announcements.
+I supervised these projects jointly with Maciej Bilicki. The linked institutional records provide the dissertations, abstracts and examination materials.
 
-[Institutional group page](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/) · [Teaching](teaching.qmd) · [Publications](publications.qmd)
+| Researcher | Year | Doctoral thesis |
+|:--|:--|:--|
+| **Suhani Gupta** | 2024 | [Linear and non-linear statistics of the cosmic density field in modified gravity cosmologies](https://www.cft.edu.pl/postepowania-doktorskie/suhani-gupta/) |
+| **Paweł Drozda** | 2025 | [Higher Order Statistics of the Large Scale Structure](https://www.cft.edu.pl/postepowania-doktorskie/pawel-drozda/) |
+| **Anjitha John William** | 2026 | [Photometric redshifts and clustering statistics of the large-scale structure](https://www.cft.edu.pl/postepowania-doktorskie/anjitha-john-william/) |
+| **Feven Markos Hunde** | 2026 | [The Role of the Cosmic Web in the Structural and Dynamical Evolution of Dark Matter Subhaloes](https://www.cft.edu.pl/postepowania-doktorskie/feven-markos-hunde/) |
+
+Feven's doctorate was awarded on 20 November 2026, as recorded in the [institute's announcement](https://pl.linkedin.com/posts/centrum-fizyki-teoretycznej-polskiej-akademii-nauk_20-listopada-2026-r-rada-naukowa-centrum-activity-7530558059677540352-aMT1). The institute maintains a [register of doctoral proceedings](https://www.cft.edu.pl/nauka/przewody-doktorskie/).
+
+### Joint supervision in Madrid
+
+I co-supervise **Edward Sebastian Olex** at Universidad Autónoma de Madrid with Alexander Knebe. His work concerns the theory and identification of the cosmic web, including the use of velocity-shear information to classify cosmological environments. See the [UAM doctoral register](https://projects.ift.uam-csic.es/master/astrophysics-doctoral-theses-ongoing/) and his [2026 research seminar at CFT](https://www.cft.edu.pl/en/nauka/seminaria/the-theory-for-the-cosmic-web/).
+
+### Earlier doctoral mentoring
+
+Before establishing the Warsaw group, I contributed to doctoral research at the University of Warsaw and Durham University through co-supervision and research tutoring. My [earlier CV](assets/W_Hellwing_CV.pdf) records the following roles:
+
+| Researcher | Institution | Contribution |
+|:--|:--|:--|
+| **Maciej Cytowski** | University of Warsaw | Doctoral co-supervision. |
+| **Bartosz Borucki** | University of Warsaw | Doctoral co-supervision. |
+| **Alexandre Barreira** | Durham University | Research tutoring during his doctorate. |
+| [Sownak Bose](https://sownakbose.github.io/) | Durham University | Research tutoring and doctoral co-supervision. |
+
+## Postdoctoral colleagues and alumni {#postdoctoral-alumni}
+
+Former postdoctoral colleagues have contributed to our work on cosmic structure, gravity and dark matter, and have continued their research at other institutions.
+
+| Researcher | Work in Warsaw and subsequent position |
+|:--|:--|
+| [Krishna Naidoo](https://krishnanaidoo.com/) | Postdoctoral Research Associate at CFT, **September 2020–February 2023**. His work includes constrained simulations, cosmic-web statistics and tests of gravity. He is now a Research Fellow at the University of Portsmouth. [Career record](https://krishnanaidoo.com/wp-content/uploads/2023/10/cv.pdf). |
+| [Oliver Newton](https://oliver-newton.com/) | Postdoctoral Fellow at CFT, **2022–2026**, working on the role of cosmic environment in structure formation and small-scale tests of dark matter. Now a Marie Skłodowska–Curie Fellow at the University of Surrey, leading the CWEBDWARFS project. [CV](https://oliver-newton.com/cv/). |
+| [Mariana Jaber](https://marianajbr.github.io/index.html) | Joined the group in **2021**, studying cosmic expansion, galaxy pairwise motions and the cosmic web. She subsequently established the PAIRS research programme and is now its Principal Investigator at the National Centre for Nuclear Research in Warsaw. |
+| [Jorge Enrique García-Farieta](https://ciencias.bogota.unal.edu.co/docente/jorge-enrique-garcia-farieta/) | Former CFT postdoctoral fellow, with research on redshift-space distortions and pairwise velocities in modified gravity. Now an Associate Professor at Universidad Nacional de Colombia. His [2022 IFIC visit announcement](https://webific.ific.uv.es/web/ca/content/dr-jorge-garcia-farieta-visits-ific-3rd-8th-july-2022) records his CFT postdoctoral affiliation. |
+
+## Working with us {#working-with-us}
+
+Research projects can involve designing simulations, developing numerical and statistical methods, analysing large data sets and interpreting the results in terms of physical models. Examples include galaxy velocity statistics, halo and subhalo populations, cosmic-web environments and constrained simulations of the nearby Universe.
+
+For enquiries about research collaboration, doctoral supervision or a student project, please [contact me](contact.qmd) with a short description of your scientific interests and experience. Formal opportunities and recruitment conditions are set out in the relevant institutional announcements.
+
+[Research](research.qmd) · [Funded projects](projects.qmd) · [Teaching](teaching.qmd) · [Publications](publications.qmd)

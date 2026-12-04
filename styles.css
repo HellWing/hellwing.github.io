@@ -203,7 +203,7 @@ footer.footer .nav-footer strong {
 
 .home-hero-layout {
   display: grid;
-  grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   gap: clamp(1.75rem, 5.5vw, 5rem);
   padding-block: clamp(3rem, 6vw, 5.25rem);
@@ -214,15 +214,19 @@ footer.footer .nav-footer strong {
 }
 
 .concept-home .home-hero h1 {
-  margin-block: 0.75rem 1.4rem;
+  margin-block: 0.75rem 0.6rem;
   color: white;
   font-size: clamp(2.6rem, 6vw, 5.25rem);
   line-height: 1;
   letter-spacing: -0.05em;
 }
 
-.home-hero-title-line {
+.home-hero-subtitle {
   display: block;
+  margin-bottom: 1.1rem;
+  color: var(--mint);
+  font-size: clamp(1.15rem, 2.3vw, 1.6rem);
+  line-height: 1.35;
 }
 
 .home-lead {

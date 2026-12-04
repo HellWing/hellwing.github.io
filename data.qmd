@@ -1,8 +1,62 @@
 ---
-title: Data
+title: Data and reproducibility
+description: "Simulation resources, public example data and reproducible analysis releases connected with my research and collaborations."
 ---
 
-- COLAVERSE sample grids and halo catalogs  
-- MG Millennium derived statistics  
-- Persistent identifiers and basic usage examples
+Research data range from compact measurements accompanying a paper to particle snapshots from large cosmological simulations. This page provides routes to documented releases, worked examples and the teams responsible for simulation access.
+
+## COCO and COLOR {#coco-color}
+
+The **Copernicus Complexio (COCO)** programme uses high-resolution simulations to study dark matter structure on the scales of galaxies and their satellites. COCO follows a selected region at high resolution, while **COLOR** provides the corresponding lower-resolution parent volume. Their shared initial phases allow structures to be compared between the two calculations. The programme also includes cold- and warm-dark-matter simulations.
+
+I led the [COCO introduction paper](https://doi.org/10.1093/mnras/stw214). The [Virgo Consortium project page](https://virgo.dur.ac.uk/2016/02/25/COCO/) provides the scientific overview, visualisations and a contact route for further information.
+
+**Access:** for a proposed analysis using COCO or COLOR, [contact me](contact.qmd) with the required simulation, redshifts, spatial region and data products. Halo and subhalo catalogues, merger trees, and particle data serve different purposes and have very different storage requirements; specifying the intended measurement helps identify the appropriate material and access arrangements.
+
+## Reproducible analysis supported by COLAB {#colab-release}
+
+### Globular clusters and controlled galaxy assembly histories
+
+Oliver Newton's public release accompanies a study of how galaxy assembly affects globular-cluster formation, evolution and destruction. The release contains reduced simulation data and Python scripts for reproducing the paper's figures. It includes galaxy and cluster histories, present-day cluster properties and the observational comparison data documented by the authors.
+
+This work was supported by **COLAB**, the NCN project I led (2020/39/B/ST9/03494). The release is authored and maintained by Oliver Newton; its [Zenodo record](https://doi.org/10.5281/zenodo.16644046) records the project support and the corresponding paper.
+
+- [Versioned archive, v1.0.0](https://doi.org/10.5281/zenodo.16644046)
+- [Repository and instructions](https://github.com/Musical-Neutron/gc-gmics)
+- [Reduced data directory](https://github.com/Musical-Neutron/gc-gmics/tree/main/data)
+- [Scientific paper](https://doi.org/10.1093/mnras/staf1226)
+
+**Getting started:** the README maps each input file to the figures it supports and explains installation and configuration. The repository provides individual figure scripts and a `run_all_scripts.py` entry point. Its licence is [GPL-3.0](https://github.com/Musical-Neutron/gc-gmics/blob/main/LICENSE); follow the release's instructions for citing the article, software and underlying observational sources.
+
+## Worked examples for analysis methods {#worked-examples}
+
+These examples introduce the data structures and measurements used by the [research software](software.qmd).
+
+| Method | Available material | What to start with |
+| --- | --- | --- |
+| **COWS** | A notebook demonstrating filament extraction from a V-web classification cube and visualising the resulting spines. | [Example notebook](https://github.com/SimonPfeifer/cows/blob/master/docs/example.ipynb) and [documentation](https://python-cows.readthedocs.io/en/latest/index.html). |
+| **Avcorr** | Example configurations and supporting files for angular catalogues, simulation boxes, multiple realisations and ellipsoidal counts. | [Examples directory](https://github.com/Pawel-96/Avcorr/tree/main/Examples) and the [input/output specification](https://github.com/Pawel-96/Avcorr/blob/main/README.md). |
+| **MIMIC** | Source and pipeline scripts for constructing constrained initial conditions from user-supplied velocity constraints and cosmological functions. | [Pipeline README](https://github.com/knaidoo29/MIMIC/blob/main/README.md) and [methods paper](https://doi.org/10.1103/PhysRevD.107.043533). |
+
+For comparisons with a published result, record the code version, cosmology, coordinate conventions and selection applied to the input catalogue. The linked documentation explains the expected formats; the associated papers provide the scientific assumptions behind each calculation.
+
+## Public simulation archives from the wider community {#public-archives}
+
+### EAGLE
+
+The **EAGLE** collaboration provides galaxy and halo properties, merger histories, images and particle snapshots through its [public data release](https://astro.dur.ac.uk/ICC/Eagle/database.php). These are resources maintained by the EAGLE team and the Virgo Consortium.
+
+The catalogue is a convenient starting point for measurements of galaxy masses, star formation, metallicities and evolution. Particle snapshots support analyses that require the spatially resolved simulation fields. Both forms of access use an account requested through [VirgoDB](https://virgodb.dur.ac.uk/).
+
+- [Catalogue release paper and query examples](https://doi.org/10.1016/j.ascom.2016.02.004)
+- [Particle-data manual, including units and Python examples](https://arxiv.org/abs/1706.09899)
+- [Python database interface](https://github.com/kyleaoman/eagleSqlTools)
+
+The release page links the current access routes and examples. Consult its documentation and acknowledgements when preparing an analysis or publication.
+
+### Further Virgo Consortium data
+
+The [Virgo data directory](https://virgo.dur.ac.uk/Page_Data/Data/) links the consortium's public archives, including EAGLE, Millennium and Auriga. Each project documents its own access conditions, available products and citation requirements.
+
+For questions about data underlying one of my papers, please [get in touch](contact.qmd), identifying the article and the quantities needed. This makes it possible to establish the relevant release, collaboration contact or data product.
 

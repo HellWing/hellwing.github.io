@@ -7,6 +7,8 @@ description: "Academic appointments, qualifications, research funding and profes
 
 This page provides an academic overview. For my research contributions and scientific programme, see the [academic profile](about.qmd) and [Research](research.qmd).
 
+**Professor of Astronomy.** My professorial title was awarded in the field of physical sciences, in the discipline of astronomy.
+
 ## Academic appointments
 
 | Period | Institution and position |
