@@ -10,3 +10,11 @@
 6. **Resources:** provide practical starting points and attribute software to its developers. Distinguish released data from material available through enquiry, and group resources from external archives. Remove unsupported placeholder links and blanket release claims.
 7. **Source handling:** public factual claims use first-party professional records, original publishers and methods papers. Private dossiers and unresolved personal information remain outside the repository. The public source register records decisions that affect interpretation.
 8. **Publication:** keep this increment in draft PR #4. Validation does not substitute for the owner's approval to merge substantial changes into production.
+
+## 5 December 2026 — current membership confirmed by the group leader
+
+- List Anjitha John William and Feven Markos Hunde as doctoral alumni following their confirmed departure.
+- Retain Szymon Nakoneczny and Gursharanjit Kaur in the shared group, explicitly crediting Maciej Bilicki's project leadership.
+- Present Victoria Bryke, Jan Szypulski and Jakub Marek as active members without inferring a new formal student or employment category.
+- Add Priyanka Jalan to current members as a principal investigator leading her own funded project following her return to CFT. Group membership and independent project leadership are compatible roles.
+- Treat this direct confirmation as the current membership authority where public directories conflict. Further grant details belong to the later project review.

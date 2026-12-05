@@ -9,15 +9,16 @@ I lead the Computational Cosmology Group at the Center for Theoretical Physics o
 
 The connection between theory and observations is central to this work. Simulations let us follow dark matter and galaxy motions in controlled numerical experiments; survey catalogues let us ask whether those predictions describe the observed Universe. Our research combines these approaches with statistical methods and machine learning.
 
-### Colleagues and researchers in Warsaw
+### Current group members in Warsaw {#colleagues-and-researchers-in-warsaw}
 
 | Researcher | Role and research |
 |:--|:--|
 | [Maciej Bilicki](https://www.cft.edu.pl/pracownik/mbilicki/) | Group co-leader; observational cosmology, galaxy surveys and cosmological applications of photometric data. |
-| [Szymon Nakoneczny](https://www.cft.edu.pl/pracownik/dr-szymon-nakoneczny/) | Researcher in the group and the PACIS project; observational cosmology, machine learning, photometric redshifts and inference from large astronomical data sets. |
-| [Gursharanjit Kaur](https://www.cft.edu.pl/pracownik/gursharanjitk/) | Doctoral researcher; automated classification and target selection for the 4MOST WAVES survey. |
+| [Szymon Nakoneczny](https://www.cft.edu.pl/pracownik/dr-szymon-nakoneczny/) | Researcher working on a project led by Maciej Bilicki within our shared group; observational cosmology, machine learning, photometric redshifts and inference from large astronomical data sets. |
+| [Gursharanjit Kaur](https://www.cft.edu.pl/pracownik/gursharanjitk/) | Doctoral researcher working on a project led by Maciej Bilicki within our shared group; automated classification and target selection for the 4MOST WAVES survey. |
+| [Priyanka Jalan](https://www.cft.edu.pl/en/pracownik/pjalan/) | Principal investigator leading her own funded project within the group; machine learning, photometric redshifts and the intergalactic medium. |
 
-The institute also lists [Victoria Bryke](https://www.cft.edu.pl/en/pracownik/victoria-bryke/), [Jakub Marek](https://www.cft.edu.pl/en/pracownik/jakub-marek/) and [Jan Szypulski](https://www.cft.edu.pl/en/pracownik/jan-szypulski/) as interns associated with the group. Institutional roles and contact information are available in the [CFT personnel directory](https://www.cft.edu.pl/en/pracownicy/) and [group profile](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/).
+[Victoria Bryke](https://www.cft.edu.pl/en/pracownik/victoria-bryke/), [Jakub Marek](https://www.cft.edu.pl/en/pracownik/jakub-marek/) and [Jan Szypulski](https://www.cft.edu.pl/en/pracownik/jan-szypulski/) are active members of the group. Institutional contact information is available in the [CFT personnel directory](https://www.cft.edu.pl/en/pracownicy/) and [group profile](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/).
 
 ## Doctoral research {#doctoral-research}
 
@@ -26,6 +27,8 @@ Doctoral projects connect a specific scientific question to the numerical and st
 ### Completed doctoral theses
 
 I supervised these projects jointly with Maciej Bilicki. The linked institutional records provide the dissertations, abstracts and examination materials.
+
+Anjitha John William and Feven Markos Hunde are now alumni of the group.
 
 | Researcher | Year | Doctoral thesis |
 |:--|:--|:--|

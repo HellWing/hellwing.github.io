@@ -5,7 +5,7 @@ Updated 5 December 2026. Development remains on `dev/04-editorial-and-visual-por
 | Increment | Deliverable | Status and next decision |
 | --- | --- | --- |
 | Academic identity and homepage | Name-led introduction, Professor of Astronomy, first-person research summary, portrait in the academic profile. | Implemented in draft; owner review of wording. |
-| People and supervision | Current researchers with individual sources, completed doctoral theses, earlier mentoring, former postdoctoral colleagues and destinations. | Implemented in draft; owner to reconcile current membership and any missing people. |
+| People and supervision | Current researchers with individual sources, completed doctoral theses, earlier mentoring, former postdoctoral colleagues and destinations. | Named membership and project roles confirmed by the owner on 5 December 2026; page remains in draft for editorial review. |
 | Outreach archive | Television, podcasts, public lectures, educational lessons and authored popular articles with original links. | Implemented in draft; extend as additional appearances are identified. |
 | Software and data | Actual repositories, methods papers, documentation, examples, licences and data access routes. | Implemented in draft; owner to identify any additional internal resources intended for public release. |
 | Scientific visual portfolio | Original simulation graphic or movie for the homepage and appropriate research sections, with explanatory captions and credits. | Select a small set from the local catalogue; prepare web-sized exports and accessible stills before integration. |

@@ -7,6 +7,7 @@
 - Expanded Outreach to 24 public archive entries, with two article translations paired with their originals and a professional conference talk listed separately.
 - Replaced Software and Data placeholders with documented repositories, examples, licences, methods papers, data releases and access routes.
 - Added a development roadmap and decision log and expanded the public source register.
+- Reconciled the named current members and alumni with the group leader's confirmation: Anjitha and Feven have left; Szymon and Gursharanjit work within the shared group on Maciej Bilicki's projects; Victoria, Jan and Jakub remain active; Priyanka returned to CFT as a current member leading her own funded project.
 
 ## Local verification
 
@@ -19,7 +20,7 @@
 
 ## Review still required
 
-- The current group roster needs the owner's reconciliation, especially employment after recent doctoral completions and changes not reflected in the institutional directories.
+- Named group membership and project roles were confirmed by the owner on 5 December 2026. Individual profile wording can be refined during the section-by-section review; no departure/return dates or details of Priyanka's grant have been inferred.
 - The existing downloadable CV is a historical document. Its older mentoring dates need a separate audit; this increment does not silently rewrite them.
 - The archive is not an exhaustive list of every media appearance. Some source records were verified through publisher metadata or indexed subtitles; video playback was not checked. The pre-existing CosmoVerse recording-to-programme match remains unverified.
 - No new original simulation images or movies were transferred from the local catalogue in this increment.
