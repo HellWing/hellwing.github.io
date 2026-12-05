@@ -18,3 +18,12 @@
 - Present Victoria Bryke, Jan Szypulski and Jakub Marek as active members without inferring a new formal student or employment category.
 - Add Priyanka Jalan to current members as a principal investigator leading her own funded project following her return to CFT. Group membership and independent project leadership are compatible roles.
 - Treat this direct confirmation as the current membership authority where public directories conflict. Further grant details belong to the later project review.
+
+## 5 December 2026 — Outreach section review
+
+- Lead with the actual outreach subjects and the documented initiation of *Astronomia w Twoim domu*. Keep the medium-based archive and existing section anchors.
+- Add Astronarium 193 using the owner's previously supplied recording and confirmation of participation, together with the broadcaster's programme record.
+- Add KCW 29, the CORDIS written interview and WP Tech expert commentary. Distinguish interview participation and quoted expertise from authorship; pair language versions and audio/video editions as single entries.
+- Keep programme-only event records identifiable as announcements. Use issue dates where an archive's update date is not its publication date.
+- Replace the unmatched CosmoVerse recording link with the verified programme; retain the candidate in the source register for later reconciliation.
+- Continue collecting the full outreach record. Which items receive prominence is an editorial choice for the owner, separate from inclusion in the archive.
