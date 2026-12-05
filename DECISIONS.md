@@ -27,3 +27,9 @@
 - Keep programme-only event records identifiable as announcements. Use issue dates where an archive's update date is not its publication date.
 - Replace the unmatched CosmoVerse recording link with the verified programme; retain the candidate in the source register for later reconciliation.
 - Continue collecting the full outreach record. Which items receive prominence is an editorial choice for the owner, separate from inclusion in the archive.
+
+## 5 December 2026 — content freeze and publication approved
+
+- The owner approved locking the recent updates and publishing them. Freeze the reviewed public content at `640f7f5`; release bookkeeping may update these project records without reopening the editorial scope.
+- Squash-merge PR #4 into `main` after successful validation of the final branch revision, then verify the Pages deployment and the live content.
+- Keep the remaining archive research, downloadable CV refresh, original scientific visuals, papers and project-presentation work on the roadmap for later increments. The existing visual-review limitation remains recorded; do not claim a browser check that has not been performed.

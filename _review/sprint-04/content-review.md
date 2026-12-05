@@ -18,7 +18,7 @@
 - Editorial and agent instruction Markdown files were not included in the generated site.
 - Bibliography sources, citation identifiers, existing assets and research-project descriptions are unchanged by this increment.
 
-## Review still required
+## Remaining work and verification limits
 
 - Named group membership and project roles were confirmed by the owner on 5 December 2026. Individual profile wording can be refined during the section-by-section review; no departure/return dates or details of Priyanka's grant have been inferred.
 - The existing downloadable CV is a historical document. Its older mentoring dates need a separate audit; this increment does not silently rewrite them.
@@ -26,4 +26,6 @@
 - No new original simulation images or movies were transferred from the local catalogue in this increment.
 - **Responsive visual QA remains incomplete.** The installed local Chromium wrapper had no browser executable; downloading the Playwright browser returned an unavailable-site response. The connected browser could not access the local preview. No desktop/mobile screenshot or visual regression success is claimed.
 
-The draft is prepared for section-by-section editorial review. Merge and production deployment require the owner's approval.
+## Release approval — 5 December 2026
+
+The owner approved locking the recent updates and publishing them. The public content at `640f7f5` is the approved release scope. Only release bookkeeping is added after that revision. The previously recorded verification limits and later editorial tasks remain visible above. PR #4 records the final validation, squash merge and Pages deployment evidence as those steps complete.
