@@ -1,11 +1,63 @@
 ---
-title: Software
+title: Research software
+description: "Public software for cosmic-web analysis, constrained cosmological initial conditions and higher-order clustering statistics, with documentation and scientific references."
 ---
 
-## Featured
-- **COWS**, Cosmic web filament finder with Python bindings and docs.  
-- **MIMIC**, Constrained realization pipeline for Local Universe reconstructions.  
-- **gridbuilder**, Fast particle to grid assignment and velocity divergence.
+Numerical methods connect the physical questions in my [research](research.qmd) to measurements from simulations and galaxy surveys. These public packages grew out of work with my collaborators. Each entry identifies the code's developer, the scientific method, and the practical starting points for using it.
 
-Each repo includes a README, examples, and a Zenodo DOI on release.
+## COWS: tracing individual cosmic filaments {#cows}
+
+**Developer: Simon Pfeifer · Python · BSD 3-Clause**
+
+COsmic Web Skeleton takes a cosmic-web classification, such as the velocity-shear V-web, and extracts the spines of individual filaments. It first reduces the filamentary structure to a skeleton and then separates that skeleton into distinct objects. The resulting catalogue makes it possible to measure filament lengths, geometry and density profiles.
+
+I co-authored the [COWS methods paper](https://doi.org/10.1093/mnras/stac1382) with Simon Pfeifer, Noam Libeskind, Yehuda Hoffman, Maciej Bilicki and Krishna Naidoo. The implementation and documentation are maintained in Simon's repository.
+
+- [Source code and installation](https://github.com/SimonPfeifer/cows)
+- [Documentation and API](https://python-cows.readthedocs.io/en/latest/index.html)
+- [Worked example notebook](https://github.com/SimonPfeifer/cows/blob/master/docs/example.ipynb)
+- [Licence and third-party acknowledgements](https://github.com/SimonPfeifer/cows/blob/master/LICENSE.txt)
+
+The package is distributed on PyPI as `pycows`. The worked example is a useful starting point for understanding the required classification grid and the filament catalogue returned by the code.
+
+## MIMIC: constrained initial conditions {#mimic}
+
+**Developer: Krishna Naidoo · Python, optional MPI · MIT**
+
+MIMIC builds Wiener-filter reconstructions and constrained cosmological initial conditions from peculiar-velocity measurements. The expansion history, power spectrum and growth functions are supplied by the user, allowing the same framework to be applied to different cosmological models.
+
+Our [constrained-simulation study](https://doi.org/10.1103/PhysRevD.107.043533) used this approach to model the local Universe in standard gravity and in the Hu–Sawicki $f(R)$ and normal-branch DGP models. Constraining the large-scale environment provides a way to compare gravity models within a recognisable local cosmic neighbourhood.
+
+- [Source code and installation](https://github.com/knaidoo29/MIMIC)
+- [Pipeline instructions](https://github.com/knaidoo29/MIMIC/blob/main/README.md)
+- [Scripts](https://github.com/knaidoo29/MIMIC/tree/main/scripts)
+- [Licence](https://github.com/knaidoo29/MIMIC/blob/main/LICENSE)
+
+The README explains installation from source and running the pipeline with a YAML parameter file. MPI support is provided through `mpi4py`; the code can also run without MPI.
+
+## Avcorr: higher-order clustering statistics {#avcorr}
+
+**Developer: Paweł Drozda · C++ and MPI · CC0 1.0**
+
+Avcorr measures area- and volume-averaged correlation functions and reduced cumulants from second to ninth order. It supports angular catalogues, spherical cells in simulation boxes, and ellipsoidal cells in boxes and three-dimensional lightcones. The ellipsoidal modes retain information about the direction and shape dependence of clustering in redshift space.
+
+The code accompanies our [anisotropic counts-in-cells study](https://doi.org/10.1103/71cc-223l), by Paweł Drozda, myself and Maciej Bilicki. It is intended for analyses that go beyond a two-point description of the galaxy distribution.
+
+- [Source code, requirements and input/output specification](https://github.com/Pawel-96/Avcorr)
+- [Examples for different catalogue geometries](https://github.com/Pawel-96/Avcorr/tree/main/Examples)
+- [Detailed instructions](https://github.com/Pawel-96/Avcorr/blob/main/Readme.pdf)
+- [Licence](https://github.com/Pawel-96/Avcorr/blob/main/LICENSE)
+
+The documented requirements include a C++17 compiler, MPI and the HDF5 C++ library. Examples cover both angular and Cartesian inputs; the README specifies the coordinate conventions and the statistical quantities written to the output files.
+
+## Numerical tools used by the wider collaboration
+
+Krishna Naidoo's [software collection](https://krishnanaidoo.com/software/) includes supporting numerical packages used in cosmological calculations:
+
+| Resource | Purpose | Starting point |
+| --- | --- | --- |
+| **FIESTA** | Estimate continuous fields from particles or other discrete points using particle assignment, smoothed-particle methods and Delaunay interpolation. | [Repository, installation and documentation links](https://github.com/knaidoo29/FIESTA) |
+| **SHIFT** | Fourier-transform infrastructure used by MIMIC, including parallel calculations. | [Repository, installation and documentation links](https://github.com/knaidoo29/SHIFT) |
+
+For reproducible examples, simulation access and associated data products, see [Data](data.qmd). When using a package in research, cite its methods paper and follow the licence and citation guidance in the upstream repository. Questions about a particular implementation are best directed to its issue tracker; questions about scientific applications are welcome through my [contact page](contact.qmd).
 

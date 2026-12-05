@@ -1,0 +1,135 @@
+---
+title: "Science outreach"
+description: "Wojciech A. Hellwing's public lectures, podcasts, television conversations and popular science articles on cosmology."
+---
+
+My outreach centres on dark matter, cosmic expansion and the structure of the Universe. I discuss these subjects in public lectures, interviews, articles and educational videos. In 2020 I initiated [Astronomia w Twoim domu](#astronomia-w-twoim-domu), the Polish Astronomical Society's online lecture and discussion series.
+
+Here you can find recordings, lecture programmes and written contributions. Most recordings are in Polish; the written section also includes material in English.
+
+## Start with the cosmic web {#watch-and-listen}
+
+### Największe struktury Wszechświata: kosmiczna sieć i symulacje
+
+**To Bardziej Skomplikowane, episode 55 · published 10 June 2026 · Polish**
+
+In this conversation with Michał Szyc, I discuss how the cosmic web develops and how we reconstruct its evolution with numerical simulations. We move from the physics of dark matter and the growth of structure to the practical limits of supercomputers, modelling galaxy formation and using machine learning in cosmology.
+
+[Watch the full conversation on YouTube](https://www.youtube.com/watch?v=2MqmDSssTVY)
+
+## Television {#television}
+
+### Cząstki ciemnej materii — Astronarium 193
+
+**Astronarium / TVP · 2026 · Polish**
+
+I take part in this episode on the physical nature of dark matter and the search for possible signals of its particles.
+
+[Watch on the Astronarium YouTube channel](https://www.youtube.com/watch?v=05rkiTnCVeg)
+
+### Stała Hubble'a — Astronarium 115
+
+**Astronarium / TVP · 2021 · Polish**
+
+I contribute to this episode about the expansion rate of the Universe and the difficulty of measuring it. The discussion connects the Hubble parameter to cosmic distances, the history of expansion and the problem of dark energy.
+
+[Watch on TVP VOD](https://vod.tvp.pl/programy,88/astronarium-odcinki,274255/odcinek-115,S01E115,483018) · [Watch on the Astronarium YouTube channel](https://www.youtube.com/watch?v=C1Qjs0-esJs)
+
+## Podcasts and conversations {#podcasts}
+
+### Klub Ciekawych Wszystkiego
+
+My conversations with **Hanna Maria Giza** range from the structure of our Galaxy and the interpretation of new observations to the wider questions that astronomy raises. Dates below are the publication dates given by the programme's publisher.
+
+| Published | Episode and recording | Conversation |
+|---|---|---|
+| 18 July 2026 | [**140 · Wielki Atraktor, czyli kosmiczny potwór**](https://patronite.pl/post/100969/140-kcw-wielki-atraktor-czyli-kosmiczny-potwor) | The Great Attractor, the motion of the Milky Way and what galaxy velocities reveal about nearby concentrations of matter. |
+| 6 January 2026 | [**124 · Czy Wszechświat jest Bogiem? Czy Bóg jest Wszechświatem?**](https://patronite.pl/post/92077/124-kcw-czy-wszechswiat-jest-bogiem-czy-bog-jest-wszechswiatem) | A discussion of science, philosophy and theology prompted by Jerzy Surdykowski's book *Bóg, człowiek, Wszechświat*, with the author and Adam Świeżyński. |
+| 19 November 2025 | [**121 · Kometa czy statek kosmiczny Obcych?**](https://www.spreaker.com/episode/121-kcw-kometa-czy-statek-kosmiczny-obcych--68646254) | A conversation about the interstellar object 3I/ATLAS and the questions surrounding its interpretation. |
+| 27 July 2024 | [**76 · Droga Mleczna — nasze miasto**](https://www.spreaker.com/episode/76-kcw-droga-mleczna-nasze-miasto--62590647) | A tour of the Milky Way and our place within it. |
+| 17 October 2023 | [**50 · Halo! Jest tam kto**](https://www.spreaker.com/episode/50-halo-jest-tam-kto--62590744) | The search for extraterrestrial life and the Fermi question, with planetary geologist Anna Łosiak and astrobiologist Tomasz Zajkowski. |
+| 13 May 2023 | [**40 · Jesteśmy dziećmi Wszechświata**](https://www.spreaker.com/episode/40-jestesmy-dziecmi-wszechswiata--62590693) | With Maciej Bilicki, I discuss early James Webb Space Telescope results and what observations of distant galaxies can tell us about their formation. |
+| 16 December 2022 | [**29 · Wielki Wybuch — czyli narodziny Wszechświata. A jeśli to nieprawda — to co wtedy...?**](https://www.spreaker.com/episode/wielki-wybuch-czyli-narodziny-wszechswiata-a-jesli-to-nieprawda-to-co-wtedy--62590688) | With Nikodem Popławski, I discuss the beginning of the Universe and alternatives to the standard cosmological picture. [Video edition](https://www.youtube.com/watch?v=x_zksbZDL5s), published 17 December 2022. |
+
+## Public lectures {#public-lectures}
+
+### Astronomia w Twoim domu
+
+**Astronomia w Twoim domu** combined public lectures with questions from the audience. The series was organised by the Polish Astronomical Society with support from *Astronarium* and *Urania*. The [PTA announcement](https://www.pta.edu.pl/prasa/pta2005) describes the initiative, and the [series archive](https://www.pta.edu.pl/astronomia-w-twoim-domu) collects the recordings.
+
+- **21 April 2020 — [Ciemność widzę, widzę ciemność! Czyli o ciemnej materii opowieść](https://www.youtube.com/watch?v=dDSTHVB_a_4).** A public introduction to dark matter and the evidence that motivates its place in cosmology.
+- **2 April 2020 — [Zagadka ciemnej energii i przyspieszonej ekspansji Wszechświata](https://www.youtube.com/watch?v=aEvhJXk9QUs).** The opening lecture of the series, on accelerated cosmic expansion and the physical questions behind dark energy.
+
+### Spotkania z astronomią
+
+**12 December 2022 — [Krótka historia ciemnej materii](https://www.youtube.com/watch?v=rab2SKBxcpw)**
+
+A lecture at the Nicolaus Copernicus Astronomical Center in Warsaw, tracing ideas about unseen matter from their historical roots to modern cosmological evidence. The [CAMK event archive](https://www.camk.edu.pl/pl/outreach/spotkania-z-astronomia/?year=2022) includes the abstract and recording.
+
+### Further lecture programmes {#programme-archives}
+
+Announcements and programmes for public lectures and educational meetings.
+
+| Date | Talk or event | Host and programme |
+|---|---|---|
+| 29 September 2024 | **Kosmologiczne wojny: Ciemna strona energii** | Warsaw Science Festival, CFT PAS. [Festival programme, event 382](https://festiwalnauki.edu.pl/2024/sites/default/files/zalaczniki/program_glowny_fn.pdf#page=53). |
+| 16 and 22 October 2021 | **Public cosmology evenings at Izerska Łąka** | Świeradów-Zdrój, alongside the IZERSKIE-DARK-COSMOLOGY workshop. The [host's announcement](https://stacjakultury.swieradowzdroj.pl/izerska_laka/zapraszamy-na-przygode-z-astronomia/) lists both evenings and their astronomy themes. |
+| 10 June 2021 | **Kosmiczne wojny — ciemna energia** | Inaugural lecture, 47th National Youth Astronomy Seminar (OMSA), Grudziądz. [Official programme](https://planetarium.grudziadz.pl/omsa/OMSA2021-program.pdf). |
+| 17 May 2010 | **Zaskakująca ciemna materia** | *Spotkania z astronomią*, CAMK, Warsaw. [CAMK programme archive](https://camk.edu.pl/pl/outreach/spotkania-z-astronomia/?month=5&year=2010). |
+
+## Short lessons {#learning}
+
+My contributions to **Khan Academy po polsku** include Polish narration and explanations for these short introductions to cosmology:
+
+- **[Wprowadzenie do kosmologii](https://www.youtube.com/watch?v=NLZrg9TmD40)** — an introduction to cosmology and the Big Bang; published 16 November 2021.
+- **[Ucieczka galaktyk](https://www.youtube.com/watch?v=s2bUazbULHk)** — galaxy recession and the observable Universe; published 13 January 2022.
+
+## Articles and written interviews {#articles}
+
+### Delta
+
+My articles in *Delta* explain the evidence and conceptual problems behind the dark Universe. The magazine's [author archive](https://deltami.edu.pl/autorzy/wojciech-hellwing/) collects the following pieces.
+
+- **[„Ciemność widzę, widzę ciemność!”, czyli o ciemnej materii słów kilka](https://deltami.edu.pl/2019/08/ciemnosc-widze-widze-ciemnosc-czyli-o-ciemnej-materii-slow-kilka/)** — *Delta* 8/2019, Polish. Observational evidence for dark matter and the challenge of identifying its physical nature.
+- **[Krótka historia ciemnej materii](https://deltami.edu.pl/2019/07/krotka-historia-ciemnej-materii/)** — *Delta* 7/2019, Polish. How the idea of unseen matter developed through observations of stars, galaxies and cosmic structure.
+- **[Zbyt wielkie, by zgasnąć, czyli kryzys w sferach niebieskich](https://deltami.edu.pl/2017/11/zbyt-wielkie-by-zgasnac-czyli-kryzys-w-sferach-niebieskich/)** — *Delta* 11/2017, Polish. The “too big to fail” problem: comparing the Milky Way's satellites with the dark matter structures predicted by simulations.
+- **[Czy kosmiczna zupa jest za słona?](https://deltami.edu.pl/2006/10/czy-kosmiczna-zupa-jest-za-slona/)** — *Delta* 10/2006, Polish. An introduction to accelerated expansion and competing descriptions of dark energy.
+
+### Urania — Postępy Astronomii
+
+**[Nieliniowy Wszechświat Romana](https://urania.edu.pl/urania/urania-nr-2-2018.html)** — *Urania* 2/2018, Polish.
+
+An article about Roman Juszkiewicz, his scientific legacy and his contribution to our understanding of the nonlinear Universe. [Read the issue in the publisher's PDF archive](https://www.urania.edu.pl/sites/default/files/archiwum/urania_2018_02.pdf).
+
+### Academia
+
+These articles appeared in the Polish Academy of Sciences' magazine in both Polish and English editions.
+
+- **[Co spada na głowę](https://journals.pan.pl/dlibra/publication/128736/edition/112318/content)** — *Academia* 4(52)/2017, pp. 38–41. Cosmic arrivals as sources of both hazards and scientific discoveries. English edition: **[What falls from the sky](https://journals.pan.pl/dlibra/publication/128908/edition/112476/content)**, *Academia* 4(56)/2017, pp. 38–41.
+- **[Pajęczyna utkana z ciemności](https://journals.pan.pl/dlibra/publication/145794/edition/127037/content)** — *Academia* 3(31)/2012, pp. 24–27. The cosmic web, the structure of the Universe and the role of dark matter. English edition: **[Web Spun out of Darkness](https://journals.pan.pl/dlibra/publication/145948/edition/127164/content)**, *Academia* 3(35)/2012, pp. 24–27.
+
+### Written interviews
+
+**[Dark energy vs. modified gravity: which one will prevail?](https://cordis.europa.eu/article/id/125642-dark-energy-vs-modified-gravity-which-one-will-prevail)** — European Commission CORDIS, also featured in *research\*eu* 85, August–September 2019.
+
+In this interview about the GalaxyDance project, I explain how galaxy motions and numerical simulations can test gravity on intergalactic scales. Available in English and in [Polish](https://cordis.europa.eu/article/id/125642-dark-energy-vs-modified-gravity-which-one-will-prevail/pl).
+
+### Expert commentary
+
+**Evidence for Earth's shape and the role of gravity** — WP Tech, 4 December 2017, Polish.
+
+I provided scientific commentary addressing flat-Earth claims for an article by Bolesław Breczko. [Read the article](https://tech.wp.pl/ziemia-jest-plaska-a-grawitacja-jest-duzo-slabsza-niz-sie-wydaje-rozmawiamy-ze-zwolennikami-teorii-o-plaskiej-ziemi,6194730503460481a).
+
+## For a research audience {#scientific-talks}
+
+**Breaking the cosmic degeneracies with non-standard probes — CosmoVerse@Kraków 2024**
+
+**9 July 2024 · Kraków**
+
+This conference presentation discusses peculiar velocities and clustering statistics as complementary cosmological probes. It is aimed at a research audience. The [official programme](https://indico.oa.uj.edu.pl/event/3/timetable/?print=1&view=standard_inline_minutes) provides the abstract and scheduled session, and the [conference archive](https://cosmoversetensions.eu/event/cosmoversekrakow/) gives the meeting context.
+
+## Invitations and further reading
+
+For interviews, public lectures and educational events on cosmology, dark matter, dark energy and numerical simulations, please [get in touch](contact.qmd).
+
+The [Research page](research.qmd) develops the scientific questions behind these discussions, with links to selected studies. My [research publications](publications.qmd) provide the technical literature.

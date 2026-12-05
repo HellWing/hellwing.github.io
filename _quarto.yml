@@ -9,7 +9,7 @@ project:
 website:
   title: "Wojciech A. Hellwing"
   site-url: "https://hellwing.github.io/"
-  description: "Cosmologist, CFT PAN. Cosmic Web, peculiar velocities, beyond-ΛCDM."
+  description: "Wojciech A. Hellwing, Professor of Astronomy and computational cosmologist at CFT PAN, Warsaw. Gravity, dark matter and the cosmic web."
   repo-url: https://github.com/HellWing/hellwing.github.io
   repo-actions: [edit, issue]
   favicon: assets/favicon.png
@@ -21,15 +21,15 @@ website:
       - text: Research
         href: research.qmd
       - text: Projects
-        href: index.qmd#projects
+        href: projects.qmd
       - text: Publications
         href: publications.qmd
       - text: People
-        href: index.qmd#people
+        href: supervision.qmd
       - text: Profile
-        href: index.qmd#profile
+        href: about.qmd
       - text: Outreach
-        href: index.qmd#outreach
+        href: outreach.qmd
       - text: More
         menu:
           - text: Software

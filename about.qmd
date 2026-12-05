@@ -1,5 +1,53 @@
 ---
-title: "About"
+title: "Academic profile"
+description: "Wojciech A. Hellwing — Professor of Astronomy, computational cosmologist and research group leader at CFT PAN in Warsaw."
 ---
 
-About this site
+::: {.columns}
+::: {.column width="72%"}
+## Wojciech A. Hellwing
+
+I am a Professor of Astronomy, a computational cosmologist, and head of the Computational Cosmology Group at the Center for Theoretical Physics of the Polish Academy of Sciences (CFT PAN) in Warsaw.
+
+My research is driven by a question at the intersection of fundamental physics and astrophysics: what can the distribution and motion of galaxies tell us about the dark components of the Universe and the laws of gravity? To address it, I combine large-scale numerical experiments with physical models and statistical methods. The aim is to connect predictions for nonlinear structure formation to quantities that can be measured in astronomical surveys.
+
+[Research programme](research.qmd) · [Publications](publications.qmd) · [Curriculum vitae](cv.qmd)
+:::
+::: {.column width="28%"}
+![Portrait of Wojciech A. Hellwing](assets/portrait.jpg){fig-alt="Portrait of Wojciech A. Hellwing" width="100%"}
+:::
+:::
+
+## Scientific career
+
+My training in cosmology began at the University of Zielona Góra and continued at the Nicolaus Copernicus Astronomical Center in Warsaw, under the supervision of Roman Juszkiewicz. After completing my doctorate in 2010, I joined the Institute for Computational Cosmology at Durham University, where my work on large cosmological simulations and the small-scale structure of dark matter developed alongside research on modified gravity.
+
+At the Institute of Cosmology and Gravitation in Portsmouth I continued to investigate gravity through the dynamics of cosmic structure. A Marie Skłodowska-Curie Individual Fellowship brought me back to Poland in 2017, with the GalaxyDance project on galaxy velocities and gravitational physics. Since 2019, I have led the development of an independent research programme in Warsaw.
+
+The trajectory from numerical studies of dark matter to cosmological observables is reflected in three connected strands of my work.
+
+## Selected scientific contributions
+
+### Dynamics as a test of gravity
+
+Galaxy motions provide a complementary perspective to the spatial distribution of matter. Our [2014 study of pairwise velocities](https://doi.org/10.1103/PhysRevLett.112.221102) demonstrated the sensitivity of velocity statistics to the gravity models investigated. Subsequent research has addressed nonlinear pairwise infall, tracer selection, redshift-space distortions and higher-order clustering. [Explore the gravity programme](research.qmd#novel-statistics).
+
+### Numerical experiments on dark matter
+
+The [Copernicus Complexio simulation programme](https://doi.org/10.1093/mnras/stw214) provides a high-resolution view of cosmic structure at galaxy and sub-galaxy scales. It has been used to investigate halo populations and the consequences of changing dark matter physics. [Explore simulations and galaxy formation](research.qmd#simulation-campaigns).
+
+### Environmental cosmology
+
+A galaxy or halo is part of a larger dynamical system. In [Caught in the Cosmic Web](https://doi.org/10.1103/PhysRevD.103.063517), we examined how halo properties depend on the surrounding web. Our later work includes physical definitions of web morphology and methods for extracting filaments. [Explore the cosmic web programme](research.qmd#cosmic-web).
+
+## Research leadership and academic service
+
+My research group brings together numerical cosmology, modelling and statistical analysis. Its scientific programme spans gravity, dark matter, galaxy formation and the interpretation of survey data. I have held principal-investigator roles in projects funded by Poland's National Science Centre (NCN), including SONATA BIS, BEETHOVEN and OPUS, and an individual fellowship supported by the European Commission.
+
+I served on the Executive Board of the Polish Astronomical Society from 2017 to 2021. In 2020 I initiated *Astronomia w Twoim domu*, the Society's series of online public lectures and discussions. My outreach also includes podcasts, television conversations and articles in *Delta*, *Urania* and *Academia*.
+
+[Research projects](projects.qmd) · [Group and supervision](supervision.qmd) · [Public outreach](outreach.qmd)
+
+## Academic records
+
+[Institutional profile](https://www.cft.edu.pl/pracownik/whellwing/) · [ORCID](https://orcid.org/0000-0003-4634-4442) · [NASA ADS](https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0003-4634-4442) · [CV](cv.qmd)

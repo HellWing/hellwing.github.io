@@ -16,6 +16,7 @@ REQUIRED_PAGES = (
     "index.html", "about.html", "contact.html", "cv.html", "data.html",
     "news.html", "posts/2025-09-26-site-refresh.html", "publications.html",
     "research.html", "software.html", "supervision.html", "teaching.html",
+    "projects.html", "outreach.html",
 )
 RESEARCH_FIGURES = (
     "assets/science/cows-v-web.png",

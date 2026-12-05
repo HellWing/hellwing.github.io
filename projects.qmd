@@ -1,0 +1,58 @@
+---
+title: "Research projects"
+description: "Selected competitive research grants and fellowships in computational cosmology."
+---
+
+A recurring objective of my funded research has been to turn the nonlinear structure of the Universe into a laboratory for fundamental physics. These projects combine complementary approaches: galaxy motions, constrained simulations of the nearby Universe, the physics of dark matter and the cosmic environments in which galaxies form.
+
+The projects below are selected from public award records. The descriptions explain their scientific objectives rather than claiming that every proposed objective was achieved.
+
+## COLAB — Cosmic Laboratory for Baryons and Dark Matter
+
+**NCN OPUS 20 · Principal investigator · 2021–2025**
+
+The cosmic web provides a framework for understanding the connection between dark matter and the visible galaxy population. The project investigates structure formation with particular attention to the physical environment of haloes and the interplay between dark matter and baryonic processes. This connects small-scale galaxy physics to large-scale cosmology.
+
+Related research: [Dark matter and galaxy formation](research.qmd#simulation-campaigns) and [environmental cosmology](research.qmd#cosmic-web).
+
+Grant 2020/39/B/ST9/03494 · [Official NCN record](https://projekty.ncn.gov.pl/en/index.php?projekt_id=502196).
+
+## LUSTRE — Local Universe Testing Gravity and Dark Energy
+
+**NCN BEETHOVEN 3 · Principal investigator (Polish award) · 2020–2024**
+
+The nearby Universe contains a particular configuration of galaxies, clusters, filaments and voids. Rather than simulate arbitrary realisations of the cosmological density field alone, constrained simulations allow numerical experiments that reproduce aspects of this observed environment. LUSTRE connects this approach with the question of whether gravity and dark energy can be tested using the structures and dynamics of our cosmic neighbourhood.
+
+Related work: [Naidoo et al. (2023), constrained simulations in modified gravity](https://doi.org/10.1103/PhysRevD.107.043533).
+
+Grant 2018/31/G/ST9/03388 · [Official NCN record](https://projekty.ncn.gov.pl/en/index.php?projekt_id=427932).
+
+## VErTIGO — Velocities Testing Gravity and Cosmology
+
+**NCN SONATA BIS 8 · Principal investigator · 2019–2025**
+
+The motion of galaxies reflects the gravitational evolution of cosmic structure. VErTIGO uses this dynamical information to develop tests of gravity and cosmology that complement conventional measurements of galaxy clustering. Nonlinear modelling, redshift-space distortions and the statistical properties of the density and velocity fields are central to this programme.
+
+Related work: [Jaber et al. (2024), nonlinear pairwise velocities](https://doi.org/10.1103/PhysRevD.109.123528) and [gravity research](research.qmd#novel-statistics).
+
+Grant 2018/30/E/ST9/00698 · [Official NCN record](https://projekty.ncn.gov.pl/en/?projekt_id=418767).
+
+## GalaxyDance — Marie Skłodowska-Curie Individual Fellowship
+
+**European Commission · Horizon 2020 · 2017–2019**
+
+GalaxyDance investigated how the velocity field of galaxies can distinguish general relativity from alternative theories. Its objectives included modelling peculiar velocities and redshift-space distortions, accounting for the influence of baryonic processes and comparing complementary dynamical observables. The fellowship marked my return to Poland and the development of an independent research programme at CFT PAN.
+
+Grant agreement 748525 · [European Commission CORDIS](https://cordis.europa.eu/project/id/748525).
+
+## Cosmic Web as a Probe of Dark Energy and Dark Matter
+
+**NCN SONATA 1 · Principal investigator**
+
+An earlier project examining the information encoded in the large-scale matter distribution, including the topology of cosmic structure, as a way to investigate the dark sector.
+
+Grant 2011/01/D/ST9/01960 · [Official NCN record](https://projekty.ncn.gov.pl/en/?projekt_id=146893).
+
+---
+
+[NCN principal-investigator record](https://projekty.ncn.gov.pl/en/?kierownik_id=192) · [Academic profile](about.qmd) · [Publications](publications.qmd)
