@@ -1,51 +1,78 @@
 ---
 title: "Curriculum vitae"
-description: "Academic appointments, qualifications, research funding and professional activities."
+description: "Wojciech A. Hellwing’s academic career, doctoral supervision and selected research funding."
+smooth-scroll: false
 ---
 
-[Download CV (PDF)](assets/W_Hellwing_CV.pdf){.btn .btn-primary .cv-download}
+::: {.cv-intro}
+[Public CV · 16 December 2026]{.cv-edition}
 
-This page provides an academic overview. For my research contributions and scientific programme, see the [academic profile](about.qmd) and [Research](research.qmd).
+[Wojciech A. Hellwing]{.cv-name}
 
-**Professor of Astronomy.** My professorial title was awarded in the field of physical sciences, in the discipline of astronomy.
+**Professor of Astronomy** · Head of the Computational Cosmology Group\
+{{< var affiliation >}} (CFT PAN), Warsaw
 
-## Academic appointments
+[{{< var email >}}](mailto:{{< var email >}}) · [ORCID {{< var orcid >}}](https://orcid.org/{{< var orcid >}}) · [Academic profile](about.qmd)
 
-| Period | Institution and position |
-|---|---|
-| Since 2019 | Computational Cosmology Group leader, Center for Theoretical Physics, Polish Academy of Sciences, Warsaw |
-| 2017–2019 | Assistant professor and Marie Skłodowska-Curie Fellow, CFT PAN |
-| 2015–2017 | Research fellow, Institute of Cosmology and Gravitation, University of Portsmouth, UK |
-| 2011–2015 | Research associate, Institute for Computational Cosmology, Durham University, UK |
+[Download CV (PDF)](assets/W_Hellwing_CV.pdf){.btn .btn-primary .cv-download download="W_Hellwing_CV.pdf"}
+:::
 
-## Education and qualifications
+In my [research](research.qmd), I use cosmological simulations to study how gravity drives galaxy motions and how a galaxy’s place in the cosmic web affects its formation and its dark matter halo.
+
+## Academic appointments and leadership {#academic-appointments}
+
+| Period | Role and institution |
+|:--|:--|
+| Since 2019 | **Head of the Computational Cosmology Group**, CFT PAN, Warsaw |
+| 2017–2019 | **Assistant Professor and Marie Skłodowska-Curie Fellow**, CFT PAN, Warsaw |
+| 2015–2017 | **Research Fellow**, Institute of Cosmology and Gravitation, University of Portsmouth, UK |
+| 2011–2015 | **Research Associate**, Institute for Computational Cosmology, Durham University, UK |
+
+## Education and qualifications {#education-and-qualifications}
 
 | Year | Qualification |
-|---|---|
-| 2019 | Habilitation, Nicolaus Copernicus Astronomical Center, Polish Academy of Sciences |
-| 2010 | PhD, Nicolaus Copernicus Astronomical Center, Polish Academy of Sciences; supervisor: Roman Juszkiewicz |
-| 2005 | Master's degree in physics, University of Zielona Góra |
+|:--|:--|
+| 2026 | **Professor of Astronomy**, [title awarded on 27 July 2026](https://eli.gov.pl/api/acts/MP/2026/914/text.pdf#page=2) |
+| 2019 | **Habilitation**, Nicolaus Copernicus Astronomical Center, Polish Academy of Sciences |
+| 2010 | **PhD in astronomy**, Nicolaus Copernicus Astronomical Center, Polish Academy of Sciences, supervised by Roman Juszkiewicz |
+| 2005 | **Master’s degree in physics**, University of Zielona Góra |
 
-## Selected competitive research funding
+## Supervision and academic service {#academic-activities}
 
-The following are selected awards and fellowships in the public funding records.
+Maciej Bilicki and I jointly supervised [four doctoral theses](supervision.qmd#completed-doctoral-theses) completed in Warsaw between 2024 and 2026. They cover tests of gravity, higher-order clustering, photometric redshifts and dark matter substructure in the cosmic web.
 
-| Programme | Project or fellowship |
-|---|---|
-| NCN OPUS 20 | COLAB |
-| NCN BEETHOVEN 3 | LUSTRE |
-| NCN SONATA BIS 8 | VErTIGO |
-| Horizon 2020 MSCA Individual Fellowship | GalaxyDance |
-| NCN SONATA 1 | Cosmic Web as a probe of Dark Energy and Dark Matter |
+I served on the [Executive Board](https://www.pta.edu.pl/zarzad/historia) of the Polish Astronomical Society from 2017 to 2021 and am a member of its [Audit Committee](https://www.pta.edu.pl/zarzad) for the 2025–2029 term. In 2020 I initiated the Society’s [*Astronomia w Twoim domu* lecture series](outreach.qmd).
 
-[Project descriptions and official grant records](projects.qmd).
+## Selected competitive research funding {#selected-competitive-research-funding}
 
-## Academic activities
+My [research projects](projects.qmd) include five awards from the National Science Centre, Poland (NCN), and a Marie Skłodowska-Curie Individual Fellowship from the European Commission.
 
-- Executive Board, Polish Astronomical Society (2017–2021).
-- Research group leadership, CFT PAN.
-- [Research supervision](supervision.qmd), scientific training and [public outreach](outreach.qmd).
+::: {.cv-awards}
+**[{{< var awards.lucid.name >}}](projects.qmd#lucid)** · {{< var awards.lucid.title >}}\
+{{< var awards.lucid.role >}} · {{< var awards.lucid.period >}}\
+{{< var awards.lucid.scheme >}} · [{{< var awards.lucid.number >}}]({{< var awards.lucid.record >}})
 
-## Publication and institutional records
+**[{{< var awards.colab.name >}}](projects.qmd#colab-cosmic-laboratory-for-baryons-and-dark-matter)** · {{< var awards.colab.title >}}\
+{{< var awards.colab.role >}} · {{< var awards.colab.period >}}\
+{{< var awards.colab.scheme >}} · [{{< var awards.colab.number >}}]({{< var awards.colab.record >}})
 
-[Full publication list](publications.qmd) · [ORCID](https://orcid.org/0000-0003-4634-4442) · [NASA ADS](https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0003-4634-4442) · [CFT PAN profile](https://www.cft.edu.pl/pracownik/whellwing/)
+**[{{< var awards.vertigo.name >}}](projects.qmd#vertigo-velocities-testing-gravity-and-cosmology)** · {{< var awards.vertigo.title >}}\
+{{< var awards.vertigo.role >}} · {{< var awards.vertigo.period >}}\
+{{< var awards.vertigo.scheme >}} · [{{< var awards.vertigo.number >}}]({{< var awards.vertigo.record >}})
+
+**[{{< var awards.lustre.name >}}](projects.qmd#lustre-local-universe-testing-gravity-and-dark-energy)** · {{< var awards.lustre.title >}}\
+{{< var awards.lustre.role >}} · {{< var awards.lustre.period >}}\
+{{< var awards.lustre.scheme >}} · [{{< var awards.lustre.number >}}]({{< var awards.lustre.record >}})
+
+**[{{< var awards.dance.name >}}](projects.qmd#galaxydance-marie-skłodowska-curie-individual-fellowship)** · {{< var awards.dance.title >}}\
+{{< var awards.dance.role >}} · {{< var awards.dance.period >}}\
+{{< var awards.dance.scheme >}} · [{{< var awards.dance.number >}}]({{< var awards.dance.record >}})
+
+**[{{< var awards.sonata.title >}}](projects.qmd#cosmic-web-as-a-probe-of-dark-energy-and-dark-matter)**\
+{{< var awards.sonata.role >}} · {{< var awards.sonata.period >}}\
+{{< var awards.sonata.scheme >}} · [{{< var awards.sonata.number >}}]({{< var awards.sonata.record >}})
+:::
+
+## Publications and institutional records {#publication-and-institutional-records}
+
+[Publication list](publications.qmd) · [NASA ADS](https://ui.adsabs.harvard.edu/search/q=orcid%3A{{< var orcid >}}) · [CFT PAN profile](https://www.cft.edu.pl/pracownik/whellwing/) · [Computational Cosmology Group](supervision.qmd#group)

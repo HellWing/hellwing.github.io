@@ -61,3 +61,24 @@ No attributable public release was established for the old `gridbuilder`, COLAVE
 - [CFT PAN open positions](https://www.cft.edu.pl/en/praca-w-cft/) links to the [Warsaw LUCID notice WH/34/2026](https://www.cft.edu.pl/en/praca/postdoc-hellwing-lucid-2026/). The [NCN vacancy listing](https://www2.ncn.gov.pl/baza-ofert/?akcja=wyswietl&id=234953) confirms the 29 January 2027 deadline. Recheck before release, on 27 January and on 1 February 2027. See [vacancy maintenance](CONTRIBUTING.md#maintaining-the-featured-vacancy).
 - The CFT PAN notice describes LUCID (Local Universe Cosmic-web Inference of the Dark sector), its work with the Leibniz Institute for Astrophysics Potsdam, the planned model comparisons and the Warsaw role. The science describes the research aim. The institutional notice governs eligibility and applications.
 - [Simon Pfeifer’s COWS notebook](https://github.com/SimonPfeifer/cows/blob/master/docs/example.ipynb) illustrates filament extraction. [Feven Markos Hunde’s dissertation](https://www.cft.edu.pl/postepowania-doktorskie/feven-markos-hunde/) compares subhalo populations at fixed halo mass across web environments. These illustrate possible questions. [CFT PAN doctoral schools](https://www.cft.edu.pl/en/szkoly-doktorskie/) provides the institutional route for prospective applicants.
+
+## CV and research projects · 16 December 2026
+
+The records below update the initial Sprint 04 funding and CV notes.
+
+- The [presidential order of 27 July 2026](https://eli.gov.pl/api/acts/MP/2026/914/text.pdf#page=2), Monitor Polski 2026, item 914, entry 23, lists astronomy as the discipline. It establishes the title. The academic CV keeps employment and leadership separate.
+- The [CAMK career record, page 1](https://www.camk.edu.pl/media/uploads_current/rada_naukowa/postepowania_habilitacyjne/hellwig/autoreferat_wah.pdf), [habilitation proceedings](https://www.camk.edu.pl/pl/archiwum/2019/05/20/hellwig/), [ORCID](https://orcid.org/0000-0003-4634-4442) and [CFT PAN group](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/) document training, appointments and leadership. The four completed Warsaw theses link to the corresponding institutional records on People. The archived CV is the source for earlier mentoring.
+- The Polish Astronomical Society records [past Executive Boards](https://www.pta.edu.pl/zarzad/historia) and the [2025–2029 Audit Committee](https://www.pta.edu.pl/zarzad).
+- LUCID appears in the [NCN award list, page 4](https://ncn.gov.pl/sites/default/files/listy-rankingowe/opus30-lap-weave-pl-de-lr.pdf#page=4). The [results announcement](https://ncn.gov.pl/index.php/aktualnosci/2026-11-12-ostatnie-wyniki-opus-30-lap-weave) dates the decision announcement to 12 November 2026. The [CFT PAN notice](https://www.cft.edu.pl/en/praca/postdoc-hellwing-lucid-2026/) supplies the reference, research aims and Potsdam partnership. Check for published grant dates at the next project update.
+
+### Completed awards and publication evidence
+
+Dates follow the current funder records, to month precision. The linked studies acknowledge support from the indicated grants. Some have multiple funders.
+
+| Funder record | Publication and evidence |
+| --- | --- |
+| [COLAB · NCN OPUS 20](https://projekty.ncn.gov.pl/en/?projekt_id=502196) | [Jaber et al., MNRAS 527](https://academic.oup.com/mnras/article/527/2/4087/7337337), figure 8 and acknowledgements. The current record gives October 2025 as the end month. |
+| [VErTIGO · NCN SONATA BIS 8](https://projekty.ncn.gov.pl/en/?projekt_id=418767) | [Jaber et al., PRD 109](https://arxiv.org/pdf/2312.00472#page=11). The velocity statistic uses pairs of dark matter particles. |
+| [LUSTRE · NCN BEETHOVEN 3](https://projekty.ncn.gov.pl/en/?projekt_id=427932) | [Naidoo et al., PRD 107](https://arxiv.org/pdf/2209.14386#page=10), constrained initial conditions. |
+| [GalaxyDance · CORDIS 748525](https://cordis.europa.eu/project/id/748525) | [Hellwing, Bilicki and Libeskind, PRD 97](https://arxiv.org/pdf/1802.03391#page=15), observer location and bulk flows. |
+| [Cosmic Web · NCN SONATA 1](https://projekty.ncn.gov.pl/en/?projekt_id=146893) | [Hellwing et al., PRL 112](https://durham-repository.worktribe.com/OutputFile/1442660), pairwise velocity dispersion. |

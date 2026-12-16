@@ -157,7 +157,7 @@ How halo concentration, shape and spin depend on their large-scale cosmic enviro
 :::
 
 ::: {.home-section-aside}
-Selected funded projects in numerical cosmology, gravity and the cosmic environment.
+In [LUCID](projects.qmd#lucid), I lead the Polish team studying dark matter and gravity in the nearby Universe. Earlier projects explored galaxy motions, local structure and the cosmic web.
 :::
 ::::
 

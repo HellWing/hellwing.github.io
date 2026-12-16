@@ -47,3 +47,8 @@ The three PNGs in `_review/sprint-05/` are Chromium screenshots of this branch�
 | `home-open.png` | Homepage links on the closing day | 650 × 167 |
 | `home-closed.png` | The same links after expiry | 650 × 167 |
 | `people-mobile.png` | Working with us and the vacancy at a 390 px viewport width | 390 × 462 |
+
+## Public CV · 16 December 2026
+
+- `assets/W_Hellwing_CV.pdf` is the two-page public edition generated from the Quarto rendering of `cv.qmd` and the shared award records. The local generator uses Chromium with Liberation Sans and Liberation Serif. See [maintenance instructions](CONTRIBUTING.md) and [public records](EDITORIAL_SOURCES.md).
+- `assets/Hellwing_CV_04_2024.pdf` remains the unmodified historical edition. The two URLs served identical files before this update. The historical SHA-256 is `16f4582cc7775c5a4e8e710fd177624ddc1b2ab6b823cb8cf4f00686cfd0d51b`.

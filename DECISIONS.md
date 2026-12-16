@@ -39,3 +39,9 @@
 - Keep People as the group and supervision page. Use its existing `#working-with-us` address from Home, Contact and the More menu. Retain the identity, research strands, people and public URLs.
 - Show a single dated vacancy on Home and People. The link goes straight to the institution. Keep the transient record out of site search. After the Warsaw deadline, retain the science, student examples, contact and general recruitment routes.
 - Treat student examples as illustrations. Funding, admission and formal application requirements belong to the relevant institutional calls.
+
+## 16 December 2026 — CV and research projects
+
+- The presidential order supersedes the field wording in the 5 December note. Use “Professor of Astronomy, title awarded on 27 July 2026” under qualifications with a link to the order. The appointment history and group leadership are separate.
+- Keep a concise dated public CV. Generate the PDF at its established URL from the same content as the HTML. Retain the historical file for existing links, without directing visitors seeking the current CV to it.
+- Use one shared award record for each project in the CV and Projects. Link each completed award to a paper that acknowledges its support, including cases with other funders. Give LUCID the announcement date until the grant period is public. Recruitment remains on People under the existing expiry rule.

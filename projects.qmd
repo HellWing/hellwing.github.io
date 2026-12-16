@@ -1,58 +1,77 @@
 ---
 title: "Research projects"
-description: "Selected competitive research grants and fellowships in computational cosmology."
+description: "Selected grants and fellowships in computational cosmology, from galaxy motions to the structure of the Local Universe."
+smooth-scroll: false
 ---
 
-A recurring objective of my funded research has been to turn the nonlinear structure of the Universe into a laboratory for fundamental physics. These projects combine complementary approaches: galaxy motions, constrained simulations of the nearby Universe, the physics of dark matter and the cosmic environments in which galaxies form.
+What can the motions of galaxies tell us about gravity? How does the cosmic web influence where galaxies form? I study these questions with support from the National Science Centre, Poland (NCN), and previously held a European Commission fellowship.
 
-The projects below are selected from public award records. The descriptions explain their scientific objectives rather than claiming that every proposed objective was achieved.
+## New award {#new-award}
 
-## COLAB — Cosmic Laboratory for Baryons and Dark Matter
+### {{< var awards.lucid.name >}} — {{< var awards.lucid.title >}} {#lucid .award}
 
-**NCN OPUS 20 · Principal investigator · 2021–2025**
+[{{< var awards.lucid.role >}} · {{< var awards.lucid.period >}}]{.award-role}
 
-The cosmic web provides a framework for understanding the connection between dark matter and the visible galaxy population. The project investigates structure formation with particular attention to the physical environment of haloes and the interplay between dark matter and baryonic processes. This connects small-scale galaxy physics to large-scale cosmology.
+How much can we infer about dark matter from the dwarf galaxies we see nearby? The answer may depend on the particular arrangement of filaments and voids around us. In LUCID, we will use observations to constrain the initial conditions of simulations. We can then compare what different cosmological models predict for a neighbourhood like our own.
 
-Related research: [Dark matter and galaxy formation](research.qmd#simulation-campaigns) and [environmental cosmology](research.qmd#cosmic-web).
+I lead the Polish team at CFT PAN. We work with Noam I. Libeskind’s team at the Leibniz Institute for Astrophysics Potsdam, supported by the German Research Foundation (DFG). [LUCID and the nearby Universe](supervision.qmd#lucid) · [Working with us](supervision.qmd#working-with-us)
 
-Grant 2020/39/B/ST9/03494 · [Official NCN record](https://projekty.ncn.gov.pl/en/index.php?projekt_id=502196).
+{{< var awards.lucid.scheme >}} · {{< var awards.lucid.number >}} · [NCN award list, p. 4]({{< var awards.lucid.record >}})
 
-## LUSTRE — Local Universe Testing Gravity and Dark Energy
+## Completed projects and fellowship {#completed-projects}
 
-**NCN BEETHOVEN 3 · Principal investigator (Polish award) · 2020–2024**
+Each paper listed below acknowledges the corresponding award. Several studies received support from more than one project.
 
-The nearby Universe contains a particular configuration of galaxies, clusters, filaments and voids. Rather than simulate arbitrary realisations of the cosmological density field alone, constrained simulations allow numerical experiments that reproduce aspects of this observed environment. LUSTRE connects this approach with the question of whether gravity and dark energy can be tested using the structures and dynamics of our cosmic neighbourhood.
+### {{< var awards.colab.name >}} — {{< var awards.colab.title >}} {#colab-cosmic-laboratory-for-baryons-and-dark-matter .award}
 
-Related work: [Naidoo et al. (2023), constrained simulations in modified gravity](https://doi.org/10.1103/PhysRevD.107.043533).
+[{{< var awards.colab.role >}} · {{< var awards.colab.period >}}]{.award-role}
 
-Grant 2018/31/G/ST9/03388 · [Official NCN record](https://projekty.ncn.gov.pl/en/index.php?projekt_id=427932).
+How does a galaxy’s environment affect the mass it builds up in stars? In our simulations, we compared galaxies in dark matter haloes of equal mass. At the low end of the halo mass range, galaxies in filaments tended to have higher stellar masses than those in voids. The difference diminished in more massive haloes.
 
-## VErTIGO — Velocities Testing Gravity and Cosmology
+[Galaxy properties across the cosmic web — Jaber et al. (2024)](https://doi.org/10.1093/mnras/stad3347) · [Oliver Newton’s globular cluster data and scripts](data.qmd#colab-release)
 
-**NCN SONATA BIS 8 · Principal investigator · 2019–2025**
+{{< var awards.colab.scheme >}} · [Grant {{< var awards.colab.number >}}]({{< var awards.colab.record >}})
 
-The motion of galaxies reflects the gravitational evolution of cosmic structure. VErTIGO uses this dynamical information to develop tests of gravity and cosmology that complement conventional measurements of galaxy clustering. Nonlinear modelling, redshift-space distortions and the statistical properties of the density and velocity fields are central to this programme.
+### {{< var awards.vertigo.name >}} — {{< var awards.vertigo.title >}} {#vertigo-velocities-testing-gravity-and-cosmology .award}
 
-Related work: [Jaber et al. (2024), nonlinear pairwise velocities](https://doi.org/10.1103/PhysRevD.109.123528) and [gravity research](research.qmd#novel-statistics).
+[{{< var awards.vertigo.role >}} · {{< var awards.vertigo.period >}}]{.award-role}
 
-Grant 2018/30/E/ST9/00698 · [Official NCN record](https://projekty.ncn.gov.pl/en/?projekt_id=418767).
+How fast do pairs of dark matter particles fall towards each other? In simulations, we showed that the way their mean infall speed varies with separation can help distinguish competing theories of gravity.
 
-## GalaxyDance — Marie Skłodowska-Curie Individual Fellowship
+[Pairwise motions in standard and modified gravity — Jaber et al. (2024)](https://doi.org/10.1103/PhysRevD.109.123528) · [Tests of gravity](research.qmd#novel-statistics)
 
-**European Commission · Horizon 2020 · 2017–2019**
+{{< var awards.vertigo.scheme >}} · [Grant {{< var awards.vertigo.number >}}]({{< var awards.vertigo.record >}})
 
-GalaxyDance investigated how the velocity field of galaxies can distinguish general relativity from alternative theories. Its objectives included modelling peculiar velocities and redshift-space distortions, accounting for the influence of baryonic processes and comparing complementary dynamical observables. The fellowship marked my return to Poland and the development of an independent research programme at CFT PAN.
+### {{< var awards.lustre.name >}} — {{< var awards.lustre.title >}} {#lustre-local-universe-testing-gravity-and-dark-energy .award}
 
-Grant agreement 748525 · [European Commission CORDIS](https://cordis.europa.eu/project/id/748525).
+[{{< var awards.lustre.role >}} · {{< var awards.lustre.period >}}]{.award-role}
 
-## Cosmic Web as a Probe of Dark Energy and Dark Matter
+How would nearby structures look if gravity differed from general relativity? With colleagues in Potsdam, we used observed galaxy motions to reconstruct the initial conditions for simulations of the Local Universe. We found that the assumed law of gravity matters even at this first step.
 
-**NCN SONATA 1 · Principal investigator**
+[Constrained simulations — Naidoo et al. (2023)](https://doi.org/10.1103/PhysRevD.107.043533) · [MIMIC software](software.qmd#mimic)
 
-An earlier project examining the information encoded in the large-scale matter distribution, including the topology of cosmic structure, as a way to investigate the dark sector.
+{{< var awards.lustre.scheme >}} · [Grant {{< var awards.lustre.number >}}]({{< var awards.lustre.record >}})
 
-Grant 2011/01/D/ST9/01960 · [Official NCN record](https://projekty.ncn.gov.pl/en/?projekt_id=146893).
+### {{< var awards.dance.name >}} — {{< var awards.dance.title >}} {#galaxydance-marie-skłodowska-curie-individual-fellowship .award}
+
+[{{< var awards.dance.role >}} · {{< var awards.dance.period >}}]{.award-role}
+
+A bulk flow measures the average motion of galaxies in a region. In simulations, observers in environments like our Local Group could measure bulk flows that differed by as much as 20% from those measured by randomly placed observers on scales up to 50 *h*⁻¹ Mpc.
+
+[Uneven flows — Hellwing, Bilicki & Libeskind (2018)](https://doi.org/10.1103/PhysRevD.97.103519) · [CORDIS results](https://cordis.europa.eu/project/id/748525/results)
+
+{{< var awards.dance.scheme >}} · [Grant agreement {{< var awards.dance.number >}}]({{< var awards.dance.record >}})
+
+### {{< var awards.sonata.title >}} {#cosmic-web-as-a-probe-of-dark-energy-and-dark-matter .award}
+
+[{{< var awards.sonata.role >}} · {{< var awards.sonata.period >}}]{.award-role}
+
+Could the motion of galaxies through the cosmic web reveal departures from general relativity? In simulations, we found that the spread in relative velocities along the line of sight was particularly sensitive to changes in gravity. We proposed ways to look for this effect in galaxy surveys.
+
+[Galaxy velocities and modified gravity — Hellwing et al. (2014)](https://doi.org/10.1103/PhysRevLett.112.221102)
+
+{{< var awards.sonata.scheme >}} · [Grant {{< var awards.sonata.number >}}]({{< var awards.sonata.record >}})
 
 ---
 
-[NCN principal-investigator record](https://projekty.ncn.gov.pl/en/?kierownik_id=192) · [Academic profile](about.qmd) · [Publications](publications.qmd)
+[NCN principal-investigator record](https://projekty.ncn.gov.pl/en/?kierownik_id=192) · [Curriculum vitae](cv.qmd) · [Academic profile](about.qmd) · [Publications](publications.qmd)
