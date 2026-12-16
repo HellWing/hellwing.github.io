@@ -489,14 +489,6 @@ footer.footer .nav-footer strong {
   --bs-btn-active-border-color: var(--ink);
 }
 
-#refs .csl-entry {
-  margin-bottom: 0.6rem;
-}
-
-#refs .csl-entry a[href^="https://doi.org/"] {
-  overflow-wrap: anywhere;
-}
-
 main h2 {
   margin-top: 2.25rem;
   letter-spacing: 0.1px;
@@ -982,4 +974,109 @@ section.award + section.award h3 { margin-top: 0; }
   .cv-name { font-size: clamp(1.38rem, 7vw, 1.7rem); }
   .cv-intro a[href*="orcid.org"] { display: inline-block; }
   .cv-intro p:has(a[href*="orcid.org"]) { font-size: 0.94rem; }
+}
+
+/* Publications and direct links from the three research summaries. */
+main:has(.papers-intro) :is(h1, h2) {
+  font-family: var(--editorial-serif);
+  font-weight: 400;
+  color: var(--navy);
+}
+
+main:has(.papers-intro) a {
+  color: var(--teal);
+  text-underline-offset: 0.18em;
+}
+
+main:has(.papers-intro) :focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 3px;
+}
+
+.papers-date, .paper-kind, .paper-tools, .paper-links {
+  font: 0.86rem/1.5 var(--editorial-sans);
+  color: var(--muted);
+}
+
+.papers-date {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.76rem;
+  font-weight: 650;
+  color: var(--teal);
+}
+
+.papers-guide {
+  padding: 1.1rem 1.35rem;
+  border-left: 3px solid var(--teal);
+  background: var(--paper);
+}
+
+.papers-guide p { line-height: 1.5; }
+.papers-guide a { font-weight: 600; }
+.papers-guide p:last-child { margin-bottom: 0; }
+
+.paper-inputs {
+  display: grid;
+  gap: 0.9rem;
+  grid-template-columns: minmax(0, 1fr) 12rem auto;
+  align-items: end;
+}
+
+.paper-inputs label { font-weight: 600; }
+.paper-inputs :is(input, select, button) {
+  width: 100%;
+  height: 2.75rem;
+  margin-top: 0.3rem;
+  padding-inline: 0.65rem;
+  font: 1rem var(--editorial-sans);
+  border: 1px solid var(--muted);
+  border-radius: 0.2rem;
+  background: white;
+  color: var(--ink);
+}
+
+.paper-inputs button:enabled {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: white;
+}
+.paper-inputs button:disabled { color: var(--muted); border-color: var(--border); }
+#paper-count { margin: 0.65rem 0; }
+#refs.csl-bib-body { margin: 0; }
+
+#refs .csl-entry {
+  position: relative;
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: 0.9rem;
+  margin: 0;
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--border);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+#refs .csl-entry[hidden] { display: none; }
+.paper-kind strong { color: var(--navy); font-size: 1rem; }
+.paper-links { margin-top: 0.35rem; }
+.paper-alias { position: absolute; top: 0; }
+
+#bibliography, #refs .csl-entry, .paper-alias, .research-details > section {
+  scroll-margin-top: 5.75rem;
+}
+main:has(.papers-intro) section:target::before,
+.research-details > section:target::before { display: none; }
+#refs .csl-entry:target, #refs .csl-entry:has(.paper-alias:target) {
+  background: #edf6f5;
+  box-shadow: -4px 0 var(--teal);
+  padding-inline: 0.75rem;
+}
+
+@media (max-width: 575.98px) {
+  .paper-inputs { grid-template-columns: minmax(0, 1fr) auto; gap: 0.65rem; }
+  .paper-inputs label:first-child { grid-column: 1 / -1; }
+  #refs .csl-entry { grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
+  .paper-kind { display: flex; align-items: baseline; gap: 0.65rem; }
+  .paper-kind br { display: none; }
 }

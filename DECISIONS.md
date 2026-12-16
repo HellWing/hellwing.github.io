@@ -45,3 +45,10 @@
 - The presidential order supersedes the field wording in the 5 December note. Use “Professor of Astronomy, title awarded on 27 July 2026” under qualifications with a link to the order. The appointment history and group leadership are separate.
 - Keep a concise dated public CV. Generate the PDF at its established URL from the same content as the HTML. Retain the historical file for existing links, without directing visitors seeking the current CV to it.
 - Use one shared award record for each project in the CV and Projects. Link each completed award to a paper that acknowledges its support, including cases with other funders. Give LUCID the announcement date until the grant period is public. Recruitment remains on People under the existing expiry rule.
+
+## 17 December 2026 — Papers and research
+
+- Keep the existing homepage selection and research structure. Use the 2014 velocity study, the 2016 COCO study and the 2021 halo environment study to explain one physical question in each strand. Identify the 2026 annihilation result as a model prediction.
+- Maintain one dated bibliography in `pubs.bib`. No Quarto page reads `pub.bib`. Retain that historical path as a checked copy for external users. An existing citation key remains stable when a paper is published or its ADS identifier changes.
+- Pair versions using identifiers and checked publication evidence. Preserve both links when two old keys describe the same work. Keep distinct papers, meeting contributions, data and software identifiable. Record totals include all these categories and carry no claim of completeness or peer review.
+- Keep the full list and all links in static HTML. The optional filters run in the browser. The [source register](EDITORIAL_SOURCES.md) records the changes and evidence.

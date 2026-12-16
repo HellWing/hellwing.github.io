@@ -52,3 +52,13 @@ The three PNGs in `_review/sprint-05/` are Chromium screenshots of this branch�
 
 - `assets/W_Hellwing_CV.pdf` is the two-page public edition generated from the Quarto rendering of `cv.qmd` and the shared award records. The local generator uses Chromium with Liberation Sans and Liberation Serif. See [maintenance instructions](CONTRIBUTING.md) and [public records](EDITORIAL_SOURCES.md).
 - `assets/Hellwing_CV_04_2024.pdf` remains the unmodified historical edition. The two URLs served identical files before this update. The historical SHA-256 is `16f4582cc7775c5a4e8e710fd177624ddc1b2ab6b823cb8cf4f00686cfd0d51b`.
+
+## Sprint 07 review captures · 17 December 2026
+
+Chromium captures of the local Quarto build in `_review/sprint-07/`. These images are for review on GitHub and stay outside the published site. No scientific figures or image rights changed.
+
+| File | View | Capture dimensions |
+| --- | --- | --- |
+| `publications-desktop.png` | Entry points into the three research strands | 1366 × 920 |
+| `filter-mobile.png` | Search for Drozda 2025, filtered to articles | 390 × 844 |
+| `research-mobile.png` | Halo environments and the predicted annihilation boost | 390 × 844 |

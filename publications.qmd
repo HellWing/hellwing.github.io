@@ -1,16 +1,54 @@
 ---
-title: Publications
+title: "Publications"
+description-meta: "Wojciech A. Hellwing’s publications, preprints, conference contributions and research resources in computational cosmology."
 bibliography: pubs.bib
 csl: assets/styles/nature.csl
 nocite: |
   @*
-link-citations: true
+toc: false
+smooth-scroll: false
+# The filter runs Pandoc's citeproc once, then groups known versions.
+citeproc: false
+filters:
+  - quarto
+  - scripts/publications.lua
+include-after-body:
+  text: '<script type="module" src="assets/publications.js"></script>'
 ---
 
-::: {.pub-note}
-The full list below is auto rendered from NASA ADS .bib. Selected highlights appear on the homepage.
+::: {.papers-intro}
+[Updated 17 December 2026]{.papers-date}
+
+This bibliography covers my journal articles, preprints, conference contributions, software and data from 2008 to 2026. Each published paper links to its preprint where I could identify one.
+
+[Browse the bibliography](#bibliography) · [Search NASA ADS](https://ui.adsabs.harvard.edu/search/q=orcid%3A{{< var orcid >}}) · [ORCID](https://orcid.org/{{< var orcid >}})
 :::
+
+## Three starting points {#starting-points}
+
+::: {.papers-guide}
+[Galaxy motions and gravity](research.qmd#galaxy-velocities-as-tests-of-gravity)\
+How the relative velocities of pairs of dark matter haloes can reveal changes in gravity.
+
+[Dark matter and satellite galaxies](research.qmd#copernicus-complexio)\
+Why two models can predict different numbers of dark matter subhaloes yet agree on the number of visible satellites.
+
+[Haloes in filaments and voids](research.qmd#caught-in-the-cosmic-web)\
+How a halo’s surroundings affect its formation and the predicted signal from dark matter annihilation.
+:::
+
+## Bibliography {#bibliography}
+
+```{=html}
+<div class="paper-tools" hidden>
+  <div class="paper-inputs" role="search" aria-label="Filter the bibliography">
+    <label>Search records<input type="search" id="paper-query" placeholder="Author, title, year or DOI" aria-controls="refs"></label>
+    <label>Record type<select id="paper-type" aria-controls="refs"><option value="">All types</option></select></label>
+    <button type="button" id="paper-reset">Clear</button>
+  </div>
+  <p id="paper-count" role="status" aria-live="polite"></p>
+</div>
+```
 
 ::: {#refs}
 :::
-
