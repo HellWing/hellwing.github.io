@@ -45,16 +45,20 @@ Galaxies and dark matter carry an imprint of the gravitational forces that shape
 
 ### Galaxy velocities as tests of gravity
 
-In simulations, low-order pairwise velocity statistics were sensitive to the modified-gravity models tested, particularly the projected line-of-sight pairwise velocity dispersion. Later work modelled mean pairwise infall by solving the pair-conservation equation with nonlinear power-spectrum inputs and tested the model against simulations in standard and modified gravity cosmologies.
+Pairs of galaxies at a given separation can be moving towards one another or apart. How much does the spread in their relative velocities depend on gravity?
 
-[Hellwing et al. (2014), Phys. Rev. Lett. 112, 221102](https://doi.org/10.1103/PhysRevLett.112.221102) · [Jaber et al. (2024), Phys. Rev. D 109, 123528](https://doi.org/10.1103/PhysRevD.109.123528)
+I led a study in which we measured the relative motions of pairs of dark matter haloes in simulations. At fixed separation, the spread in velocities projected along the line of sight was particularly sensitive to the law of gravity. To use this test in a redshift survey, we need to account for how galaxies populate haloes and how their motions distort the clustering we observe.
+
+With Mariana Jaber and colleagues, I later studied a complementary quantity, the mean infall velocity of pairs of dark matter particles. We used the evolution of clustering to predict this motion and tested the predictions in simulations of standard and modified gravity.
+
+[Hellwing et al. (2014), Phys. Rev. Lett. 112, 221102](https://doi.org/10.1103/PhysRevLett.112.221102) · [Jaber et al. (2024), Phys. Rev. D 109, 123528](https://doi.org/10.1103/PhysRevD.109.123528) · [Bibliography](publications.qmd#ref-2014PhRvL.112v1102H)
 
 ### Higher-order clustering and anisotropic counts-in-cells
 
 Counts-in-cells measure how matter or galaxies are distributed within chosen volumes. The skewness of those counts carries information beyond two-point clustering. We investigated reduced skewness in real and redshift space, then used ellipsoidal cells to study how redshift-space anisotropy responds to cosmological parameters in simulations.
 
-- [Drozda et al. (2025), Phys. Rev. D 112, 063546](https://doi.org/10.1103/4sxk-z8z4) · [Skewness preprint record](publications.qmd#ref-2025arXiv250412820D)
-- [Drozda et al. (2025), Phys. Rev. D 112, 063543](https://doi.org/10.1103/71cc-223l) · [Anisotropic counts-in-cells preprint record](publications.qmd#ref-2025arXiv250601762D)
+- [Drozda et al. (2025), Phys. Rev. D 112, 063546](https://doi.org/10.1103/4sxk-z8z4) · [Skewness in the bibliography](publications.qmd#ref-2025arXiv250412820D)
+- [Drozda et al. (2025), Phys. Rev. D 112, 063543](https://doi.org/10.1103/71cc-223l) · [Anisotropic counts-in-cells in the bibliography](publications.qmd#ref-2025arXiv250601762D)
 
 ### Simulating the observed local Universe
 
@@ -90,9 +94,11 @@ The properties of dark matter affect how small-scale density fluctuations grow i
 
 ### Copernicus Complexio
 
-The Copernicus Complexio (COCO) N-body simulation resolved the formation of dark matter haloes and their substructure in a high-resolution region embedded in a larger cosmological volume. The particle mass in that region was about 1.135 × 10⁵ h⁻¹ solar masses. Subsequent COCO simulations compared cold dark matter with a warm dark matter scenario and investigated differences in subhalo abundance, internal structure and galaxy populations.
+How many smaller clumps of dark matter orbit inside a halo like the one surrounding the Milky Way? I designed and ran the Copernicus Complexio (COCO) simulations to study structure on these scales. We simulated one region of a larger volume at high resolution. The abundance of subhaloes rose towards lower masses, following a power law down to a millionth of the host mass.
 
-[Hellwing et al. (2016), MNRAS 457, 3492–3509](https://doi.org/10.1093/mnras/stw214) · [Bose et al. (2017), MNRAS 464, 4520–4533](https://doi.org/10.1093/mnras/stw2686)
+In the warm dark matter model we tested, far fewer low-mass subhaloes formed than in cold dark matter. When we modelled which subhaloes would host luminous galaxies, the warm model predicted fewer very faint satellites. Both models were consistent with the observed numbers of Milky Way satellites as a function of brightness.
+
+[Hellwing et al. (2016), MNRAS 457, 3492–3509](https://doi.org/10.1093/mnras/stw214) · [Bose et al. (2017), MNRAS 464, 4520–4533](https://doi.org/10.1093/mnras/stw2686) · [Bibliography](publications.qmd#ref-2016MNRAS.457.3492H)
 
 ### Halo assembly and concentration
 
@@ -159,9 +165,11 @@ The V-web uses local velocity shear to classify environments. We studied a norma
 
 ### Caught in the Cosmic Web
 
-In simulations spanning six orders of magnitude in halo mass, we found that concentration and formation time were strongly associated with environment for low-mass haloes. Spin and shape showed weaker environmental trends.
+Does a halo in a filament form differently from one of the same mass in a void? My colleagues and I used COCO and its parent simulation, COLOR, to compare haloes across six orders of magnitude in mass. At low masses, haloes in filaments typically formed earlier and were more centrally concentrated than those in voids. Differences in shape and spin were much smaller.
 
-[Hellwing et al. (2021), Phys. Rev. D 103, 063517](https://doi.org/10.1103/PhysRevD.103.063517)
+Feven Markos Hunde, Maciej Bilicki and I then asked how the cosmic web might affect searches for dark matter annihilation. If dark matter particles annihilate, dense subhaloes can amplify the expected signal. In our fiducial model, this *boost factor* for haloes in voids was about one third below the cosmic mean at the same host mass.
+
+[Hellwing et al. (2021), Phys. Rev. D 103, 063517](https://doi.org/10.1103/PhysRevD.103.063517) · [Markos Hunde et al. (2026), Phys. Rev. D 114, 083534](https://doi.org/10.1103/b7hg-cpmf) · [Bibliography](publications.qmd#ref-MarkosHunde2026Boost)
 
 ### Environment as a cosmological probe
 
@@ -190,7 +198,7 @@ Persistent homology describes the topology of simulated subhalo distributions an
 
 Controlled numerical experiments underpin all three research directions. We use N-body simulations, analyses of hydrodynamical simulations, constrained initial conditions, web classification and statistical modelling to connect theoretical predictions to observables. Comparing simulations with different physical assumptions helps us identify signatures of cosmological models and assess the limits of individual statistics.
 
-[Software](software.qmd) · [Data](data.qmd) · [Complete publication record](publications.qmd)
+[Software](software.qmd) · [Data](data.qmd) · [Browse publications](publications.qmd)
 
 [COCO simulation paper](https://doi.org/10.1093/mnras/stw214) · [COWS classification paper](https://doi.org/10.1093/mnras/stac1382)
 

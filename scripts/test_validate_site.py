@@ -150,7 +150,24 @@ class OutputTests(unittest.TestCase):
 
     def test_bibliography_entry_count(self):
         self.replace("publications.html", 'class="csl-entry"', 'class="test"')
-        self.assert_rejected("bibliography entries, found 97")
+        expected = validate_site.EXPECTED_BIBLIOGRAPHY_ENTRIES
+        self.assert_rejected(f"bibliography entries, found {expected - 1}")
+
+    def test_missing_legacy_preprint_anchor(self):
+        self.replace("publications.html", 'id="ref-2014arXiv1412.8738H"', 'id="ref-other"')
+        self.assert_rejected("missing bibliography link #ref-2014arXiv1412.8738H")
+
+    def test_wrong_drozda_doi_in_bibliography(self):
+        self.replace("publications.html", 'href="https://doi.org/10.1103/71cc-223l"',
+                     'href="https://doi.org/10.1103/4sxk-z8z4"')
+        self.assert_rejected("expected DOI 10.1103/71cc-223l for #ref-2025arXiv250601762D")
+
+    def test_stale_bibliography_copy(self):
+        shutil.copyfile(validate_site.ROOT / "pubs.bib", self.site.parent / "pubs.bib")
+        (self.site.parent / "pub.bib").write_text("stale", encoding="utf-8")
+        page = validate_site.Page((self.site / "publications.html").read_text(encoding="utf-8"))
+        self.assertIn("pub.bib must be an identical copy of pubs.bib",
+                      validate_site.check_bibliography(page, self.site.parent))
 
 
 class RenderTests(unittest.TestCase):

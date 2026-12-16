@@ -106,7 +106,7 @@ Numerical simulations · scientific software · high-performance computing · st
 ## From methods to discoveries.
 :::
 
-[Complete publication record](publications.qmd){.home-link}
+[Browse publications](publications.qmd){.home-link}
 ::::
 
 :::: {.home-three .home-papers}

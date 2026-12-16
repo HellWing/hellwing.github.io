@@ -82,3 +82,40 @@ Dates follow the current funder records, to month precision. The linked studies 
 | [LUSTRE · NCN BEETHOVEN 3](https://projekty.ncn.gov.pl/en/?projekt_id=427932) | [Naidoo et al., PRD 107](https://arxiv.org/pdf/2209.14386#page=10), constrained initial conditions. |
 | [GalaxyDance · CORDIS 748525](https://cordis.europa.eu/project/id/748525) | [Hellwing, Bilicki and Libeskind, PRD 97](https://arxiv.org/pdf/1802.03391#page=15), observer location and bulk flows. |
 | [Cosmic Web · NCN SONATA 1](https://projekty.ncn.gov.pl/en/?projekt_id=146893) | [Hellwing et al., PRL 112](https://durham-repository.worktribe.com/OutputFile/1442660), pairwise velocity dispersion. |
+
+## Papers and research · 17 December 2026
+
+The starting point was the 98-key ADS export on the live site. Cross-checks used the [public ORCID works](https://pub.orcid.org/v3.0/0000-0003-4634-4442/works), [arXiv author search](https://arxiv.org/search/?query=Hellwing%2C+W&searchtype=author&size=200), Crossref, OpenAlex, INSPIRE and individual publication records. We checked names and co-authors as well as identifiers. The available ADS and SciX searches did not establish exhaustive coverage. The site gives a date and a [live ADS search](https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0003-4634-4442). It makes no claim to a complete or refereed total. Supporting metadata deposits do not establish authorship of another paper.
+
+### Seven additional records
+
+| First author | Evidence and version used |
+| --- | --- |
+| Suelves | WAVES photometric catalogue and target selection, [arXiv:2612.18367](https://arxiv.org/abs/2612.18367), preprint |
+| Markos Hunde | [Phys. Rev. D 114, 083534](https://doi.org/10.1103/b7hg-cpmf) and [arXiv:2604.26072](https://arxiv.org/abs/2604.26072) describe the same work despite a title change |
+| Jaber | Nonlinear pairwise velocities, [arXiv:2609.07976](https://arxiv.org/abs/2609.07976), preprint |
+| John William | [A&A 712, A196](https://doi.org/10.1051/0004-6361/202558249) and [arXiv:2511.17311](https://arxiv.org/abs/2511.17311), quasar clustering |
+| McMullan | Dwarf galaxy growth, [arXiv:2604.00087](https://arxiv.org/abs/2604.00087), preprint |
+| Kaur | WAVES decision-tree target selection, [arXiv:2510.11132](https://arxiv.org/abs/2510.11132), preprint. The proceedings contribution below and the Suelves paper have distinct records and author lists. |
+| Bilicki | 2MASS dipole, [Marcel Grossmann meeting, pp. 2127–2129](https://doi.org/10.1142/9789814623995_0375) and [arXiv:1211.1246](https://arxiv.org/abs/1211.1246) |
+
+### Existing records
+
+- The Drozda papers remain separate. [2506.01762](https://arxiv.org/abs/2506.01762) is [anisotropic counts, 063543](https://doi.org/10.1103/71cc-223l). [2504.12820](https://arxiv.org/abs/2504.12820) is [skewness, 063546](https://doi.org/10.1103/4sxk-z8z4). Both appeared in Physical Review D 112 in 2025.
+- Kaur [2502.20983](https://arxiv.org/abs/2502.20983) appeared in [Machine Learning for Astrophysics 2024, pp. 65–69](https://doi.org/10.1007/978-3-032-02232-5_10) in 2026. John William [2312.08043](https://arxiv.org/abs/2312.08043) appeared in [PTA 13, 243–248](https://pta.edu.pl/proc/v13p243) in 2024. The KiDS conference paper is distinct from the subsequent journal articles.
+- Newton [MNRAS 541, 3713–3727](https://doi.org/10.1093/mnras/staf1223) lists Hellwing as eighth author. Use the journal byline and bibcode `2025MNRAS.541.3713N` while keeping the temporary citation key. The [CosmoVerse publisher deposit](https://api.crossref.org/works/10.1016/j.dark.2025.101965) and [DESI I](https://arxiv.org/abs/1611.00036) and [II](https://arxiv.org/abs/1611.00037) supplied the names missing after the first 200 in the export.
+- [PTA 2](https://pta.edu.pl/proc/kielce15/v2p58), [4](https://pta.edu.pl/proc/v4p68) and [10](https://pta.edu.pl/proc/v10p315) supply publication details and links. PTA 12 gives [95–100](https://pta.edu.pl/proc/v12p95) and [120–126](https://pta.edu.pl/proc/v12p120). The [KiDS catalogue](https://doi.org/10.26093/cds/vizier/bc-nt/lchg) and [COWS](https://ascl.net/2201.011) have separate data and software records. JCAP issues distinguish repeated article numbers.
+
+Three legacy pairs share one displayed entry apiece. All 98 previous keys plus seven additions yield 105 working anchors and 102 displayed records.
+
+| Legacy preprint key | Retained publication key | Evidence |
+| --- | --- | --- |
+| `2014arXiv1412.8738H` | `2016IAUS..308..322H` | [Pairwise motions](https://arxiv.org/abs/1412.8738) · [IAU](https://doi.org/10.1017/S1743921316010085) |
+| `2013arXiv1302.5139H` | `2015mgm..conf.2130H` | [Hierarchical clustering](https://arxiv.org/abs/1302.5139) · [Proceedings](https://doi.org/10.1142/9789814623995_0376) |
+| `2013arXiv1306.3640V` | `2011LNCS.6970...60V` | [Topology](https://arxiv.org/abs/1306.3640) · [Book chapter](https://doi.org/10.1007/978-3-642-25249-5_3) |
+
+### Three research accounts
+
+- [Hellwing et al. 2014](https://doi.org/10.1103/PhysRevLett.112.221102) measured the sensitivity of the projected velocity dispersion to gravity in simulations. The [public assessment](https://www.camk.edu.pl/en/media/uploads_current/rada_naukowa/postepowania_habilitacyjne/hellwig/rec_lok.pdf) supports the lead role. [Jaber et al. 2024](https://doi.org/10.1103/PhysRevD.109.123528) modelled mean infall.
+- [Hellwing et al. 2016](https://doi.org/10.1093/mnras/stw214) measured the subhalo mass function. The [public account, p. 57](https://www.camk.edu.pl/media/uploads_current/rada_naukowa/postepowania_habilitacyjne/hellwig/autoreferat_wah.pdf#page=57) identifies Hellwing’s role in designing and running COCO. [Bose et al. 2017](https://doi.org/10.1093/mnras/stw2686) compared predicted satellite luminosity functions for two dark matter models.
+- [Hellwing et al. 2021](https://doi.org/10.1103/PhysRevD.103.063517) compared halo properties across environments. [Markos Hunde et al. 2026](https://doi.org/10.1103/b7hg-cpmf) report 30–33% suppression of the predicted substructure boost for void haloes at fixed host mass in the fiducial model. This concerns the boost factor alone.

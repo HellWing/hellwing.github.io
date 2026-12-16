@@ -37,6 +37,7 @@ REQUIRED_ASSETS = (
 )
 SELECTED_PAPERS = (
     "ref-2025arXiv250601762D",
+    "ref-2016MNRAS.457.3492H",
     "ref-2021PhRvD.103f3517H",
     "ref-2024PhRvD.109l3528J",
 )
@@ -62,13 +63,15 @@ RESEARCH_PAPERS = {
     "10.1093/mnras/stab3524": "2022MNRAS.511.4044D",
     "10.1051/0004-6361/202453376": "2025A&A...696A.142O",
     "10.1093/mnras/stac1382": "2022MNRAS.514..470P",
+    "10.1103/b7hg-cpmf": "MarkosHunde2026Boost",
     "10.1103/PhysRevD.103.063517": "2021PhRvD.103f3517H",
     "10.1051/0004-6361/202452246": "2025A&A...700A..65H",
     "10.1093/mnras/stad3347": "2024MNRAS.527.4087J",
     "10.1103/PhysRevD.106.023521": "2022PhRvD.106b3521C",
     "10.1103/PhysRevD.110.083520": "2024PhRvD.110h3520G",
 }
-EXPECTED_BIBLIOGRAPHY_ENTRIES = 98
+EXPECTED_BIBLIOGRAPHY_KEYS = 105
+EXPECTED_BIBLIOGRAPHY_ENTRIES = 102
 
 ORCID_ID = r"\d{4}-\d{4}-\d{4}-\d{3}[\dX]"
 CONTACT_URLS = {
@@ -97,6 +100,8 @@ class Page(HTMLParser):
         self.anchors = set()
         self.sections = set()
         self.citations = set()
+        self.citation_links = {}
+        self.citation_depth = 0
         self.references = set()
         self.images = {}
         self.links = []
@@ -114,11 +119,18 @@ class Page(HTMLParser):
                 self.sections.add(identifier)
         if identifier.startswith("ref-") and "csl-entry" in attrs.get("class", "").split():
             self.citations.add(identifier)
+            self.citation_links[identifier] = set()
+            self.current_citation = identifier
+            self.citation_depth = 1
+        elif tag == "div" and self.citation_depth:
+            self.citation_depth += 1
         if tag == "a":
             if attrs.get("name"):
                 self.anchors.add(attrs["name"])
             if "href" in attrs:
                 self.link = (attrs["href"], [])
+                if self.citation_depth:
+                    self.citation_links[self.current_citation].add(attrs["href"])
         if tag == "style":
             self.in_style = True
         if tag == "img" and "src" in attrs:
@@ -135,6 +147,8 @@ class Page(HTMLParser):
         self.references.update(css_references(attrs.get("style", "")))
 
     def handle_endtag(self, tag):
+        if tag == "div" and self.citation_depth:
+            self.citation_depth -= 1
         if tag == "a" and self.link is not None:
             href, text = self.link
             self.links.append(("".join(text).strip(), href))
@@ -247,6 +261,36 @@ def check_cv(site):
     return []
 
 
+def check_bibliography(publications, root):
+    errors = []
+    source = (root / "pubs.bib").read_bytes()
+    copy = root / "pub.bib"
+    if not copy.exists() or copy.read_bytes() != source:
+        errors.append("pub.bib must be an identical copy of pubs.bib")
+    # Match the entry headers, leaving BibTeX field parsing to Pandoc.
+    keys = re.findall(r"^@\w+\s*\{\s*([^,\s]+),", source.decode("utf-8"), re.M)
+    if len(set(keys)) != EXPECTED_BIBLIOGRAPHY_KEYS or len(keys) != len(set(keys)):
+        errors.append(f"pubs.bib: expected {EXPECTED_BIBLIOGRAPHY_KEYS} unique keys")
+    for key in keys:
+        if f"ref-{key}" not in publications.anchors:
+            errors.append(f"publications.html: missing bibliography link #ref-{key}")
+    count = len(publications.citations)
+    if count != EXPECTED_BIBLIOGRAPHY_ENTRIES:
+        errors.append(
+            f"publications.html: expected {EXPECTED_BIBLIOGRAPHY_ENTRIES} "
+            f"bibliography entries, found {count}"
+        )
+    for identifier in SELECTED_PAPERS:
+        if identifier not in publications.citations:
+            errors.append(f"publications.html: missing selected-paper anchor #{identifier}")
+    for doi, key in RESEARCH_PAPERS.items():
+        if f"ref-{key}" not in publications.citations:
+            errors.append(f"publications.html: missing research-paper anchor #ref-{key}")
+        elif f"https://doi.org/{doi}" not in publications.citation_links[f"ref-{key}"]:
+            errors.append(f"publications.html: expected DOI {doi} for #ref-{key}")
+    return errors
+
+
 def validate_output(site):
     site = site.resolve()
     pages = {}
@@ -285,18 +329,7 @@ def validate_output(site):
         errors.extend(check_research(research, pages.get(Path("index.html"))))
     publications = pages.get(Path("publications.html"))
     if publications:
-        count = len(publications.citations)
-        if count != EXPECTED_BIBLIOGRAPHY_ENTRIES:
-            errors.append(
-                f"publications.html: expected {EXPECTED_BIBLIOGRAPHY_ENTRIES} "
-                f"bibliography entries, found {count}"
-            )
-        for identifier in SELECTED_PAPERS:
-            if identifier not in publications.citations:
-                errors.append(f"publications.html: missing selected-paper anchor #{identifier}")
-        for key in RESEARCH_PAPERS.values():
-            if f"ref-{key}" not in publications.citations:
-                errors.append(f"publications.html: missing research-paper anchor #ref-{key}")
+        errors.extend(check_bibliography(publications, ROOT))
     return errors
 
 
