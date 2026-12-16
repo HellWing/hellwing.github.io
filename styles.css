@@ -776,3 +776,137 @@ section.research-pillar {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Recruitment shares the existing hero and People page colours. */
+.home-opportunities,
+.group-vacancy {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  font: 0.92rem/1.5 var(--editorial-sans);
+}
+
+.home-opportunities {
+  margin-top: 1.4rem;
+}
+
+.home-opportunities a {
+  color: var(--mint);
+}
+
+.home-work-link {
+  font-weight: 700;
+}
+
+.home-opportunities a:focus-visible {
+  outline-color: var(--mint);
+}
+
+.home-opportunities :is(.notice-ref, .notice-label, .notice-scope) {
+  display: none;
+}
+
+.home-opportunities .group-vacancy {
+  color: #d2e0eb;
+  border-left: 1px solid #8399ac;
+  padding-left: 1rem;
+}
+
+.home-opportunities .group-vacancy a {
+  color: white;
+}
+
+#working-with-us .group-vacancy {
+  background: #edf2f1;
+  color: var(--ink);
+  border-left: 4px solid var(--teal);
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+}
+
+#working-with-us .group-vacancy a {
+  flex-basis: 100%;
+  color: var(--teal);
+  text-decoration: none;
+}
+
+#working-with-us .group-vacancy strong {
+  display: block;
+  font: 500 1.55rem/1.25 var(--editorial-serif);
+  margin-bottom: 0.4rem;
+  color: var(--ink);
+}
+
+#working-with-us .notice-label {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  font-weight: 650;
+}
+
+#working-with-us .notice-scope {
+  flex-basis: 100%;
+}
+
+#working-with-us .notice-ref {
+  color: var(--muted);
+}
+
+#working-with-us a:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 3px;
+}
+
+@media (max-width: 575.98px) {
+  .home-opportunities .group-vacancy {
+    flex-basis: 100%;
+    padding: 0;
+    border: 0;
+    row-gap: 0.1rem;
+  }
+}
+
+/* Allow for the pinned navbar when following a link from another page. */
+main:has(#working-with-us) section[id] {
+  scroll-margin-top: 5.25rem;
+}
+
+main:has(#working-with-us) section:target::before {
+  display: none;
+}
+
+#working-with-us a {
+  color: var(--teal);
+  text-underline-offset: 0.18em;
+}
+
+.work-links p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.4rem;
+  font: 600 0.92rem/2 var(--editorial-sans);
+}
+
+@media (max-width: 575.98px) {
+  .work-links p {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 0.25rem 0.6rem;
+  }
+
+  main:has(#working-with-us) .table {
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+}
+
+#working-with-us h3 {
+  color: var(--ink);
+  font: 500 1.6rem/1.2 var(--editorial-serif);
+  margin-top: 1.6rem;
+}
+
+#working-with-us #lucid p:first-of-type {
+  color: var(--ink);
+  font-weight: 600;
+}

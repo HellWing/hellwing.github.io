@@ -1,0 +1,15 @@
+```{=html}
+<template id="vacancy-record">
+  <div class="group-vacancy" data-nosnippet>
+    <a href="https://www.cft.edu.pl/en/praca/postdoc-hellwing-lucid-2026/">
+      <strong>LUCID postdoc in Warsaw</strong>
+      <span class="notice-label">Official CFT PAN notice and application instructions</span>
+    </a>
+    <span class="notice-date">Deadline <time datetime="2027-01-29"></time></span>
+    <span class="notice-ref">WH/34/2026</span>
+    <span class="notice-scope">The postdoc will use simulations to study how the abundance and motions of dwarf and satellite galaxies vary across the cosmic web.</span>
+  </div>
+</template>
+<noscript><a href="https://www.cft.edu.pl/en/praca-w-cft/">CFT PAN vacancies</a></noscript>
+<script src="assets/vacancy.js" defer></script>
+```

@@ -55,3 +55,9 @@ The archive now contains 28 public entries: eight podcast conversations, two tel
 - [EAGLE's release page](https://astro.dur.ac.uk/ICC/Eagle/database.php) and [Virgo's data directory](https://virgo.dur.ac.uk/Page_Data/Data/) establish the external archives, documentation and registered access conditions.
 
 No attributable public release was established for the old `gridbuilder`, COLAVERSE or MG Millennium download placeholders. They are omitted from the released-resource listings pending specific resources and access arrangements from the owner. Bibliography and research-project presentation are reserved for later editorial increments.
+
+## Work with us — checked 16 December 2026
+
+- [CFT PAN open positions](https://www.cft.edu.pl/en/praca-w-cft/) links to the [Warsaw LUCID notice WH/34/2026](https://www.cft.edu.pl/en/praca/postdoc-hellwing-lucid-2026/). The [NCN vacancy listing](https://www2.ncn.gov.pl/baza-ofert/?akcja=wyswietl&id=234953) confirms the 29 January 2027 deadline. Recheck before release, on 27 January and on 1 February 2027. See [vacancy maintenance](CONTRIBUTING.md#maintaining-the-featured-vacancy).
+- The CFT PAN notice describes LUCID (Local Universe Cosmic-web Inference of the Dark sector), its work with the Leibniz Institute for Astrophysics Potsdam, the planned model comparisons and the Warsaw role. The science describes the research aim. The institutional notice governs eligibility and applications.
+- [Simon Pfeifer’s COWS notebook](https://github.com/SimonPfeifer/cows/blob/master/docs/example.ipynb) illustrates filament extraction. [Feven Markos Hunde’s dissertation](https://www.cft.edu.pl/postepowania-doktorskie/feven-markos-hunde/) compares subhalo populations at fixed halo mass across web environments. These illustrate possible questions. [CFT PAN doctoral schools](https://www.cft.edu.pl/en/szkoly-doktorskie/) provides the institutional route for prospective applicants.

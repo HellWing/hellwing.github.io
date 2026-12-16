@@ -30,6 +30,12 @@ include-after-body:
 ::: {.home-actions}
 [Explore my research](#research){.home-button .home-button-primary} [About me](about.qmd){.home-button} [Publications](publications.qmd){.home-button} [CV](cv.qmd){.home-button}
 :::
+
+::: {.home-opportunities}
+[Work with us](supervision.qmd#working-with-us){.home-work-link}
+
+{{< include _vacancy.md >}}
+:::
 ::::
 
 :::::
@@ -191,7 +197,9 @@ The role of the cosmic environment in the interplay between dark matter, baryons
 
 Our group at CFT PAN combines large cosmological simulations with physical modelling and statistical analysis to understand dark matter, gravity and galaxy formation.
 
-[Research group and supervision](supervision.qmd) · [Institutional group page](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/)
+[People](supervision.qmd#group) · [Doctoral research](supervision.qmd#doctoral-research) · [Work with us](supervision.qmd#working-with-us) · [Contact](contact.qmd)
+
+[Institutional group page](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/)
 :::
 
 ::: {.home-detail}
