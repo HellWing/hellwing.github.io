@@ -42,7 +42,7 @@ A galaxy or halo is part of a larger dynamical system. In [Caught in the Cosmic 
 
 ## Research leadership and academic service
 
-My research group brings together numerical cosmology, modelling and statistical analysis. Its scientific programme spans gravity, dark matter, galaxy formation and the interpretation of survey data. I have held principal-investigator roles in projects funded by Poland's National Science Centre (NCN), including SONATA BIS, BEETHOVEN and OPUS, and an individual fellowship supported by the European Commission.
+My research group brings together numerical cosmology, modelling and statistical analysis. Its scientific programme spans gravity, dark matter, galaxy formation and the interpretation of survey data. I have held principal-investigator roles in projects funded by Poland's National Science Centre (NCN), including SONATA BIS, BEETHOVEN and OPUS, and an individual fellowship supported by the European Commission. I lead the Polish team in [LUCID](projects.qmd#lucid), a joint project with the Leibniz Institute for Astrophysics Potsdam.
 
 I served on the Executive Board of the Polish Astronomical Society from 2017 to 2021. In 2020 I initiated *Astronomia w Twoim domu*, the Society's series of online public lectures and discussions. My outreach also includes podcasts, television conversations and articles in *Delta*, *Urania* and *Academia*.
 

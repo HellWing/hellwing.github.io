@@ -1,5 +1,6 @@
 """Render the Quarto website and check its generated output offline."""
 
+import hashlib
 import re
 import subprocess
 import sys
@@ -219,6 +220,33 @@ def check_research(research, home):
     return errors
 
 
+def cv_main(html):
+    match = re.search(r"<main\b.*?</main>", html, re.DOTALL)
+    return match.group() if match else ""
+
+
+def cv_digest(html, pdf):
+    # Ignore changes to navigation, scripts and the rest of the site.
+    content = " ".join(cv_main(html).split()).encode("utf-8")
+    css = Path(__file__).with_name("cv-print.css").read_text(encoding="utf-8")
+    return hashlib.sha256(content + b"\0" + css.encode("utf-8") + b"\0" + pdf).hexdigest()
+
+
+def check_cv(site):
+    cv = site / "cv.html"
+    current = site / "assets/W_Hellwing_CV.pdf"
+    archive = site / "assets/Hellwing_CV_04_2024.pdf"
+    if not all(path.is_file() for path in (cv, current, archive)):
+        return []  # Already covered by the required page and asset checks.
+    pdf = current.read_bytes()
+    if pdf == archive.read_bytes():
+        return ["cv.html: current PDF duplicates the archived CV"]
+    expected = Path(__file__).with_name("cv.sha256")
+    if not expected.exists() or cv_digest(cv.read_text(encoding="utf-8"), pdf) != expected.read_text().strip():
+        return ["cv.html: CV and PDF are out of sync. Run scripts/build_cv.py after rendering."]
+    return []
+
+
 def validate_output(site):
     site = site.resolve()
     pages = {}
@@ -248,6 +276,7 @@ def validate_output(site):
             if error:
                 errors.append(error)
 
+    errors.extend(check_cv(site))
     contact = pages.get(Path("contact.html"))
     if contact:
         errors.extend(check_contact(contact))
@@ -292,7 +321,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Site validation passed (render, local links and assets, Contact URLs, Research, bibliography).")
+    print("Site validation passed (render, local links and assets, Contact URLs, CV, Research, bibliography).")
     return 0
 
 

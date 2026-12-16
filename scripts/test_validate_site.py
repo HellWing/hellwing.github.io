@@ -39,6 +39,18 @@ class OutputTests(unittest.TestCase):
         ):
             self.assertFalse((self.site / name).exists())
 
+    def test_outdated_cv_download(self):
+        self.replace("cv.html", 'class="cv-edition">', 'class="cv-edition">New edition ')
+        self.assert_rejected("cv.html: CV and PDF are out of sync")
+
+    def test_archived_cv_as_current(self):
+        shutil.copyfile(self.site / "assets/Hellwing_CV_04_2024.pdf", self.site / "assets/W_Hellwing_CV.pdf")
+        self.assert_rejected("cv.html: current PDF duplicates the archived CV")
+
+    def test_missing_professorial_order_link(self):
+        self.replace("cv.html", "https://eli.gov.pl/api/acts/MP/2026/914/text.pdf#page=2", "#top")
+        self.assert_rejected("cv.html: CV and PDF are out of sync")
+
     def test_unresolved_variable_in_generated_html(self):
         self.replace("index.html", "</main>", "<p>?var:missing</p></main>")
         self.assert_rejected("index.html: unresolved Quarto variable placeholder")

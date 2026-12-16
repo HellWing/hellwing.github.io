@@ -8,3 +8,52 @@ scholar: https://scholar.google.com/citations?user=gt1oyEIAAAAJ
 github: https://github.com/HellWing
 twitter: https://x.com/hellwing_astro
 
+# Award details shared by the CV and Projects. A decision date is not a grant period.
+awards:
+  lucid:
+    name: "LUCID"
+    title: "Local Universe Cosmic-web Inference of the Dark sector"
+    role: "Principal investigator, Polish team"
+    scheme: "NCN OPUS 30 LAP/Weave"
+    period: "Award announced 12 November 2026"
+    number: "2025/59/I/ST9/02182"
+    record: "https://ncn.gov.pl/sites/default/files/listy-rankingowe/opus30-lap-weave-pl-de-lr.pdf#page=4"
+  colab:
+    name: "COLAB"
+    title: "Cosmic Laboratory for Baryons and Dark Matter"
+    role: "Principal investigator"
+    scheme: "NCN OPUS 20"
+    period: "September 2021 – October 2025"
+    number: "2020/39/B/ST9/03494"
+    record: "https://projekty.ncn.gov.pl/en/?projekt_id=502196"
+  vertigo:
+    name: "VErTIGO"
+    title: "Velocities Testing Gravity and Cosmology"
+    role: "Principal investigator"
+    scheme: "NCN SONATA BIS 8"
+    period: "September 2019 – January 2025"
+    number: "2018/30/E/ST9/00698"
+    record: "https://projekty.ncn.gov.pl/en/?projekt_id=418767"
+  lustre:
+    name: "LUSTRE"
+    title: "Local Universe Testing Gravity and Dark Energy"
+    role: "Principal investigator, Polish team"
+    scheme: "NCN BEETHOVEN 3"
+    period: "August 2020 – December 2024"
+    number: "2018/31/G/ST9/03388"
+    record: "https://projekty.ncn.gov.pl/en/?projekt_id=427932"
+  dance:
+    name: "GalaxyDance"
+    title: "Dance of galaxies"
+    role: "Marie Skłodowska-Curie Individual Fellow"
+    scheme: "European Commission · Horizon 2020"
+    period: "September 2017 – September 2019"
+    number: "748525"
+    record: "https://cordis.europa.eu/project/id/748525"
+  sonata:
+    title: "Cosmic Web as a Probe of Dark Energy and Dark Matter"
+    role: "Principal investigator"
+    scheme: "NCN SONATA 1"
+    period: "December 2011 – December 2014"
+    number: "2011/01/D/ST9/01960"
+    record: "https://projekty.ncn.gov.pl/en/?projekt_id=146893"

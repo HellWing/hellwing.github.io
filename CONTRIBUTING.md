@@ -27,3 +27,19 @@ Home and People include the same `_vacancy.md` record. Keep the research descrip
 2. For a Warsaw call with a date-only deadline, edit the link, role, reference, short description and ISO date in the template. The date supplies both the displayed deadline and the final day in Europe/Warsaw. For a different time zone or a time-specific cutoff, adjust and test the rule before featuring the call.
 3. On withdrawal or closure, replace the contents of `_vacancy.md` with `<!-- No featured vacancy -->`. For an official extension, verify the new date before updating the record. Use a reviewed PR in either case. The browser hides expired notices even between releases. It cannot detect an early withdrawal or a change to the institutional notice.
 4. Run the normal checks above. To exercise both sides of the actual deadline in Chromium, run `python3 -B scripts/test_vacancy.py -v` with Python Playwright and its Chromium installed. The check runs against the local build and supports a custom executable via `CHROMIUM_PATH`. With scripts disabled, Home points to the institutional vacancies index. The general enquiry route always works.
+
+## Updating the public CV and project records
+
+1. Edit the facts and edition date in `cv.qmd`. For grants, update `awards` in `_variables.yml` and check both the CV and Projects. Verify roles, dates and identifiers with the funder. Check acknowledgements before attributing a paper. Keep award announcements distinct from grant periods. Review the LUCID heading when the public record gives a start date.
+2. Install Python Playwright, Chromium and the Liberation Sans and Serif fonts for local PDF creation. The browser may also be supplied via `CHROMIUM_PATH`. From the repository root run
+
+   ```sh
+   quarto render
+   python3 -B scripts/build_cv.py
+   python3 -B scripts/validate_site.py
+   python3 -B scripts/test_validate_site.py -v
+   python3 -B scripts/test_vacancy.py -v
+   ```
+
+3. Open the download from the rendered CV. Inspect both A4 pages, the order, contact links, project anchors and grant records. The generator prints the rendered CV offline with `scripts/cv-print.css` and absolute website links. Commit the updated `assets/W_Hellwing_CV.pdf` and `scripts/cv.sha256` together with the sources. Preserve the historical PDF at its original path.
+4. The standard validator checks a combined digest of the rendered CV main content, print stylesheet and published PDF. This catches stale downloads in CI without installing a browser there. Regenerate after changes to those inputs. After publication check the live download against the approved file.

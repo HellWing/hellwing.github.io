@@ -867,11 +867,11 @@ section.research-pillar {
 }
 
 /* Allow for the pinned navbar when following a link from another page. */
-main:has(#working-with-us) section[id] {
+main:has(#working-with-us, .cv-intro, .award) section[id] {
   scroll-margin-top: 5.25rem;
 }
 
-main:has(#working-with-us) section:target::before {
+main:has(#working-with-us, .cv-intro, .award) section:target::before {
   display: none;
 }
 
@@ -909,4 +909,77 @@ main:has(#working-with-us) section:target::before {
 #working-with-us #lucid p:first-of-type {
   color: var(--ink);
   font-weight: 600;
+}
+
+/* The online CV and awards use the same typography as the home page. */
+main:has(.cv-intro, .award) {
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+main:has(.cv-intro, .award) :is(h1, h2, h3) {
+  font-family: var(--editorial-serif);
+  font-weight: 400;
+  color: var(--navy);
+}
+
+main:has(.cv-intro, .award) a:not(.btn) {
+  color: var(--teal);
+  text-underline-offset: 0.18em;
+}
+
+.cv-intro {
+  margin-bottom: 1.4rem;
+  padding: clamp(1rem, 3vw, 1.6rem);
+  background: var(--paper);
+  border-top: 3px solid var(--teal);
+}
+
+.cv-intro p:first-child { margin-bottom: 0.45rem; }
+.cv-intro p:last-child { margin: 0; }
+.cv-name { font: clamp(1.7rem, 4vw, 2.2rem)/1.1 var(--editorial-serif); }
+.cv-edition {
+  color: var(--teal);
+  font: 650 0.78rem var(--editorial-sans);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+main:has(.cv-intro) table { table-layout: fixed; }
+main:has(.cv-intro) col { width: auto !important; }
+main:has(.cv-intro) :is(col, th):first-child {
+  width: 7.5rem !important;
+}
+
+main:has(.cv-intro) tr > :first-child {
+  color: var(--teal);
+  font-weight: 600;
+}
+
+.cv-awards p,
+section.award + section.award {
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--border);
+}
+
+section.award h3 {
+  margin-top: 1.6rem;
+  text-wrap: balance;
+}
+
+section.award + section.award h3 { margin-top: 0; }
+.award-role {
+  color: var(--teal);
+  font: 600 0.91rem/1.45 var(--editorial-sans);
+}
+
+@media (max-width: 575.98px) {
+  main:has(.cv-intro) :is(col, th):first-child {
+    width: 6.25rem !important;
+    padding-left: 0;
+  }
+  main:has(.cv-intro) td:first-child { padding-left: 0; }
+  .cv-name { font-size: clamp(1.38rem, 7vw, 1.7rem); }
+  .cv-intro a[href*="orcid.org"] { display: inline-block; }
+  .cv-intro p:has(a[href*="orcid.org"]) { font-size: 0.94rem; }
 }
