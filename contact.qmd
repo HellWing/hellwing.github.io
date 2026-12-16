@@ -6,6 +6,8 @@ title: Contact
 - Affiliation: {{< var affiliation >}}  
 - Location: {{< var location >}}
 
+For student projects, doctoral supervision, postdoctoral positions and collaborations, see [Working with us](supervision.qmd#working-with-us).
+
 **Elsewhere**  
 [GitHub]({{< var github >}}) · [ADS](https://ui.adsabs.harvard.edu/search/q=orcid%3A{{< var orcid >}}) · [ORCID](https://orcid.org/{{< var orcid >}}) · [Scholar]({{< var scholar >}})
 

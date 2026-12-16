@@ -37,3 +37,13 @@ The method is described in Simon Pfeifer, Noam I. Libeskind, Yehuda Hoffman, Woj
 | Naidoo et al. (2023), constrained local simulations, arXiv v2 Fig. 5 | The exact arXiv v2 identifies CC BY 4.0. Fig. 5 and its caption describe the authors' density maps and displacement arrows. Source downloads were denied. No rights determination was made for the APS figure. [arXiv v2](https://arxiv.org/html/2209.14386v2), [APS article](https://doi.org/10.1103/PhysRevD.107.043533) | Complete Fig. 5 from arXiv v2 with shared colour scale and coordinate units, or a cleared original file from the authors. |
 | Drozda et al. (2025), counts-in-ellipsoids diagram and distributions | The arXiv anisotropic counts-in-cells record identifies CC BY 4.0. The exact journal figure terms and the source version of the existing screenshot are unconfirmed. No full panel was acquired. [arXiv preprint](https://arxiv.org/html/2506.01762), [APS paper](https://doi.org/10.1103/71cc-223l) | Complete Fig. 1 from the licensed preprint or a cleared original file. |
 | COWS journal Fig. 1 or 2 | The institutional record provides an article copy. Journal-figure reuse terms and a standalone figure were unconfirmed. The first-party repository outputs above were acquired and licensed independently. [UCL record](https://discovery.ucl.ac.uk/id/eprint/10165841/) | Optional journal panel with version-specific reuse terms. |
+
+## Sprint 05 review captures — 16 December 2026
+
+The three PNGs in `_review/sprint-05/` are Chromium screenshots of this branch’s local Quarto render, excluded from the published site. The preview clock straddles midnight in Warsaw after the stated deadline. No scientific figures or third-party media were added.
+
+| File | View | Capture dimensions |
+| --- | --- | --- |
+| `home-open.png` | Homepage links on the closing day | 650 × 167 |
+| `home-closed.png` | The same links after expiry | 650 × 167 |
+| `people-mobile.png` | Working with us and the vacancy at a 390 px viewport width | 390 × 462 |

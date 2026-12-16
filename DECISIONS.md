@@ -33,3 +33,9 @@
 - The owner approved locking the recent updates and publishing them. Freeze the reviewed public content at `640f7f5`; release bookkeeping may update these project records without reopening the editorial scope.
 - Squash-merge PR #4 into `main` after successful validation of the final branch revision, then verify the Pages deployment and the live content.
 - Keep the remaining archive research, downloadable CV refresh, original scientific visuals, papers and project-presentation work on the roadmap for later increments. The existing visual-review limitation remains recorded; do not claim a browser check that has not been performed.
+
+## 16 December 2026 — Work with us
+
+- Keep People as the group and supervision page. Use its existing `#working-with-us` address from Home, Contact and the More menu. Retain the identity, research strands, people and public URLs.
+- Show a single dated vacancy on Home and People. The link goes straight to the institution. Keep the transient record out of site search. After the Warsaw deadline, retain the science, student examples, contact and general recruitment routes.
+- Treat student examples as illustrations. Funding, admission and formal application requirements belong to the relevant institutional calls.

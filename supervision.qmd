@@ -1,6 +1,9 @@
 ---
 title: "People and supervision"
-description: "The Computational Cosmology Group in Warsaw, doctoral research, and the work of former students and postdoctoral colleagues."
+smooth-scroll: false
+include-after-body:
+  text: '<script type="module" src="assets/home-navigation.js"></script>'
+description: "Meet the Computational Cosmology Group in Warsaw. Explore student projects, doctoral supervision, postdoctoral research and collaboration."
 ---
 
 ## Computational Cosmology Group {#group}
@@ -8,6 +11,8 @@ description: "The Computational Cosmology Group in Warsaw, doctoral research, an
 I lead the Computational Cosmology Group at the Center for Theoretical Physics of the Polish Academy of Sciences in Warsaw, with [Maciej Bilicki](https://www.cft.edu.pl/pracownik/mbilicki/) as co-leader. We bring together numerical simulations, physical modelling and astronomical surveys to investigate dark matter, gravity and the formation of cosmic structure.
 
 The connection between theory and observations is central to this work. Simulations let us follow dark matter and galaxy motions in controlled numerical experiments; survey catalogues let us ask whether those predictions describe the observed Universe. Our research combines these approaches with statistical methods and machine learning.
+
+[Working with us](#working-with-us) · [Doctoral research](#doctoral-research) · [Contact](contact.qmd)
 
 ### Current group members in Warsaw {#colleagues-and-researchers-in-warsaw}
 
@@ -67,8 +72,36 @@ Former postdoctoral colleagues have contributed to our work on cosmic structure,
 
 ## Working with us {#working-with-us}
 
-Research projects can involve designing simulations, developing numerical and statistical methods, analysing large data sets and interpreting the results in terms of physical models. Examples include galaxy velocity statistics, halo and subhalo populations, cosmic-web environments and constrained simulations of the nearby Universe.
+::: {.work-links}
+[MSc projects](#msc-projects) [PhD supervision](#phd-supervision) [Postdocs](#postdoctoral-research) [Collaborations](#collaborations)
+:::
 
-For enquiries about research collaboration, doctoral supervision or a student project, please [contact me](contact.qmd) with a short description of your scientific interests and experience. Formal opportunities and recruitment conditions are set out in the relevant institutional announcements.
+{{< include _vacancy.md >}}
 
-[Research](research.qmd) · [Funded projects](projects.qmd) · [Teaching](teaching.qmd) · [Publications](publications.qmd)
+For scientific questions and project enquiries, email [{{< var email >}}](mailto:{{< var email >}}). To apply, follow the instructions in the [CFT PAN vacancy notices](https://www.cft.edu.pl/en/praca-w-cft/).
+
+### LUCID and the nearby Universe {#lucid}
+
+How much do the numbers and motions of nearby dwarf galaxies depend on the nature of dark matter, and how much on our place in the cosmic web?
+
+In LUCID, observations of the nearby Universe constrain the initial conditions of our simulations. We aim to reproduce the Local Group, the Virgo cluster and nearby filaments and voids in each model. With colleagues at the Leibniz Institute for Astrophysics Potsdam, we will compare predictions for this neighbourhood in standard ΛCDM and in models with warm dark matter, massive neutrinos or modified gravity.
+
+### MSc projects {#msc-projects}
+
+Where does one cosmic filament end and the next begin? [Simon Pfeifer’s COWS notebook](https://github.com/SimonPfeifer/cows/blob/master/docs/example.ipynb) shows how to trace individual filaments in a simulation. If you would like to explore a question like this for your thesis, tell me about your degree programme, your timetable and any programming or data analysis you have tried.
+
+### PhD supervision {#phd-supervision}
+
+At fixed halo mass, how does the number of dark matter subhaloes vary between filaments and voids? [Feven Markos Hunde’s doctoral thesis](https://www.cft.edu.pl/postepowania-doktorskie/feven-markos-hunde/) is one example of [doctoral research in the group](#doctoral-research).
+
+When you write, describe your MSc research, the question you would like to pursue and when you could start. See [CFT PAN’s doctoral schools](https://www.cft.edu.pl/en/szkoly-doktorskie/) for admissions information. Funding depends on the individual call.
+
+### Postdoctoral research {#postdoctoral-research}
+
+For questions about an advertised position, include the reference number and tell me how your work relates to the project. If you are considering a fellowship with the group, outline your research idea, its connection to [our work](research.qmd) and the submission deadline.
+
+### Collaborations {#collaborations}
+
+What would you like to measure or predict? If you want to compare a galaxy survey with simulations, for example, describe how you selected the galaxies and which observable you have in mind.
+
+[Contact details](contact.qmd) · [Meet the group](#group) · [Teaching](teaching.qmd) · [Research software](software.qmd) · [Simulation data](data.qmd)

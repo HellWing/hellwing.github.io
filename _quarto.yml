@@ -38,8 +38,8 @@ website:
             href: data.qmd
           - text: Teaching
             href: teaching.qmd
-          - text: Supervision
-            href: supervision.qmd
+          - text: Work with us
+            href: supervision.qmd#working-with-us
           - text: News
             href: news.qmd
           - text: Contact
