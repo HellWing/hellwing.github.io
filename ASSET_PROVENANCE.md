@@ -91,3 +91,9 @@ Jessi Cisewski-Kehe, Brittany Terese Fasy, Wojciech Hellwing, Mark R. Lovell, Pa
 | `coco-wdm.jpg` | 1b · COCO-WDM | 775,928 | `b6cc13d76c5d7d260db8f729c5c6c58b4d42d3251e97b37e5554fb6dd7189ca5` |
 
 Both 1080 × 1080 JPEGs are unmodified embedded images extracted with `pdfimages -all -f 3 -l 3` (objects 138 and 139). The source PDF has SHA-256 `1daad290f97ba8dfed6c0ecd21c9103c85354a61b39c9ac1754a42676412cc48`. The website supplies new labels, alternative text and a caption. It preserves the full field, colours and circles at every display size. The single-panel views use an identical scale. Links open the original images.
+
+## Sprint 09 review captures · 17 December 2026
+
+The seven WebP files in [`_review/sprint-09/`](_review/sprint-09/) show the [Quarto render reviewed in Chromium](https://github.com/HellWing/hellwing.github.io/actions/runs/50025669743/job/154210092870) at [a6008e8](https://github.com/HellWing/hellwing.github.io/commit/a6008e855a0fa71d14ea9b0819de2716e928c2ac). The Home, People and COCO pairs use 1366 × 900 and 390 × 900 viewports. The COCO particle diagram uses 1200 × 900. These are review images for GitHub, excluded from Pages.
+
+The portrait credit and use on this site remain as recorded above. The COCO screenshots show the [Cisewski-Kehe et al. (2022) maps](https://arxiv.org/pdf/2204.00443v1#page=3) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), scaled and recompressed within the browser captures. The particle diagram is the schematic documented above.
