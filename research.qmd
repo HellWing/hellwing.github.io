@@ -9,17 +9,58 @@ smooth-scroll: false
 ---
 
 :::::::: {.research-page}
-:::: {.research-hero}
-::: {.research-shell}
+:::::: {.research-hero}
+::::: {.research-shell .with-atlas}
 
+::: {.simulation-copy}
 [Research]{.research-kicker}
 
 # Fundamental physics through cosmic structure
 
 My research asks how the formation and dynamics of cosmic structure can reveal the fundamental properties of the Universe. We use cosmological simulations, physical modelling and statistical analysis to test gravity, investigate dark matter and understand how the cosmic environment shapes galaxies.
 
+```{=html}
+<div class="simulation-jumps">
+  <a href="#halo-environment">Compare haloes <span aria-hidden="true">↓</span></a>
+  <a href="#simulation-films">Watch simulations <span aria-hidden="true">↓</span></a>
+</div>
+```
 :::
-::::
+
+```{=html}
+<figure id="web-atlas" aria-label="Five views of the COCO and COLOR simulation volume">
+  <div class="atlas-head"><strong>COCO / COLOR</strong><span>70.4 <i>h</i>⁻¹ Mpc across</span></div>
+  <a class="atlas-image" href="assets/science/web-density.png" title="Open the full-resolution image">
+    <img width="898" height="899" src="assets/science/web-density.png"
+      alt="Dark strands meet at dense knots. Two particularly bright concentrations lie near the right edge.">
+  </a>
+  <div class="atlas-views" role="group" aria-label="Choose a simulation map">
+    <a href="assets/science/web-density.png" aria-current="true"
+       data-note="Look for the bright knot at the lower right. Can you find it in the NEXUS+ map?">Density</a>
+    <a href="assets/science/web-nexus.png"
+       data-note="NEXUS+ identifies the red knot as a node. Blue walls enclose many of the filaments."
+       data-alt="A red node near the lower right sits at the intersection of several yellow branches among blue walls.">NEXUS+</a>
+    <a href="assets/science/web-filaments.png"
+       data-note="With the walls hidden, a network of filaments appears throughout the volume."
+       data-alt="Orange strands form a web, with several thick branches converging to the right of centre.">Filaments</a>
+    <a href="assets/science/web-walls.png"
+       data-note="These sheets of matter form the boundaries of large, underdense regions called voids."
+       data-alt="Blue surfaces curve around the voids. The walls appear folded where several sheets meet.">Walls</a>
+    <a href="assets/science/web-nodes.png" data-component="nodes"
+       data-note="Nodes occupy just 0.045% of this volume. Many lie where filaments meet."
+       data-alt="Sparse red points mark the nodes. A prominent group lies to the right of centre.">Nodes</a>
+  </div>
+  <figcaption>
+    <span class="atlas-note" role="status">Look for the bright knot at the lower right. Can you find it in the NEXUS+ map?</span>
+    <a href="https://arxiv.org/pdf/2011.08840v3#page=3">Hellwing et al. (2021), Figs. 1–2</a>
+    <span class="atlas-stat" hidden> · <a href="https://arxiv.org/pdf/2011.08840v3#page=5">Node fraction, Fig. 3</a></span>
+  </figcaption>
+</figure>
+<script defer src="assets/web-atlas.js"></script>
+```
+
+:::::
+::::::
 
 ```{=html}
 <nav class="research-index" aria-label="On this page">
@@ -232,6 +273,44 @@ The V-web uses local velocity shear to classify environments. We studied a norma
 
 Does a halo in a filament form differently from one of the same mass in a void? My colleagues and I used COCO and its parent simulation, COLOR, to compare haloes across six orders of magnitude in mass. At low masses, haloes in filaments typically formed earlier and were more centrally concentrated than those in voids. Differences in shape and spin were much smaller.
 
+```{=html}
+<figure id="halo-environment" aria-label="Haloes in filaments and voids">
+  <div class="halo-explorer" hidden>
+    <strong class="halo-title">How does a halo’s environment affect its growth?</strong>
+    <div class="halo-controls" role="radiogroup" aria-label="Halo property">
+      <label><input type="radio" name="halo-property" value="concentration" checked><span>Concentration</span></label>
+      <label><input type="radio" name="halo-property" value="formation"><span>Formation time</span></label>
+    </div>
+    <div class="halo-key">
+      <span class="halo-filaments">Filaments <b></b></span>
+      <span class="halo-voids">Voids <b></b></span>
+    </div>
+    <div class="halo-measure"></div>
+    <div class="halo-chart">
+      <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+      <input type="range" min="0" max="100" step="1" value="28" aria-label="Present-day halo mass, logarithmic scale">
+    </div>
+    <div class="halo-mass">Present-day mass <i>M</i><sub>200</sub> = <b></b> <i>h</i>⁻¹ M<sub>☉</sub></div>
+    <div class="halo-explain"></div>
+    <span class="visually-hidden" role="status" aria-atomic="true"></span>
+  </div>
+  <div class="halo-summary">
+    <strong>How does a halo’s environment affect its growth?</strong>
+    At a present-day mass of 10⁹ <i>h</i>⁻¹ M<sub>☉</sub>, the fitted median concentration
+    of relaxed haloes is 13.63 in filaments and 11.75 in voids, using <i>M</i><sub>200</sub>.
+    Using friends-of-friends masses instead, the fitted mean redshift at which the main
+    progenitor reached half its present mass is 2.68 in filaments and 1.70 in voids.
+    A higher redshift means earlier assembly.
+  </div>
+  <figcaption>
+    The curves show fits to the COCO and COLOR simulations. Individual haloes scatter around these trends.
+    <span class="research-figure-credit"><a href="https://arxiv.org/pdf/2011.08840v3#page=8">Hellwing et al. (2021), Table I</a> ·
+    <a href="https://arxiv.org/pdf/2011.08840v3#page=10">Table II</a></span>
+  </figcaption>
+</figure>
+<script defer src="assets/halo-environment.js"></script>
+```
+
 Feven Markos Hunde, Maciej Bilicki and I then asked how the cosmic web might affect searches for dark matter annihilation. If dark matter particles annihilate, dense subhaloes can amplify the expected signal. In our fiducial model, this *boost factor* for haloes in voids was about one third below the cosmic mean at the same host mass.
 
 [Hellwing et al. (2021), Phys. Rev. D 103, 063517](https://doi.org/10.1103/PhysRevD.103.063517) · [Markos Hunde et al. (2026), Phys. Rev. D 114, 083534](https://doi.org/10.1103/b7hg-cpmf) · [Bibliography](publications.qmd#ref-MarkosHunde2026Boost)
@@ -262,6 +341,27 @@ Persistent homology describes the topology of simulated subhalo distributions an
 ::: {.research-details}
 
 Controlled numerical experiments underpin all three research directions. We use N-body simulations, analyses of hydrodynamical simulations, constrained initial conditions, web classification and statistical modelling to connect theoretical predictions to observables. Comparing simulations with different physical assumptions helps us identify signatures of cosmological models and assess the limits of individual statistics.
+
+```{=html}
+<div id="simulation-films">
+  <h3>Simulations in motion</h3>
+  <p>These two films from the CLUES collaboration follow gas, stars and dark matter in simulations of the Local Group, the neighbourhood of the Milky Way and Andromeda.</p>
+  <div class="simulation-film">
+    <a href="https://www.clues-project.org/misc/movies/localvolume/LG7Mpc_gas_dm_stars.mp4"><span class="simulation-play" aria-hidden="true"></span>Where are the stars?<small>MP4 · 0:41</small></a>
+    <p>In this present-day view, gas traces a network of filaments. Stars cluster near the centres of dark matter haloes.</p>
+    <small>Peter Creasey, Cecilia Scannapieco and the CLUES team · <a href="https://www.clues-project.org/cms/images-and-movies/local-volume/">Local Volume</a></small>
+  </div>
+  <div class="simulation-film">
+    <a href="https://www.clues-project.org/misc/movies/cosmicwebstripping/movie4.mp4"><span class="simulation-play" aria-hidden="true"></span>How can a dwarf galaxy lose its gas?<small>MP4 · 1:10</small></a>
+    <p>Watch galaxy 17 as it crosses a sheet of matter. The flow of gas past the galaxy strips away much of its gaseous halo.</p>
+    <small>Alejandro Benítez-Llambay, Mario Abadi, Julio Navarro and the CLUES team · <a href="https://www.clues-project.org/cms/images-and-movies/cosmic-web-stripping/">Cosmic web stripping, film 4</a></small>
+  </div>
+  <div class="simulation-film">
+    <a href="https://www.youtube.com/watch?v=avNSpOe1UsA"><span class="simulation-play" aria-hidden="true"></span>How do we simulate the Universe?<small>YouTube</small></a>
+    <p>My lecture on cosmological simulations at the <a href="teaching.html#summer-schools">3rd Cosmology School in Kraków</a> in 2017.</p>
+  </div>
+</div>
+```
 
 [Software](software.qmd) · [Data](data.qmd) · [Browse publications](publications.qmd)
 

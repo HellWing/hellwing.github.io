@@ -115,3 +115,26 @@ Wojciech A. Hellwing supplied these eleven photographs from his collection and a
 | hunde-defence | Feven Markos Hunde’s doctoral defence | CFT PAN, Warsaw · 23 October 2026 | 716x1600 / 367x820 |
 | krakow-school | Cosmological simulations | 3rd Cosmology School, Kraków · 12 July 2017 | 901x1600 / 462x820 |
 | swieradow | From black holes to dark energy | Świeradów-Zdrój · 2 October 2020 | 1800x1012 / 820x461 |
+
+## Research plots and video links · 17 December 2026
+
+The original SVG plots in `assets/halo-environment.js` evaluate published fits from [Hellwing et al. (2021), Tables I and II](https://arxiv.org/pdf/2011.08840v3#page=8). With x equal to the selected mass divided by the break mass, the relations below apply for x ≤ 1. The lines show fitted trends. Neither individual halo measurements nor uncertainties on the parameters are inferred.
+
+| Quantity | Filaments | Voids |
+| --- | --- | --- |
+| Median c₂₀₀ against M₂₀₀ | 9.97 × x^(-0.076) | 9.72 × x^(-0.046) |
+| Mean half-mass redshift against friends-of-friends mass | 2.54 × x^(-0.09) − 1 | 2.37 × x^(-0.032) − 1 |
+
+The [Local Volume film](https://www.clues-project.org/cms/images-and-movies/local-volume/) credits Peter Creasey, Cecilia Scannapieco and the CLUES team. [Cosmic web stripping, film 4](https://www.clues-project.org/cms/images-and-movies/cosmic-web-stripping/) credits Alejandro Benítez-Llambay, Mario Abadi, Julio Navarro and the CLUES team. The [lecture](https://www.youtube.com/watch?v=avNSpOe1UsA) is hosted by Cosmology School. All three are external links. The site stores no video, poster or player.
+
+### COCO and COLOR maps
+
+Original PNGs from [Hellwing et al. (2021), Figs. 1–2](https://arxiv.org/pdf/2011.08840v3#page=3), obtained from the [v3 author source archive](https://arxiv.org/src/2011.08840v3). Each file is identical to the corresponding author original. The names have changed for the website. The site owner authorised these five files on 17 December 2026 with credit to Hellwing et al. (2021), Figs. 1–2. No general reuse licence is implied.
+
+| Website file | Paper | Pixels | SHA-256 |
+| --- | --- | --- | --- |
+| `assets/science/web-density.png` | 1, left | 898 × 899 | `74a2a63c492277fccdb9c2fe99f8dbf1826dd258056a5134446ac301d3442d0a` |
+| `assets/science/web-nexus.png` | 1, right | 714 × 714 | `45ebf3bf3fb04920ab6c34b4775ca823b8d7acbcedc79008bfdf26b365bac40d` |
+| `assets/science/web-filaments.png` | 2, upper right | 714 × 714 | `379da870f776a83c534a5cca9761edb55f676e0e6f04f029476e6a23e3d8425e` |
+| `assets/science/web-walls.png` | 2, lower | 714 × 714 | `fc0dbe800b0244b537fc25bab996c7d9a4798310bc2c6af3db070bdee8e6e92c` |
+| `assets/science/web-nodes.png` | 2, upper left | 637 × 632 | `ff1fb3f12865373ee84eec2e6552d2d2a55017a8435021999ddb6e20f7a81df7` |
