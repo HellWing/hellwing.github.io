@@ -8,22 +8,22 @@ description: "Meet the Computational Cosmology Group in Warsaw. Explore student 
 
 ## Computational Cosmology Group {#group}
 
-I lead the Computational Cosmology Group at the Center for Theoretical Physics of the Polish Academy of Sciences in Warsaw, with [Maciej Bilicki](https://www.cft.edu.pl/pracownik/mbilicki/) as co-leader. We bring together numerical simulations, physical modelling and astronomical surveys to investigate dark matter, gravity and the formation of cosmic structure.
-
-Which galaxies should a survey observe when their distances are still unknown? In a [preprint on target selection for WAVES-Wide](https://arxiv.org/abs/2510.11132v3), Gursharanjit Kaur and colleagues used photometry in nine bands to estimate the probability that a galaxy lies below the survey’s redshift limit of 0.2.
-
-In simulations we can ask how the abundance of dark matter clumps inside a halo depends on its surroundings. [Feven Markos Hunde’s work on subhaloes](research.qmd#caught-in-the-cosmic-web) compares haloes of the same mass in filaments, walls and voids.
+I lead the group at the Center for Theoretical Physics of the Polish Academy of Sciences in Warsaw, with [Maciej Bilicki](https://www.cft.edu.pl/pracownik/mbilicki/) as co-leader. We combine simulations, physical modelling and galaxy surveys to study dark matter, gravity and the growth of cosmic structure.
 
 [Working with us](#working-with-us) · [Doctoral research](#doctoral-research) · [Teaching](teaching.qmd) · [Contact](contact.qmd)
+
+**Which galaxies should a survey observe?** Before measuring a spectrum, astronomers often have only images to go on. In a [preprint on target selection for WAVES-Wide](https://arxiv.org/abs/2510.11132v3), Gursharanjit Kaur and colleagues used photometry in nine bands to estimate the probability that a galaxy lies below the survey’s redshift limit of 0.2.
+
+**Does a halo’s environment affect how many smaller clumps it contains?** In her [work on dark matter subhaloes](research.qmd#caught-in-the-cosmic-web), Feven Markos Hunde compared simulated haloes of the same mass in filaments, walls and voids.
 
 ### Current group members in Warsaw {#colleagues-and-researchers-in-warsaw}
 
 | Researcher | Role and research |
 |:--|:--|
-| [Maciej Bilicki](https://www.cft.edu.pl/pracownik/mbilicki/) | Group co-leader; observational cosmology, galaxy surveys and cosmological applications of photometric data. |
+| [Maciej Bilicki](https://www.cft.edu.pl/pracownik/mbilicki/) | Group co-leader studying cosmology with photometric galaxy surveys. He leads CFT PAN’s contribution to [GWCats](https://cordis.europa.eu/project/id/101299291), which combines galaxy redshifts with distances measured using gravitational waves. |
 | [Szymon Nakoneczny](https://www.cft.edu.pl/pracownik/dr-szymon-nakoneczny/) | Researcher working on a project led by Maciej Bilicki within our shared group; observational cosmology, machine learning, photometric redshifts and inference from large astronomical data sets. |
 | [Gursharanjit Kaur](https://www.cft.edu.pl/pracownik/gursharanjitk/) | Doctoral researcher working on a project led by Maciej Bilicki within our shared group; automated classification and target selection for the 4MOST WAVES survey. |
-| [Priyanka Jalan](https://www.cft.edu.pl/en/pracownik/pjalan/) | Principal investigator leading her own funded project within the group; machine learning, photometric redshifts and the intergalactic medium. |
+| [Priyanka Jalan](https://www.cft.edu.pl/en/pracownik/pjalan/) | Principal investigator of an [NCN SONATA 21 project](https://projekty.ncn.gov.pl/en/?projekt_id=661407) using machine learning to study absorption lines in quasar spectra. She also works on photometric redshifts and the intergalactic medium. |
 
 [Victoria Bryke](https://www.cft.edu.pl/en/pracownik/victoria-bryke/), [Jakub Marek](https://www.cft.edu.pl/en/pracownik/jakub-marek/) and [Jan Szypulski](https://www.cft.edu.pl/en/pracownik/jan-szypulski/) are active members of the group. Institutional contact information is available in the [CFT personnel directory](https://www.cft.edu.pl/en/pracownicy/) and [group profile](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/).
 

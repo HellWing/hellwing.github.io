@@ -57,7 +57,10 @@ class VisitorTests(BrowserTestCase):
     def test_coco_comparison_without_scripts(self):
         for width in (320, 390, 1366):
             with self.subTest(width=width):
-                page = self.page(viewport={"width": width, "height": 844}, java_script_enabled=False)
+                page = self.browser.new_page(
+                    viewport={"width": width, "height": 844}, java_script_enabled=False
+                )
+                self.addCleanup(page.close)
                 page.goto(self.root + "research.html#copernicus-complexio")
                 figure = page.locator("#coco-maps")
                 panels = figure.locator("img:visible")
@@ -77,6 +80,7 @@ class VisitorTests(BrowserTestCase):
                 figure.get_by_label("Both", exact=True).check()
                 self.assertEqual(panels.count(), 2)
                 self.assertTrue(figure.locator('a[href$="licenses/by/4.0/"]').is_visible())
+                page.wait_for_load_state("networkidle")
                 self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
 
     def test_evaluator(self):

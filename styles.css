@@ -230,6 +230,8 @@ footer.footer .nav-footer strong {
   color: var(--mint);
 }
 
+.home-kicker .home-divider { margin-inline: 0.55em; }
+
 .concept-home .home-hero h1 {
   margin-block: 0.75rem 0.6rem;
   color: white;
