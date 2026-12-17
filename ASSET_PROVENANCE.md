@@ -97,3 +97,21 @@ Both 1080 × 1080 JPEGs are unmodified embedded images extracted with `pdfimages
 The seven WebP files in [`_review/sprint-09/`](_review/sprint-09/) show the [Quarto render reviewed in Chromium](https://github.com/HellWing/hellwing.github.io/actions/runs/50025669743/job/154210092870) at [a6008e8](https://github.com/HellWing/hellwing.github.io/commit/a6008e855a0fa71d14ea9b0819de2716e928c2ac). The Home, People and COCO pairs use 1366 × 900 and 390 × 900 viewports. The COCO particle diagram uses 1200 × 900. These are review images for GitHub, excluded from Pages.
 
 The portrait credit and use on this site remain as recorded above. The COCO screenshots show the [Cisewski-Kehe et al. (2022) maps](https://arxiv.org/pdf/2204.00443v1#page=3) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), scaled and recompressed within the browser captures. The particle diagram is the schematic documented above.
+
+## Photography review · 17 December 2026
+
+Wojciech A. Hellwing supplied these eleven photographs from his collection and approved their publication on this site on 17 December 2026. Individual photographer credits were not supplied. No general reuse licence is implied. WebP derivatives preserve framing, omit EXIF and XMP, and use the stem below with `.webp` and `-small.webp` in `assets/photos/`. The original files stay private.
+
+| Stem | Caption | Date and place | Full and small dimensions |
+| --- | --- | --- | --- |
+| jungfrau | Crossing the glacier | Jungfrau region, Switzerland · July 2026 | 1800x1354 / 820x617 |
+| fleischbank | At the belay | Fleischbank, Austria · August 2022 | 1200x1600 / 615x820 |
+| tatra-ropes | Looking down the pitch | Tatras · February 2024 | 901x1600 / 462x820 |
+| tatra-frost | “Full Scottish conditions” | Tatras · March 2025 | 1201x1600 / 616x820 |
+| rock | On the rock | July 2023 | 901x1600 / 462x820 |
+| annapurna | On the Annapurna Circuit | Nepal · April 2024 | 1800x457 / 820x208 |
+| group-dinner | Group dinner during Adi Nusser’s visit | Warsaw · 6 June 2024 | 1800x1012 / 820x461 |
+| olex-eas | Edward Olex presenting his work on baryon acoustic oscillations | EAS Annual Meeting, Lausanne · 3 July 2026 | 1800x1354 / 820x617 |
+| hunde-defence | Feven Markos Hunde’s doctoral defence | CFT PAN, Warsaw · 23 October 2026 | 716x1600 / 367x820 |
+| krakow-school | Cosmological simulations | 3rd Cosmology School, Kraków · 12 July 2017 | 901x1600 / 462x820 |
+| swieradow | From black holes to dark energy | Świeradów-Zdrój · 2 October 2020 | 1800x1012 / 820x461 |

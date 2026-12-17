@@ -29,10 +29,11 @@ Update the site when verified events occur. Check recent publications, external 
 
 ## Scientific visuals and upkeep
 
-[The first update after v1.0](https://github.com/HellWing/hellwing.github.io/pull/9) brings the profile portrait to Home, connects group members to their work and compares the cold and warm COCO simulations. Check the original panels, keyboard operation, narrow layouts and visitor routes before publication. Keep the existing recruitment and CV review dates.
+[Sprints 09 and 10](https://github.com/HellWing/hellwing.github.io/pull/9) were approved together on 17 December 2026. Sprint 09 adds the homepage portrait, the COCO comparison and the group research update. Sprint 10 adds six mountain photographs to Profile, three images to People and one each to Teaching and Outreach. The dated group photograph records a visit and the membership directory remains the current roster.
+
+The pull request records the build and deployment checks. When replacing a photograph, check the credit, date, alternative text and both WebP sizes. Test the viewer by keyboard, the direct links with scripts disabled and the gallery layouts on narrow screens. Keep the existing recruitment and CV review dates.
 
 ## Later improvements
 
-- Add a dated group photograph when the selected file, credit and permission are confirmed.
 - Extend the radio and teaching archives as additional records become available.
 - Consider further software and data resources when release and access conditions are clear.

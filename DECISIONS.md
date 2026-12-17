@@ -67,3 +67,11 @@
 - In response to the request for a visible portrait, show the existing profile photograph beside the name on Home as well. Keep the approved introduction, identity, recruitment paths and typographic sharing card.
 - Link group members to specific research while retaining the confirmed roles and alumni distinctions. Date any future group photographs so that a photograph cannot be mistaken for a membership list.
 - Present the matching cold and warm COCO projections together on Research. Keep the complete panels and annotations from the CC BY preprint. The optional switch uses the same frame for each model and defaults to displaying both. Separate the mass-resolution calculation from the maps. Retain the COWS example and all three research strands.
+
+## 17 December 2026 — Photography review
+
+- Publish the eleven approved photographs together with the homepage portrait, scientific visualisations and group research updates in [PR 9](https://github.com/HellWing/hellwing.github.io/pull/9).
+
+- Keep personal photography on Profile after Academic records. Use the existing page and a short link from the introduction.
+- Distinguish the dated Warsaw group visit from the membership directory. Place presentations with doctoral research, teaching and public engagement as appropriate.
+- Retain the full frame. Offer image links as the baseline and a keyboard-accessible viewer in supported browsers. Publish only approved derivatives and credits. Keep unselected images and camera data outside the repository.
