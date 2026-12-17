@@ -52,3 +52,11 @@
 - Maintain one dated bibliography in `pubs.bib`. No Quarto page reads `pub.bib`. Retain that historical path as a checked copy for external users. An existing citation key remains stable when a paper is published or its ADS identifier changes.
 - Pair versions using identifiers and checked publication evidence. Preserve both links when two old keys describe the same work. Keep distinct papers, meeting contributions, data and software identifiable. Record totals include all these categories and carry no claim of completeness or peer review.
 - Keep the full list and all links in static HTML. The optional filters run in the browser. The [source register](EDITORIAL_SOURCES.md) records the changes and evidence.
+
+## 17 December 2026 — Discovery and sign-off
+
+- Keep People as the group page. Work with us leads to its opportunities section. Give Contact a direct menu entry and link to practical student guidance and the press contact from the relevant pages.
+- Present courses with their institution, semester and audience. Give named learning resources and a concrete task. Keep the existing Teaching anchors for shared links.
+- Retain the former News address and its original post as a dated archive linked in the footer. Recent work belongs on Publications and Projects. Time-limited vacancies belong in the shared vacancy record.
+- Use the site root as the preferred home address. Each page has one canonical URL, a distinct description and a sharing preview. Use an original typographic card for links so no scientific panel is seen outside its explanatory context.
+- Sign-off requires checks on the approved live revision. External profile changes, indexing and search ranking are separate from the website release.

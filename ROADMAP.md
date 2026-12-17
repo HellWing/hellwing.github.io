@@ -6,16 +6,24 @@ Updated 17 December 2026. [Sprint 04](https://github.com/HellWing/hellwing.githu
 
 [Sprint 06](https://github.com/HellWing/hellwing.github.io/pull/6) shipped on 17 December as [59971af](https://github.com/HellWing/hellwing.github.io/commit/59971afa12fb5dcba291e1842c99fe87574f0444). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/49927254392) succeeded. The public CV and its PDF distinguish the presidential title from employment and share project records with Projects.
 
+[Sprint 07](https://github.com/HellWing/hellwing.github.io/pull/7) shipped on 17 December as [7bb1a4e](https://github.com/HellWing/hellwing.github.io/commit/7bb1a4ef648f77625523022f7e886a186163948b). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/49935126394) succeeded. The published text, anchors and main links on all 14 pages matched the reviewed build, including the 98 previous citation links.
+
 ## Academic Website v1.0
 
 | Increment | Completion test | Status |
 | --- | --- | --- |
 | Sprint 05 · Work with us | Reach an official call within two clicks. After expiry, find the science, supervision examples, institutional vacancies and contact. | Live. Recheck the institutional notice on 27 January and 1 February 2027. |
 | Sprint 06 · CV and projects | Reconcile the dated public CV, HTML record and verified roles, funding, dates and status for each project. Check the downloaded PDF. | Live. Confirm the public grant period for LUCID when available. |
-| Sprint 07 · Papers and research | Reconcile coverage and versions, preserve citation keys and trace a result in each strand to primary evidence. | In review. 105 keys, 102 displayed records and three research summaries. |
-| Sprint 08 · Discovery and sign-off | Check teaching, contact, news, search metadata, public profiles and all five visitor routes on desktop and mobile. Verify the approved live release. | Next |
+| Sprint 07 · Papers and research | Reconcile coverage and versions, preserve citation keys and trace a result in each strand to primary evidence. | Live. 105 keys, 102 displayed records and three research summaries. |
+| Sprint 08 · Discovery and sign-off | Check teaching, contact, news, search metadata, public profiles and all five visitor routes on desktop and mobile. Verify the approved live release. | Candidate in review. Awaiting approval, live verification and acceptance. |
 
 Each increment needs a focused PR, validation and explicit approval before publication. Track public evidence in [editorial sources](EDITORIAL_SOURCES.md), durable choices in [decisions](DECISIONS.md), and media in [asset provenance](ASSET_PROVENANCE.md). Record the reviewed revision and release evidence in the PR.
+
+## Release and upkeep
+
+The final review covers five routes from Home. Test the CV and research evidence, student projects and teaching materials, the application and post-deadline routes, reproducible methods and access to data, and a recording and contact for event organisers. Repeat these checks on the live release before closing v1.0. [Maintenance and release checks](CONTRIBUTING.md#discovery-and-release-checks) describe the procedure.
+
+After acceptance, update the site when verified events occur. Check recent publications, external links and time-sensitive items monthly. Review the CV, group, awards, site discovery and all five visitor routes quarterly. Keep the official call and its expiry under the separate recruitment schedule above.
 
 ## Later improvements
 

@@ -39,6 +39,30 @@ class OutputTests(unittest.TestCase):
         ):
             self.assertFalse((self.site / name).exists())
 
+    def test_duplicate_homepage_name(self):
+        self.replace("index.html", "<title>", "<title>Wojciech A. Hellwing – ")
+        self.assert_rejected("index.html: missing or repeated page title")
+
+    def test_missing_teaching_description(self):
+        self.replace("teaching.html", 'name="description"', 'name="other"')
+        self.assert_rejected("teaching.html: missing description")
+
+    def test_incorrect_nested_canonical(self):
+        self.replace("posts/2025-09-26-site-refresh.html", 'rel="canonical"', 'rel="alternate"')
+        self.assert_rejected("site-refresh.html: expected canonical and sharing URL")
+
+    def test_stale_share_image(self):
+        self.replace("contact.html", 'property="og:image"', 'property="unused"')
+        self.assert_rejected("contact.html: check og preview")
+
+    def test_duplicate_homepage_in_sitemap(self):
+        self.replace("sitemap.xml", "github.io/</loc>", "github.io/index.html</loc>")
+        self.assert_rejected("sitemap.xml: expected one canonical URL per page")
+
+    def test_wrong_robots_reference(self):
+        self.replace("robots.txt", "sitemap.xml", "sitemap-test.xml")
+        self.assert_rejected("robots.txt: missing sitemap URL")
+
     def test_outdated_cv_download(self):
         self.replace("cv.html", 'class="cv-edition">', 'class="cv-edition">New edition ')
         self.assert_rejected("cv.html: CV and PDF are out of sync")

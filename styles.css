@@ -859,11 +859,11 @@ section.research-pillar {
 }
 
 /* Allow for the pinned navbar when following a link from another page. */
-main:has(#working-with-us, .cv-intro, .award) section[id] {
+main:has(#working-with-us, .cv-intro, .award, .teaching-intro, .contact-intro) section[id] {
   scroll-margin-top: 5.25rem;
 }
 
-main:has(#working-with-us, .cv-intro, .award) section:target::before {
+main:has(#working-with-us, .cv-intro, .award, .teaching-intro, .contact-intro) section:target::before {
   display: none;
 }
 
@@ -903,33 +903,33 @@ main:has(#working-with-us, .cv-intro, .award) section:target::before {
   font-weight: 600;
 }
 
-/* The online CV and awards use the same typography as the home page. */
-main:has(.cv-intro, .award) {
+/* Shared typography for the CV, projects, teaching and contact pages. */
+main:has(.cv-intro, .award, .teaching-intro, .contact-intro, #latest-updates) {
   color: var(--ink);
   overflow-wrap: anywhere;
 }
 
-main:has(.cv-intro, .award) :is(h1, h2, h3) {
+main:has(.cv-intro, .award, .teaching-intro, .contact-intro, #latest-updates) :is(h1, h2, h3) {
   font-family: var(--editorial-serif);
   font-weight: 400;
   color: var(--navy);
 }
 
-main:has(.cv-intro, .award) a:not(.btn) {
+main:has(.cv-intro, .award, .teaching-intro, .contact-intro, #latest-updates) a:not(.btn) {
   color: var(--teal);
   text-underline-offset: 0.18em;
 }
 
-.cv-intro {
+.cv-intro, .contact-intro {
   margin-bottom: 1.4rem;
   padding: clamp(1rem, 3vw, 1.6rem);
   background: var(--paper);
   border-top: 3px solid var(--teal);
 }
 
-.cv-intro p:first-child { margin-bottom: 0.45rem; }
-.cv-intro p:last-child { margin: 0; }
-.cv-name { font: clamp(1.7rem, 4vw, 2.2rem)/1.1 var(--editorial-serif); }
+:is(.cv-intro, .contact-intro) p:first-child { margin-bottom: 0.45rem; }
+:is(.cv-intro, .contact-intro) p:last-child { margin: 0; }
+.cv-name, .contact-name { font: clamp(1.7rem, 4vw, 2.2rem)/1.1 var(--editorial-serif); }
 .cv-edition {
   color: var(--teal);
   font: 650 0.78rem var(--editorial-sans);
@@ -1079,4 +1079,70 @@ main:has(.papers-intro) section:target::before,
   #refs .csl-entry { grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
   .paper-kind { display: flex; align-items: baseline; gap: 0.65rem; }
   .paper-kind br { display: none; }
+}
+
+/* Discovery and narrow displays. */
+main .figure > figcaption { color: var(--muted); }
+.nav-footer a { display: inline-block; }
+main:has(.contact-intro, .teaching-intro, #latest-updates) a:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 3px;
+}
+
+.contact-email {
+  font: 600 1.2rem/1.5 var(--editorial-sans);
+}
+
+.course-term {
+  color: var(--teal);
+  font: 600 0.9rem/1.55 var(--editorial-sans);
+}
+
+#recent-courses h3 {
+  font-size: 1.36rem;
+  text-wrap: balance;
+}
+
+#recent-courses section + section {
+  border-top: 1px solid var(--border);
+  margin-top: 1.4rem;
+}
+
+#recent-courses section + section h3 { margin-top: 1.35rem; }
+#recent-courses p:has(.course-term) { margin-bottom: 0.45rem; }
+#cows-example { scroll-margin-top: 5.75rem; }
+
+@media (max-width: 389.98px) {
+  #quarto-header .navbar-brand::before { display: none; }
+  #quarto-header .navbar-brand { margin-right: 0; }
+  #quarto-header .navbar-brand-container { max-width: calc(100% - 88px); }
+  #quarto-header .navbar-title { white-space: normal; line-height: 1.15; }
+}
+
+@media (max-width: 575.98px) {
+  /* Keep the header cells available to assistive technology. */
+  :is(#podcasts, #programme-archives) table { display: block; }
+  :is(#podcasts, #programme-archives) thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  :is(#podcasts, #programme-archives) thead th { display: block; }
+  :is(#podcasts, #programme-archives) :is(tbody, tr, td) {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+  :is(#podcasts, #programme-archives) tr {
+    border-top: 1px solid var(--border);
+    padding-block: 0.9rem;
+  }
+  :is(#podcasts, #programme-archives) td:first-child {
+    color: var(--muted);
+    font-size: 0.86rem;
+  }
+  :is(#podcasts, #programme-archives) td + td { padding-top: 0.25rem; }
 }

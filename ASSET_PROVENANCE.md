@@ -62,3 +62,15 @@ Chromium captures of the local Quarto build in `_review/sprint-07/`. These image
 | `publications-desktop.png` | Entry points into the three research strands | 1366 × 920 |
 | `filter-mobile.png` | Search for Drozda 2025, filtered to articles | 390 × 844 |
 | `research-mobile.png` | Halo environments and the predicted annihilation boost | 390 × 844 |
+
+## Sprint 08 · 17 December 2026
+
+The original 1200 × 630 sharing image at `assets/share-card.png` uses the site colours, WH monogram and text in Liberation Serif and Liberation Sans. It contains no photograph, third-party illustration or simulation data. To regenerate it, render `scripts/share-card.html` in Chromium with the Liberation fonts installed, a 1200 × 630 CSS pixel viewport and device scale factor 1. Capture the viewport as a PNG. The image is referenced by metadata only.
+
+Chromium captures of the local Quarto render in `_review/sprint-08/` are for review on GitHub and excluded from Pages.
+
+| File | View | Capture dimensions |
+| --- | --- | --- |
+| `teaching-desktop.png` | Course descriptions and syllabus links | 1366 × 920 |
+| `contact-mobile.png` | Academic email, research and press routes | 390 × 844 |
+| `outreach-mobile.png` | Podcast listings on a narrow phone | 390 × 844 |

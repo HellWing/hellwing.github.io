@@ -1,0 +1,119 @@
+"""Simulated visitor routes in Chromium. External links are checked separately."""
+
+import unittest
+from urllib.parse import urljoin
+
+from browser_test_case import BrowserTestCase
+from validate_site import REQUIRED_PAGES
+
+
+class VisitorTests(BrowserTestCase):
+    def home(self, width):
+        return self.page(viewport={"width": width, "height": 844}, reduced_motion="reduce")
+
+    def navigate(self, page, destination):
+        menu = page.locator("#navbarCollapse")
+        toggle = page.locator(".navbar-toggler")
+        if toggle.is_visible() and not menu.is_visible():
+            toggle.click()
+        link = menu.locator(f'a[href$="/{destination}"]')
+        if not link.is_visible():
+            menu.locator("a.dropdown-toggle").click()
+        link.click()
+        self.assertEqual(page.url, self.root + destination)
+
+    def visit(self, page, destination):
+        page.locator(f'main a[href$="{destination}"]').first.click()
+        self.assertEqual(page.url, urljoin(self.root, destination))
+
+    def test_evaluator(self):
+        for width in (1366, 390):
+            with self.subTest(width=width):
+                page = self.home(width)
+                self.assertIn("Professor of Astronomy", page.locator(".home-hero").inner_text())
+                self.navigate(page, "about.html")
+                self.assertIn("Computational Cosmology Group", page.locator("main").inner_text())
+                self.assertTrue(page.locator('main a[href$="PhysRevLett.112.221102"]').is_visible())
+                self.visit(page, "cv.html")
+                with page.expect_download() as download:
+                    page.locator("main a[download]").click()
+                self.assertEqual(download.value.suggested_filename, "W_Hellwing_CV.pdf")
+                self.assertTrue(download.value.path().read_bytes().startswith(b"%PDF"))
+                self.visit(page, "projects.html#lucid")
+                self.assertIn("Principal investigator", page.locator("#lucid").inner_text())
+
+    def test_student(self):
+        for width in (1366, 390):
+            with self.subTest(width=width):
+                page = self.home(width)
+                self.navigate(page, "supervision.html")
+                self.visit(page, "teaching.html")
+                self.assertGreaterEqual(page.locator('#assignments-and-materials a[href$=".pdf"]').count(), 2)
+                self.visit(page, "supervision.html#msc-projects")
+                self.assertTrue(page.locator('#msc-projects a[href$="example.ipynb"]').is_visible())
+                self.assertTrue(page.locator('#phd-supervision a[href*="feven-markos-hunde"]').is_visible())
+                self.visit(page, "contact.html")
+                self.assertTrue(page.locator('main a[href^="mailto:"]').is_visible())
+
+    def test_collaborator(self):
+        for width in (1366, 390):
+            with self.subTest(width=width):
+                page = self.home(width)
+                self.visit(page, "research.html#cosmic-web")
+                self.visit(page, "software.html#cows")
+                cows = page.locator("#cows")
+                for text in ("Simon Pfeifer", "BSD 3-Clause"):
+                    self.assertIn(text, cows.inner_text())
+                for target in ("stac1382", "example.ipynb"):
+                    self.assertTrue(cows.locator(f'a[href$="{target}"]').is_visible())
+                self.navigate(page, "research.html")
+                self.visit(page, "data.html#coco-color")
+                self.visit(page, "contact.html")
+
+    def test_press_and_seminars(self):
+        for width in (1366, 390):
+            with self.subTest(width=width):
+                page = self.home(width)
+                self.navigate(page, "contact.html")
+                self.assertTrue(page.locator(".contact-email").is_visible())
+                self.visit(page, "outreach.html#watch-and-listen")
+                self.assertTrue(page.locator('#watch-and-listen a[href*="youtube.com"]').is_visible())
+                self.visit(page, "contact.html")
+                self.assertTrue(page.locator("main a[href^='mailto:']").is_visible())
+
+    def test_narrow_layout_and_archive(self):
+        page = self.home(320)
+        for path in REQUIRED_PAGES:
+            with self.subTest(path=path):
+                page.goto(self.root + path)
+                self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                self.assertTrue(page.locator(".navbar-title").evaluate(
+                    "el => el.scrollWidth <= el.clientWidth && el.scrollHeight <= el.clientHeight"))
+                self.assertTrue(page.locator('footer a[href$="/news.html"]').is_visible())
+                self.assertFalse(page.locator('#navbarCollapse a[href$="/news.html"]').count())
+        page.locator('footer a[href$="/news.html"]').click()
+        self.visit(page, "posts/2025-09-26-site-refresh.html")
+        self.visit(page, "publications.html")
+
+    def test_site_search(self):
+        page = self.home(390)
+        page.locator("#quarto-search button").first.click()
+        query = page.locator(".aa-Input:visible").first
+        for term, path in (
+            ("Wojciech A. Hellwing", "index.html"), ("Wojciech Hellwing", "contact.html"),
+            ("Wojciech Hellwing CFT PAN", "contact.html"), ("press", "contact.html"),
+            ("COCO", "data.html"), ("Teaching", "teaching.html"),
+        ):
+            with self.subTest(term=term):
+                query.fill(term)
+                page.wait_for_function(
+                    """([path, term]) => [...document.querySelectorAll('.aa-Panel a')].some(a =>
+                        a.pathname.endsWith('/' + path) && new URL(a.href).searchParams.get('q') === term)""",
+                    arg=[path, term], timeout=4000,
+                )
+        page.locator('.aa-Panel a[href*="teaching.html?q="]').first.click()
+        self.assertIn("teaching.html", page.url)
+
+
+if __name__ == "__main__":
+    unittest.main()

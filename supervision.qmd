@@ -12,7 +12,7 @@ I lead the Computational Cosmology Group at the Center for Theoretical Physics o
 
 The connection between theory and observations is central to this work. Simulations let us follow dark matter and galaxy motions in controlled numerical experiments; survey catalogues let us ask whether those predictions describe the observed Universe. Our research combines these approaches with statistical methods and machine learning.
 
-[Working with us](#working-with-us) · [Doctoral research](#doctoral-research) · [Contact](contact.qmd)
+[Working with us](#working-with-us) · [Doctoral research](#doctoral-research) · [Teaching](teaching.qmd) · [Contact](contact.qmd)
 
 ### Current group members in Warsaw {#colleagues-and-researchers-in-warsaw}
 

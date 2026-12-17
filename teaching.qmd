@@ -1,13 +1,39 @@
 ---
 title: Teaching
+description-meta: "Cosmology courses and lecture notes by Wojciech A. Hellwing for MSc and PhD students, with an example of tracing filaments in a simulation."
+toc: false
 ---
 
-## Recent courses
-- Large Scale Structure and Cosmological Inference, CFT PAN  
-- Introduction to Computational Cosmology  
+::: {.teaching-intro}
+How do we connect the physics of the early Universe to the distribution of galaxies we observe today? My teaching follows that question from the theory of cosmic expansion to numerical simulations and galaxy surveys.
 
-## Assignments and materials
-- Redshift space distortions with CorrFunc and pyCorr  
-- Mock catalogs with peculiar velocities  
-- Reading lists with PDFs and videos
+[Lecture notes and a worked example](#assignments-and-materials) · [Thesis projects](supervision.qmd#working-with-us)
+:::
 
+## Recent courses {#recent-courses}
+
+### Influential papers in astrophysics & cosmology and their implications
+
+[GeoPlanet Doctoral School · Autumn 2026 · Doctoral course]{.course-term}
+
+My contribution to this lecture series examines Alan Guth’s 1981 paper on inflation. How could a brief period of accelerated expansion explain why the cosmic microwave background has nearly the same temperature in opposite directions on the sky and why space is so nearly flat?
+
+[Course syllabus (PDF)](https://geoplanetschool.camk.edu.pl/wp-content/uploads/2026/09/Syllabus_2627a_CAMK.pdf#page=2) · [Guth (1981)](https://doi.org/10.1103/PhysRevD.23.347)
+
+### Introduction to Modern Cosmology
+
+[GeoPlanet Doctoral School · Spring 2025 · MSc and PhD students]{.course-term}
+
+In this course I introduced the standard cosmological model, ΛCDM, and the observations that support it. We also examined where measurements disagree, including different determinations of the present expansion rate of the Universe.
+
+[Course syllabus (PDF)](https://geoplanetschool.camk.edu.pl/wp-content/uploads/2025/02/SyllabusLecture_CFT_2425b_Hellwing.pdf) · [GeoPlanet course archive](https://geoplanetschool.camk.edu.pl/education/specialized-lectures/)
+
+## Lecture notes and a worked example {#assignments-and-materials}
+
+**Simulating structure formation.** My [introduction to cosmological N-body simulations (PDF)](https://www.pta.edu.pl/pliki/proc/kielce15/v2p58.pdf) explains how to follow the motion of particles under gravity in an expanding Universe.
+
+**Measuring large-scale structure.** In our [review of observational methods (PDF)](https://www.pta.edu.pl/pliki/proc/vol4/v4p68.pdf), Maciej Bilicki and I discuss what we can learn from galaxy clustering, peculiar velocities and weak gravitational lensing.
+
+**Tracing a filament.** Start with the [illustrated COWS example](research.qmd#cows-example) and follow [Simon Pfeifer’s notebook](https://github.com/SimonPfeifer/cows/blob/master/docs/example.ipynb). Compare the original classification with the extracted filament spines. What happens at a junction where several filaments meet?
+
+[Explore MSc projects](supervision.qmd#msc-projects) · [PhD supervision](supervision.qmd#phd-supervision) · [Completed doctoral theses](supervision.qmd#doctoral-research) · [Contact](contact.qmd)

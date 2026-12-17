@@ -12,7 +12,13 @@ WORK = "supervision.html#working-with-us"
 
 class VacancyTests(BrowserTestCase):
     def test_deadline_and_search(self):
-        page = self.page(timezone_id="America/Los_Angeles")
+        for width in (1366, 390):
+            with self.subTest(width=width):
+                self.check_deadline(width)
+
+    def check_deadline(self, width):
+        page = self.page(viewport={"width": width, "height": 844},
+                         reduced_motion="reduce", timezone_id="America/Los_Angeles")
         record = page.locator("#vacancy-record")
         if not record.count():
             self.assertNotIn("vacancy-record", (SITE / "supervision.html").read_text())
@@ -39,6 +45,7 @@ class VacancyTests(BrowserTestCase):
             page.goto(self.root + path)
             self.assertEqual(notice.count(), 0)
         self.assertTrue(page.locator("#lucid").is_visible())
+        self.assertTrue(page.locator('#working-with-us a[href$="/en/praca-w-cft/"]').is_visible())
         self.assertTrue(page.locator('#working-with-us a[href^="mailto:"]').is_visible())
 
     def test_mobile_routes(self):

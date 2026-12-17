@@ -1,7 +1,10 @@
 ---
 title: Site refresh with Quarto
 date: 2025-09-26
+description-meta: "Archived announcement about the September 2025 refresh of Wojciech A. Hellwing’s academic website."
+toc: false
 ---
 
-New structure, new hero banner, and cleaned publications page. More content coming soon.
+The September 2025 update introduced a new site structure and homepage banner and reorganised the publications page.
 
+[News archive](../news.qmd) · [Research](../research.qmd) · [Publications](../publications.qmd)

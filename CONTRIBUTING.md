@@ -51,3 +51,21 @@ Home and People include the same `_vacancy.md` record. Keep the research descrip
 3. For two existing keys describing the same paper, retain both in the source and register the published key and alias in `scripts/publications.lua`. Check the shared arXiv identifier. When a publisher URL hides a separate eprint in Pandoc, record the latter in the filter's `preprints` table. Inspect the displayed category and both links.
 4. Run `cp pubs.bib pub.bib` for the compatibility copy. Update the date and coverage on Publications, list changes in `EDITORIAL_SOURCES.md` and adjust the key and entry counts in `scripts/validate_site.py` by the documented differences. Add any new Research DOI and its stable key to `RESEARCH_PAPERS`.
 5. Run the full validator and `python3 -B -m unittest discover -s scripts -p 'test_*.py' -v`. Install Python Playwright and Chromium for the optional browser suites. Check the older links, the new DOI and year, filters, keyboard navigation and a mobile research route. Inspect the live versions again after an approved release.
+
+## Discovery and release checks
+
+Give every page a short, specific title and a description. Use `description-meta` when the description would repeat the visible introduction. Quarto adds the site name to the browser title. Avoid repeating it in the homepage `pagetitle`.
+
+Quarto generates canonical links, social tags, robots.txt and the sitemap. The configured Python post-render step keeps social titles, descriptions and URLs consistent with the final HTML and uses the site root for the homepage in the sitemap. Edit the sources and run a complete render. Do not edit the output directory.
+
+Run the following checks after installing Python Playwright and its Chromium browser, or set `CHROMIUM_PATH` to an existing executable.
+
+```sh
+python3 -B scripts/validate_site.py
+python3 -B -m unittest discover -s scripts -p 'test_*.py' -v
+git diff --check
+```
+
+Check for skipped browser suites. The offline checks cover metadata and website links. Browser tests simulate navigation, downloads, search, filters, a narrow viewport and the Warsaw deadline transition. Check external destinations directly, especially application instructions, the two course syllabuses and readings, a dissertation, an example notebook and a recording.
+
+After an approved merge, match the Pages run to the production revision. Compare the public title, canonical address, description and sharing image with the review copy. Check the sitemap, robots.txt, search, old anchors, PDF and all five routes in [the roadmap](ROADMAP.md#release-and-upkeep). Record the evidence and any limitations in the PR before signing off. Search rank is outside the release checks.
