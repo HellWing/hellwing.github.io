@@ -1,0 +1,58 @@
+"""One-off review of the public v1.0 baseline and the rendered draft. No writes to Pages."""
+from urllib.request import urlopen
+from playwright.sync_api import sync_playwright
+from browser_test_case import QuietHandler, SITE
+from functools import partial
+from http.server import ThreadingHTTPServer
+from threading import Thread
+from validate_site import Page, SITE_URL
+import os
+
+for path in ("", "about.html", "research.html", "supervision.html", "assets/portrait.jpg"):
+    try:
+        with urlopen(SITE_URL + path, timeout=12) as res:
+            data = res.read()
+            if path.endswith(".jpg"):
+                print("Published portrait:", res.status, len(data), "bytes, matches repository:",
+                      data == (SITE / path).read_bytes())
+            else:
+                live = Page(data.decode())
+                review = Page((SITE / (path or "index.html")).read_text())
+                print("Published:", res.status, path or "/", live.title,
+                      "canonical:", live.canonicals, "portrait:",
+                      any(p.endswith("portrait.jpg") for p in live.images),
+                      "lost anchors:", sorted(live.anchors - review.anchors),
+                      "same metadata:", live.metadata == review.metadata,
+                      "vacancy:", b"WH/34/2026" in data,
+                      "COCO section:", "copernicus-complexio" in live.sections)
+    except OSError as error:
+        print("Could not verify published", path, error)
+
+with ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(SITE))) as server:
+    Thread(target=server.serve_forever, daemon=True).start()
+    root = f"http://127.0.0.1:{server.server_port}/"
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(executable_path=os.environ["CHROMIUM_PATH"])
+        print("Browser", browser.version)
+        for width in (320, 390, 768, 992, 1024, 1366):
+            page = browser.new_page(viewport={"width":width, "height":900}, reduced_motion="reduce")
+            cdp = page.context.new_cdp_session(page)
+            for path, key in (("", "home"), ("research.html#copernicus-complexio", "zoom"), ("supervision.html", "people")):
+                page.goto(root + path)
+                page.evaluate("document.fonts.ready")
+                print("LAYOUT", width, key, page.evaluate("""() => ({
+                  overflow:document.documentElement.scrollWidth - innerWidth,
+                  rects:[...document.querySelectorAll('.home-hero h1,.home-portrait,.home-opportunities,#coco-resolution,.resolution-plot img,#group h2')].map(e=>{
+                  const r=e.getBoundingClientRect();
+                  return [e.tagName,e.className,...[r.x,r.y,r.width,r.height].map(Math.round)]})})"""))
+                if width in (390, 1366) and (key != "people" or width == 390):
+                    if key == "zoom":
+                        page.locator("#coco-resolution img").evaluate("img => img.decode()")
+                    picture = cdp.send("Page.captureScreenshot", {"format":"webp", "quality": 84})["data"]
+                    print(f"::group::Review capture {key} {width} px (WebP)")
+                    for i in range(0, len(picture), 4000):
+                        print(f"PREVIEW_{key}_{width} " + picture[i:i+4000])
+                    print("::endgroup::")
+            page.close()
+        browser.close()
+    server.shutdown()

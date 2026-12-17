@@ -19,3 +19,12 @@ jobs:
           version: '1.11.9'
       - name: Render and validate site
         run: python3 scripts/validate_site.py
+      - name: Review the portrait and COCO at phone and desktop widths
+        if: github.head_ref == 'dev/09-portrait-and-coco'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/qa"
+          source "$RUNNER_TEMP/qa/bin/activate"
+          python -m pip install --quiet playwright==1.56.0
+          export CHROMIUM_PATH="$(command -v google-chrome)"
+          python -B scripts/review_visuals.py
+          python -B -m unittest discover -s scripts -p 'test_*.py' -v
