@@ -29,9 +29,13 @@ Update the site when verified events occur. Check recent publications, external 
 
 ## Scientific visuals and upkeep
 
-[Sprints 09 and 10](https://github.com/HellWing/hellwing.github.io/pull/9) were approved together on 17 December 2026. Sprint 09 adds the homepage portrait, the COCO comparison and the group research update. Sprint 10 adds six mountain photographs to Profile, three images to People and one each to Teaching and Outreach. The dated group photograph records a visit and the membership directory remains the current roster.
+[Sprints 09 and 10](https://github.com/HellWing/hellwing.github.io/pull/9) shipped together on 17 December 2026 at [ba2ecfa](https://github.com/HellWing/hellwing.github.io/commit/ba2ecfa1ade3f2079e79cf72f45a3259ef2cb4f8). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50042972858) passed. Sprint 09 adds the homepage portrait, the COCO comparison and the group research update. Sprint 10 adds six mountain photographs to Profile, three images to People and one each to Teaching and Outreach. The dated group photograph records a visit and the membership directory remains the current roster.
 
 The pull request records the build and deployment checks. When replacing a photograph, check the credit, date, alternative text and both WebP sizes. Test the viewer by keyboard, the direct links with scripts disabled and the gallery layouts on narrow screens. Keep the existing recruitment and CV review dates.
+
+## Sprint 11 · Simulations on Research
+
+In review. Compare halo concentration and formation redshift in filaments and voids at a chosen mass. Follow the CLUES films and the Kraków lecture from the computational cosmology section. Check both relations against the published tables, preserve the existing maps and citation anchors, and verify keyboard, phone and script-free access. Compare the five COCO and COLOR views at full resolution and check the credit and scale.
 
 ## Later improvements
 

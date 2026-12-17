@@ -75,3 +75,9 @@
 - Keep personal photography on Profile after Academic records. Use the existing page and a short link from the introduction.
 - Distinguish the dated Warsaw group visit from the membership directory. Place presentations with doctoral research, teaching and public engagement as appropriate.
 - Retain the full frame. Offer image links as the baseline and a keyboard-accessible viewer in supported browsers. Publish only approved derivatives and credits. Keep unselected images and camera data outside the repository.
+
+## 17 December 2026 — simulation results on Research
+
+- Keep the three research strands and the existing COCO comparison. Use the same present-day mass range in the two halo plots. Label the mass definition separately in each view. Show fitted trends and distinguish mean formation redshift from median concentration. Supply a numerical example when JavaScript is unavailable.
+- Link to the CLUES team's original films and name their creators. Distinguish the simulated Local Group in these films from COCO. Link the author's school lecture separately. Load no third-party player or tracking code.
+- Present the density field and the NEXUS+ classification as different representations of the same volume. Keep the complete panels, including their original framing, and avoid suggesting a pixel-level correspondence between projections.
