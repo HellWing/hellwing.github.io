@@ -94,9 +94,74 @@ The properties of dark matter affect how small-scale density fluctuations grow i
 
 ### Copernicus Complexio
 
-How many smaller clumps of dark matter orbit inside a halo like the one surrounding the Milky Way? I designed and ran the Copernicus Complexio (COCO) simulations to study structure on these scales. We simulated one region of a larger volume at high resolution. The abundance of subhaloes rose towards lower masses, following a power law down to a millionth of the host mass.
+How many smaller clumps of dark matter orbit inside a halo like the one surrounding the Milky Way? I designed and ran the Copernicus Complexio (COCO) simulations to study these clumps, known as subhaloes. We simulated the same region with cold and warm dark matter.
 
-In the warm dark matter model we tested, far fewer low-mass subhaloes formed than in cold dark matter. When we modelled which subhaloes would host luminous galaxies, the warm model predicted fewer very faint satellites. Both models were consistent with the observed numbers of Milky Way satellites as a function of brightness.
+```{=html}
+<figure id="coco-maps">
+  <fieldset>
+    <legend class="visually-hidden">Choose which dark matter simulations to display</legend>
+    <div class="coco-controls">
+      <label><input type="radio" name="coco-view" value="both" checked> Both</label>
+      <label><input type="radio" name="coco-view" value="cold"> Cold</label>
+      <label><input type="radio" name="coco-view" value="warm"> Warm</label>
+    </div>
+    <div class="coco-panels">
+      <a class="coco-cold" href="assets/science/coco-cdm.jpg">
+        <img src="assets/science/coco-cdm.jpg" width="1080" height="1080" loading="lazy" decoding="async"
+             alt="A network of filaments dotted with many small bright clumps around eight marked Milky Way analogues.">
+        Cold dark matter
+      </a>
+      <a class="coco-warm" href="assets/science/coco-wdm.jpg">
+        <img src="assets/science/coco-wdm.jpg" width="1080" height="1080" loading="lazy" decoding="async"
+             alt="The same eight regions and main filaments, with smoother strands and fewer small bright clumps.">
+        Warm dark matter
+      </a>
+    </div>
+  </fieldset>
+  <figcaption>
+    <strong>Where do the small clumps go?</strong> Look along the filament crossing the lower left of each map.
+    Its outline survives in both models, but the warm model forms fewer small haloes.
+    Each slice spans 23 × 23 comoving Mpc and is 10 Mpc deep. Brightness traces the column density of dark matter
+    and colour shows velocity dispersion. Green circles mark Milky Way analogues. White circles mark the regions
+    studied around them, each 3 Mpc in radius.
+    <span class="research-figure-credit">
+      <a href="https://arxiv.org/pdf/2204.00443v1#page=3">Cisewski-Kehe et al. (2022), Fig. 1a–b</a>
+      · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Original panels
+    </span>
+  </figcaption>
+</figure>
+```
+
+In the cold model we found that the number of subhaloes above a given mass followed a power law down to a millionth of the host mass. The warm model we tested produced far fewer low-mass subhaloes. When we modelled which subhaloes would host luminous galaxies, the warm model predicted fewer very faint satellites. Both models were consistent with the observed numbers of Milky Way satellites as a function of brightness.
+
+```{=html}
+<details class="coco-method">
+  <summary>How does a zoom simulation resolve smaller subhaloes?</summary>
+  <p>We chose a region about 17.4 <i>h</i>⁻¹ Mpc in radius from the larger COLOR simulation and followed
+  its evolution with much lighter simulation particles.</p>
+  <figure class="coco-resolution" id="coco-resolution">
+    <div class="resolution-plot">
+      <strong>How many particles represent the same mass?</strong>
+      <span>10⁸ <i>h</i>⁻¹ M<sub>☉</sub> of dark matter</span>
+      <img src="assets/science/coco-resolution.svg" width="600" height="240" loading="lazy"
+           alt="Two dot arrays compare about 16 particles in COLOR with 881 in the high-resolution region of COCO.">
+      <div><b>COLOR</b>16 particles</div>
+      <div><b>COCO</b>881 particles</div>
+    </div>
+    <figcaption>
+      <strong>What the zoom reveals.</strong> Each dot represents one simulation particle.
+      The COCO zoom samples the same mass with about 55 times as many particles as COLOR.
+      The counts are rounded and the positions are schematic.
+      <span class="research-figure-credit">
+        Particle masses from <a href="https://doi.org/10.1093/mnras/stw214">Hellwing et al. (2016), Table 1</a>
+        · <a href="https://virgo.dur.ac.uk/2016/02/25/COCO/">View the simulated density maps at <i>z</i> = 0</a>
+      </span>
+    </figcaption>
+  </figure>
+  <p>For our power-law fit we counted only subhaloes with more than 100 particles. A subhalo of the mass
+  shown above would pass that cut in COCO and fall below it in COLOR.</p>
+</details>
+```
 
 [Hellwing et al. (2016), MNRAS 457, 3492–3509](https://doi.org/10.1093/mnras/stw214) · [Bose et al. (2017), MNRAS 464, 4520–4533](https://doi.org/10.1093/mnras/stw2686) · [Bibliography](publications.qmd#ref-2016MNRAS.457.3492H) · [COCO and COLOR data access](data.qmd#coco-color)
 

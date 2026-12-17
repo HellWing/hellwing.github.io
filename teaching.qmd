@@ -28,6 +28,26 @@ In this course I introduced the standard cosmological model, ΛCDM, and the obse
 
 [Course syllabus (PDF)](https://geoplanetschool.camk.edu.pl/wp-content/uploads/2025/02/SyllabusLecture_CFT_2425b_Hellwing.pdf) · [GeoPlanet course archive](https://geoplanetschool.camk.edu.pl/education/specialized-lectures/)
 
+## Summer schools {#summer-schools}
+
+```{=html}
+<div class="wh-school">
+  <div class="wh-row">
+    <figure class="wh-frame wh-vertical" style="--shape: 0.5634">
+      <a class="wh-photo" data-album="teaching" href="assets/photos/krakow-school.webp">
+        <img src="assets/photos/krakow-school-small.webp" alt="Wojciech Hellwing speaking beneath a slide showing the Millennium Simulation on the cover of Nature."
+             width="462" height="820" loading="lazy" decoding="async">
+      </a>
+      <figcaption><strong>Cosmological simulations</strong><span>3rd Cosmology School, Kraków · 12 July 2017</span></figcaption>
+    </figure>
+  </div>
+  <div class="wh-note">
+    <p>How does a simulation turn a nearly uniform distribution of matter into a network of filaments and clusters?</p>
+    <p>Maciej Cytowski and I taught <a href="https://cosmoschool2017.oa.uj.edu.pl/program_CSIII.pdf#page=1">a series of lectures and practical sessions</a> on cosmological simulations at the 3rd Cosmology School in Kraków.</p>
+  </div>
+</div>
+```
+
 ## Lecture notes and a worked example {#assignments-and-materials}
 
 **Simulating structure formation.** My [introduction to cosmological N-body simulations (PDF)](https://www.pta.edu.pl/pliki/proc/kielce15/v2p58.pdf) explains how to follow the motion of particles under gravity in an expanding Universe.
@@ -37,3 +57,7 @@ In this course I introduced the standard cosmological model, ΛCDM, and the obse
 **Tracing a filament.** Start with the [illustrated COWS example](research.qmd#cows-example) and follow [Simon Pfeifer’s notebook](https://github.com/SimonPfeifer/cows/blob/master/docs/example.ipynb). Compare the original classification with the extracted filament spines. What happens at a junction where several filaments meet?
 
 [Explore MSc projects](supervision.qmd#msc-projects) · [PhD supervision](supervision.qmd#phd-supervision) · [Completed doctoral theses](supervision.qmd#doctoral-research) · [Contact](contact.qmd)
+
+```{=html}
+<script defer src="assets/photographs.js"></script>
+```

@@ -74,3 +74,44 @@ Chromium captures of the local Quarto render in `_review/sprint-08/` are for rev
 | `teaching-desktop.png` | Course descriptions and syllabus links | 1366 × 920 |
 | `contact-mobile.png` | Academic email, research and press routes | 390 × 844 |
 | `outreach-mobile.png` | Podcast listings on a narrow phone | 390 × 844 |
+
+## Home and the COCO resolution diagram · 17 December 2026
+
+- Home reuses the same 488 × 529 pixel, 70,471-byte `assets/portrait.jpg` as Profile. The original framing, aspect ratio and colours are retained. The existing credit and reuse limits at the start of this register still apply.
+- `assets/science/coco-resolution.svg` is an original 600 × 240 vector counting diagram for this site. Its two regular arrays represent rounded particle counts at a common mass of 10⁸ h⁻¹ M☉. The amber array contains 4 × 4 marks and the mint array contains 29 × 30 + 11. The positions and colours carry no spatial or density information. Adjacent labels, image alternative text and a caption give the comparison in words.
+- Numerical inputs and calculation are documented in [editorial sources](EDITORIAL_SOURCES.md#group-research-and-coco-resolution--17-december-2026). The [Virgo density maps](https://virgo.dur.ac.uk/2016/02/25/COCO/) are linked at source. The two simulation images below come from a different source.
+
+### COCO density and velocity maps
+
+Jessi Cisewski-Kehe, Brittany Terese Fasy, Wojciech Hellwing, Mark R. Lovell, Paweł Drozda and Mike Wu (2022), *Differentiating small-scale subhalo distributions in CDM and WDM models using persistent homology*. [Figure 1, page 3 of arXiv:2204.00443v1](https://arxiv.org/pdf/2204.00443v1#page=3). The [preprint](https://arxiv.org/html/2204.00443v1) identifies the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/). The figure has no separate credit or exception. The source is the licensed preprint.
+
+| File in `assets/science/` | Panel | Bytes | SHA-256 |
+| --- | --- | ---: | --- |
+| `coco-cdm.jpg` | 1a · COCO-CDM | 918,731 | `c1492238d87d0e8fafc30eadfd6a01ddc6c5d298f40aaf040929ee33d0e43266` |
+| `coco-wdm.jpg` | 1b · COCO-WDM | 775,928 | `b6cc13d76c5d7d260db8f729c5c6c58b4d42d3251e97b37e5554fb6dd7189ca5` |
+
+Both 1080 × 1080 JPEGs are unmodified embedded images extracted with `pdfimages -all -f 3 -l 3` (objects 138 and 139). The source PDF has SHA-256 `1daad290f97ba8dfed6c0ecd21c9103c85354a61b39c9ac1754a42676412cc48`. The website supplies new labels, alternative text and a caption. It preserves the full field, colours and circles at every display size. The single-panel views use an identical scale. Links open the original images.
+
+## Sprint 09 review captures · 17 December 2026
+
+The seven WebP files in [`_review/sprint-09/`](_review/sprint-09/) show the [Quarto render reviewed in Chromium](https://github.com/HellWing/hellwing.github.io/actions/runs/50025669743/job/154210092870) at [a6008e8](https://github.com/HellWing/hellwing.github.io/commit/a6008e855a0fa71d14ea9b0819de2716e928c2ac). The Home, People and COCO pairs use 1366 × 900 and 390 × 900 viewports. The COCO particle diagram uses 1200 × 900. These are review images for GitHub, excluded from Pages.
+
+The portrait credit and use on this site remain as recorded above. The COCO screenshots show the [Cisewski-Kehe et al. (2022) maps](https://arxiv.org/pdf/2204.00443v1#page=3) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), scaled and recompressed within the browser captures. The particle diagram is the schematic documented above.
+
+## Photography review · 17 December 2026
+
+Wojciech A. Hellwing supplied these eleven photographs from his collection and approved their publication on this site on 17 December 2026. Individual photographer credits were not supplied. No general reuse licence is implied. WebP derivatives preserve framing, omit EXIF and XMP, and use the stem below with `.webp` and `-small.webp` in `assets/photos/`. The original files stay private.
+
+| Stem | Caption | Date and place | Full and small dimensions |
+| --- | --- | --- | --- |
+| jungfrau | Crossing the glacier | Jungfrau region, Switzerland · July 2026 | 1800x1354 / 820x617 |
+| fleischbank | At the belay | Fleischbank, Austria · August 2022 | 1200x1600 / 615x820 |
+| tatra-ropes | Looking down the pitch | Tatras · February 2024 | 901x1600 / 462x820 |
+| tatra-frost | “Full Scottish conditions” | Tatras · March 2025 | 1201x1600 / 616x820 |
+| rock | On the rock | July 2023 | 901x1600 / 462x820 |
+| annapurna | On the Annapurna Circuit | Nepal · April 2024 | 1800x457 / 820x208 |
+| group-dinner | Group dinner during Adi Nusser’s visit | Warsaw · 6 June 2024 | 1800x1012 / 820x461 |
+| olex-eas | Edward Olex presenting his work on baryon acoustic oscillations | EAS Annual Meeting, Lausanne · 3 July 2026 | 1800x1354 / 820x617 |
+| hunde-defence | Feven Markos Hunde’s doctoral defence | CFT PAN, Warsaw · 23 October 2026 | 716x1600 / 367x820 |
+| krakow-school | Cosmological simulations | 3rd Cosmology School, Kraków · 12 July 2017 | 901x1600 / 462x820 |
+| swieradow | From black holes to dark energy | Świeradów-Zdrój · 2 October 2020 | 1800x1012 / 820x461 |

@@ -110,6 +110,15 @@ class OutputTests(unittest.TestCase):
         self.replace("publications.html", 'id="ref-2025A&amp;A...700A..65H"', 'id="ref-other"')
         self.assert_rejected("publications.html: missing research-paper anchor #ref-2025A&A...700A..65H")
 
+    def test_missing_home_portrait(self):
+        self.replace("index.html", 'src="assets/portrait.jpg"', 'src="assets/favicon.png"')
+        self.assert_rejected("index.html: missing portrait or alt text")
+
+    def test_missing_resolution_diagram(self):
+        figure = "assets/science/coco-resolution.svg"
+        self.replace("research.html", f'src="{figure}"', 'src="assets/favicon.png"')
+        self.assert_rejected(f"research.html: missing image or alt text for {figure}")
+
     def test_missing_research_figure_alt_text(self):
         self.replace(
             "research.html",

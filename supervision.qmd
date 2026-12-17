@@ -8,22 +8,36 @@ description: "Meet the Computational Cosmology Group in Warsaw. Explore student 
 
 ## Computational Cosmology Group {#group}
 
-I lead the Computational Cosmology Group at the Center for Theoretical Physics of the Polish Academy of Sciences in Warsaw, with [Maciej Bilicki](https://www.cft.edu.pl/pracownik/mbilicki/) as co-leader. We bring together numerical simulations, physical modelling and astronomical surveys to investigate dark matter, gravity and the formation of cosmic structure.
-
-The connection between theory and observations is central to this work. Simulations let us follow dark matter and galaxy motions in controlled numerical experiments; survey catalogues let us ask whether those predictions describe the observed Universe. Our research combines these approaches with statistical methods and machine learning.
+I lead the group at the Center for Theoretical Physics of the Polish Academy of Sciences in Warsaw, with [Maciej Bilicki](https://www.cft.edu.pl/pracownik/mbilicki/) as co-leader. We combine simulations, physical modelling and galaxy surveys to study dark matter, gravity and the growth of cosmic structure.
 
 [Working with us](#working-with-us) · [Doctoral research](#doctoral-research) · [Teaching](teaching.qmd) · [Contact](contact.qmd)
+
+**Which galaxies should a survey observe?** Before measuring a spectrum, astronomers often have only images to go on. In a [preprint on target selection for WAVES-Wide](https://arxiv.org/abs/2510.11132v3), Gursharanjit Kaur and colleagues used photometry in nine bands to estimate the probability that a galaxy lies below the survey’s redshift limit of 0.2.
+
+**Does a halo’s environment affect how many smaller clumps it contains?** In her [work on dark matter subhaloes](research.qmd#caught-in-the-cosmic-web), Feven Markos Hunde compared simulated haloes of the same mass in filaments, walls and voids.
 
 ### Current group members in Warsaw {#colleagues-and-researchers-in-warsaw}
 
 | Researcher | Role and research |
 |:--|:--|
-| [Maciej Bilicki](https://www.cft.edu.pl/pracownik/mbilicki/) | Group co-leader; observational cosmology, galaxy surveys and cosmological applications of photometric data. |
+| [Maciej Bilicki](https://www.cft.edu.pl/pracownik/mbilicki/) | Group co-leader studying cosmology with photometric galaxy surveys. He leads CFT PAN’s contribution to [GWCats](https://cordis.europa.eu/project/id/101299291), which combines galaxy redshifts with distances measured using gravitational waves. |
 | [Szymon Nakoneczny](https://www.cft.edu.pl/pracownik/dr-szymon-nakoneczny/) | Researcher working on a project led by Maciej Bilicki within our shared group; observational cosmology, machine learning, photometric redshifts and inference from large astronomical data sets. |
 | [Gursharanjit Kaur](https://www.cft.edu.pl/pracownik/gursharanjitk/) | Doctoral researcher working on a project led by Maciej Bilicki within our shared group; automated classification and target selection for the 4MOST WAVES survey. |
-| [Priyanka Jalan](https://www.cft.edu.pl/en/pracownik/pjalan/) | Principal investigator leading her own funded project within the group; machine learning, photometric redshifts and the intergalactic medium. |
+| [Priyanka Jalan](https://www.cft.edu.pl/en/pracownik/pjalan/) | Principal investigator of an [NCN SONATA 21 project](https://projekty.ncn.gov.pl/en/?projekt_id=661407) using machine learning to study absorption lines in quasar spectra. She also works on photometric redshifts and the intergalactic medium. |
 
 [Victoria Bryke](https://www.cft.edu.pl/en/pracownik/victoria-bryke/), [Jakub Marek](https://www.cft.edu.pl/en/pracownik/jakub-marek/) and [Jan Szypulski](https://www.cft.edu.pl/en/pracownik/jan-szypulski/) are active members of the group. Institutional contact information is available in the [CFT personnel directory](https://www.cft.edu.pl/en/pracownicy/) and [group profile](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/).
+
+```{=html}
+  <div class="wh-row">
+    <figure class="wh-frame wh-wide" style="--shape: 1.7787">
+      <a class="wh-photo" data-album="group" href="assets/photos/group-dinner.webp">
+        <img src="assets/photos/group-dinner-small.webp" alt="Seven people gathered around a restaurant table during a visit to the Computational Cosmology Group."
+             width="820" height="461" loading="lazy" decoding="async">
+      </a>
+      <figcaption><strong>Group dinner during Adi Nusser’s visit</strong><span>Warsaw · 6 June 2024</span></figcaption>
+    </figure>
+  </div>
+```
 
 ## Doctoral research {#doctoral-research}
 
@@ -47,6 +61,27 @@ Feven's doctorate was awarded on 20 November 2026, as recorded in the [institute
 ### Joint supervision in Madrid
 
 I co-supervise **Edward Sebastian Olex** at Universidad Autónoma de Madrid with Alexander Knebe. His work concerns the theory and identification of the cosmic web, including the use of velocity-shear information to classify cosmological environments. See the [UAM doctoral register](https://projects.ift.uam-csic.es/master/astrophysics-doctoral-theses-ongoing/) and his [2026 research seminar at CFT](https://www.cft.edu.pl/en/nauka/seminaria/the-theory-for-the-cosmic-web/).
+
+### Doctoral presentations {#doctoral-presentations}
+
+```{=html}
+  <div class="wh-row wh-pair">
+    <figure class="wh-frame wh-wide" style="--shape: 1.3290">
+      <a class="wh-photo" data-album="group" href="assets/photos/olex-eas.webp">
+        <img src="assets/photos/olex-eas-small.webp" alt="Edward Olex on stage in front of his opening slide on the detection of acoustic shells in DESI data."
+             width="820" height="617" loading="lazy" decoding="async">
+      </a>
+      <figcaption><strong>Edward Olex presenting his work on baryon acoustic oscillations</strong><span>EAS Annual Meeting, Lausanne · 3 July 2026</span></figcaption>
+    </figure>
+    <figure class="wh-frame wh-vertical" style="--shape: 0.4476">
+      <a class="wh-photo" data-album="group" href="assets/photos/hunde-defence.webp">
+        <img src="assets/photos/hunde-defence-small.webp" alt="Feven Markos Hunde presenting a projected map and plots of dark matter substructure."
+             width="367" height="820" loading="lazy" decoding="async">
+      </a>
+      <figcaption><strong>Feven Markos Hunde’s doctoral defence</strong><span>CFT PAN, Warsaw · 23 October 2026</span></figcaption>
+    </figure>
+  </div>
+```
 
 ### Earlier doctoral mentoring
 
@@ -105,3 +140,7 @@ For questions about an advertised position, include the reference number and tel
 What would you like to measure or predict? If you want to compare a galaxy survey with simulations, for example, describe how you selected the galaxies and which observable you have in mind.
 
 [Contact details](contact.qmd) · [Meet the group](#group) · [Teaching](teaching.qmd) · [Research software](software.qmd) · [Simulation data](data.qmd)
+
+```{=html}
+<script defer src="assets/photographs.js"></script>
+```

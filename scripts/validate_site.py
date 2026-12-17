@@ -21,6 +21,9 @@ REQUIRED_PAGES = (
     "projects.html", "outreach.html",
 )
 RESEARCH_FIGURES = (
+    "assets/science/coco-cdm.jpg",
+    "assets/science/coco-wdm.jpg",
+    "assets/science/coco-resolution.svg",
     "assets/science/cows-v-web.png",
     "assets/science/cows-filament-spines.png",
 )
@@ -243,6 +246,8 @@ def check_research(research, home):
         if not research.images.get(figure, "").strip():
             errors.append(f"research.html: missing image or alt text for {figure}")
     if home:
+        if not home.images.get("assets/portrait.jpg", "").strip():
+            errors.append("index.html: missing portrait or alt text")
         if "research" not in home.anchors:
             errors.append("index.html: missing research section #research")
         home_links = {(label, href.removeprefix("./")) for label, href in home.links}

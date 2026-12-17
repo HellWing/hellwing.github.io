@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240" role="img" aria-labelledby="title description">
+  <title id="title">Particle counts for the same dark matter mass</title>
+  <desc id="description">For 100 million solar masses divided by h, about 16 particles in COLOR correspond to 881 in the high-resolution region of COCO. Dot positions are schematic.</desc>
+  <defs>
+    <pattern id="parent" width="60" height="60" patternUnits="userSpaceOnUse">
+      <circle cx="30" cy="30" r="3" fill="#ffbf80"/>
+    </pattern>
+    <pattern id="zoom" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.55" fill="#a7e4dc"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="240" fill="#0a1c30"/>
+  <path d="M300 0v240" stroke="#516578"/>
+  <g transform="translate(30 0)">
+    <!-- Four rows of four. -->
+    <rect width="240" height="240" fill="url(#parent)"/>
+  </g>
+  <g transform="translate(330 0)">
+    <!-- 29 complete rows of 30 particles plus 11 on the last row. -->
+    <path d="M0 0h240v232H0z M0 232h88v8H0z" fill="url(#zoom)"/>
+  </g>
+</svg>

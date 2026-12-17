@@ -66,6 +66,22 @@ My conversations with **Hanna Maria Giza** range from the structure of our Galax
 
 A lecture at the Nicolaus Copernicus Astronomical Center in Warsaw, tracing ideas about unseen matter from their historical roots to modern cosmological evidence. The [CAMK event archive](https://www.camk.edu.pl/pl/outreach/spotkania-z-astronomia/?year=2022) includes the abstract and recording.
 
+### Jesień z Astronomią {#jesien-z-astronomia}
+
+```{=html}
+  <div class="wh-row">
+    <figure class="wh-frame wh-wide" style="--shape: 1.7787">
+      <a class="wh-photo" data-album="lectures" href="assets/photos/swieradow.webp">
+        <img src="assets/photos/swieradow-small.webp" alt="Wojciech Hellwing speaking in front of a projected montage of astronomical observations and a telescope."
+             width="820" height="461" loading="lazy" decoding="async">
+      </a>
+      <figcaption><strong>From black holes to dark energy</strong><span>Świeradów-Zdrój · 2 October 2020</span></figcaption>
+    </figure>
+  </div>
+```
+
+The [programme at Izerska Łąka](https://swieradowzdroj.pl/upload/notatnik/notatnik-wrzesien-2020.pdf#page=12) paired my public lecture with an evening of observing the night sky.
+
 ### Further lecture programmes {#programme-archives}
 
 Announcements and programmes for public lectures and educational meetings.
@@ -133,3 +149,7 @@ This conference presentation discusses peculiar velocities and clustering statis
 For interviews, public lectures and educational events on cosmology, dark matter, dark energy and numerical simulations, please [get in touch](contact.qmd).
 
 The [Research page](research.qmd) develops the scientific questions behind these discussions, with links to selected studies. My [research publications](publications.qmd) provide the technical literature.
+
+```{=html}
+<script defer src="assets/photographs.js"></script>
+```
