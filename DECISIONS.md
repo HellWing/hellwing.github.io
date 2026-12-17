@@ -60,3 +60,10 @@
 - Retain the former News address and its original post as a dated archive linked in the footer. Recent work belongs on Publications and Projects. Time-limited vacancies belong in the shared vacancy record.
 - Use the site root as the preferred home address. Each page has one canonical URL, a distinct description and a sharing preview. Use an original typographic card for links so no scientific panel is seen outside its explanatory context.
 - Sign-off requires checks on the approved live revision. External profile changes, indexing and search ranking are separate from the website release.
+
+## 17 December 2026 — Home, People and the COCO zoom
+
+- Sprint 08 closed the v1.0 milestone. The [release record](https://github.com/HellWing/hellwing.github.io/pull/8) supersedes the earlier candidate status. This work belongs to maintenance and scientific visuals.
+- In response to the request for a visible portrait, show the existing profile photograph beside the name on Home as well. Keep the approved introduction, identity, recruitment paths and typographic sharing card.
+- Link group members to specific research while retaining the confirmed roles and alumni distinctions. Date any future group photographs so that a photograph cannot be mistaken for a membership list.
+- Explain COCO mass resolution with a particle count at fixed mass. Distinguish the calculation from the density projections, available from the Virgo Consortium. Retain the COWS example and all three research strands.

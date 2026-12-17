@@ -13,12 +13,20 @@ include-after-body:
 :::::::: {.concept-home}
 :::::: {.home-hero}
 ::::: {.home-shell .home-hero-layout}
-:::: {.home-hero-copy}
 [Computational cosmology · Warsaw, Poland]{.home-kicker}
 
+:::: {.home-heading}
 # Wojciech A. Hellwing
 
 [Professor of Astronomy]{.home-hero-subtitle}
+::::
+
+```{=html}
+<img class="home-portrait" src="assets/portrait.jpg" width="488" height="529"
+     alt="Wojciech A. Hellwing in the mountains" fetchpriority="high">
+```
+
+:::: {.home-hero-copy}
 
 [I study what the distribution and motion of galaxies can tell us about gravity, dark matter and the evolution of the Universe. My research combines cosmological simulations, physical modelling and statistical methods to connect the dark Universe to what we can observe.]{.home-lead}
 
@@ -125,7 +133,7 @@ A higher-order approach to cosmological constraints from redshift-space galaxy c
 
 ### Copernicus Complexio
 
-A high-resolution simulation programme for studying the small-scale structure of the Universe.
+[What can a zoom simulation resolve?](research.qmd#copernicus-complexio) In COCO we followed the growth of dark matter clumps inside larger haloes.
 
 [MNRAS **457**, 3492–3509](https://doi.org/10.1093/mnras/stw214) · [Bibliography entry](publications.qmd#ref-2016MNRAS.457.3492H){aria-label="Bibliography entry for Hellwing et al. (2016)"}
 :::

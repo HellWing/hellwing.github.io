@@ -26,6 +26,29 @@ class VisitorTests(BrowserTestCase):
         page.locator(f'main a[href$="{destination}"]').first.click()
         self.assertEqual(page.url, urljoin(self.root, destination))
 
+    def test_portrait_and_zoom(self):
+        for width in (320, 390, 768, 992, 1366):
+            with self.subTest(width=width):
+                page = self.home(width)
+                portrait = page.locator(".home-hero .home-portrait")
+                portrait.evaluate("img => img.decode()")
+                self.assertEqual(portrait.evaluate("img => img.naturalWidth"), 488)
+                self.assertTrue(portrait.get_attribute("alt").strip())
+                box = portrait.bounding_box()
+                title = page.locator(".home-hero h1").bounding_box()
+                self.assertLessEqual(title["x"] + title["width"], box["x"])
+                self.assertLessEqual(box["x"] + box["width"], width)
+                self.assertLessEqual(box["y"] + box["height"], page.viewport_size["height"])
+                self.assertAlmostEqual(box["height"], box["width"] * 529 / 488, delta=1)
+                self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                self.visit(page, "research.html#copernicus-complexio")
+                diagram = page.locator("#coco-resolution img")
+                diagram.scroll_into_view_if_needed()
+                diagram.evaluate("img => img.decode()")
+                self.assertTrue(diagram.is_visible())
+                self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                self.assertTrue(page.locator('#coco-resolution a[href$="/COCO/"]').is_visible())
+
     def test_evaluator(self):
         for width in (1366, 390):
             with self.subTest(width=width):

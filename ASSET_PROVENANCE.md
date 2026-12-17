@@ -74,3 +74,9 @@ Chromium captures of the local Quarto render in `_review/sprint-08/` are for rev
 | `teaching-desktop.png` | Course descriptions and syllabus links | 1366 × 920 |
 | `contact-mobile.png` | Academic email, research and press routes | 390 × 844 |
 | `outreach-mobile.png` | Podcast listings on a narrow phone | 390 × 844 |
+
+## Home and the COCO resolution diagram · 17 December 2026
+
+- Home reuses the same 488 × 529 pixel, 70,471-byte `assets/portrait.jpg` as Profile. The original framing, aspect ratio and colours are retained. The existing credit and reuse limits at the start of this register still apply.
+- `assets/science/coco-resolution.svg` is an original 600 × 240 vector counting diagram for this site. Its two regular arrays represent rounded particle counts at a common mass of 10⁸ h⁻¹ M☉. The amber array contains 4 × 4 marks and the mint array contains 29 × 30 + 11. The positions and colours carry no spatial or density information. Adjacent labels, image alternative text and a caption give the comparison in words.
+- Numerical inputs and calculation are documented in [editorial sources](EDITORIAL_SOURCES.md#group-research-and-coco-resolution--17-december-2026). The [Virgo density maps](https://virgo.dur.ac.uk/2016/02/25/COCO/) are linked at source. No figure from the paper or project page is copied.

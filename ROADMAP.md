@@ -8,6 +8,8 @@ Updated 17 December 2026. [Sprint 04](https://github.com/HellWing/hellwing.githu
 
 [Sprint 07](https://github.com/HellWing/hellwing.github.io/pull/7) shipped on 17 December as [7bb1a4e](https://github.com/HellWing/hellwing.github.io/commit/7bb1a4ef648f77625523022f7e886a186163948b). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/49935126394) succeeded. The published text, anchors and main links on all 14 pages matched the reviewed build, including the 98 previous citation links.
 
+[Sprint 08](https://github.com/HellWing/hellwing.github.io/pull/8) closed v1.0 on 17 December at [630bcce](https://github.com/HellWing/hellwing.github.io/commit/630bcce325d9e2bb6689f0d819ebc01f4957be1f). The approved revision and the squash merge share tree `0562251`. The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/49938930739) passed. The release record documents all five live visitor routes at desktop and phone widths.
+
 ## Academic Website v1.0
 
 | Increment | Completion test | Status |
@@ -15,18 +17,22 @@ Updated 17 December 2026. [Sprint 04](https://github.com/HellWing/hellwing.githu
 | Sprint 05 · Work with us | Reach an official call within two clicks. After expiry, find the science, supervision examples, institutional vacancies and contact. | Live. Recheck the institutional notice on 27 January and 1 February 2027. |
 | Sprint 06 · CV and projects | Reconcile the dated public CV, HTML record and verified roles, funding, dates and status for each project. Check the downloaded PDF. | Live. Confirm the public grant period for LUCID when available. |
 | Sprint 07 · Papers and research | Reconcile coverage and versions, preserve citation keys and trace a result in each strand to primary evidence. | Live. 105 keys, 102 displayed records and three research summaries. |
-| Sprint 08 · Discovery and sign-off | Check teaching, contact, news, search metadata, public profiles and all five visitor routes on desktop and mobile. Verify the approved live release. | Candidate in review. Awaiting approval, live verification and acceptance. |
+| Sprint 08 · Discovery and sign-off | Check teaching, contact, news, search metadata, public profiles and all five visitor routes on desktop and mobile. Verify the approved live release. | Live and accepted on 17 December 2026. |
 
 Each increment needs a focused PR, validation and explicit approval before publication. Track public evidence in [editorial sources](EDITORIAL_SOURCES.md), durable choices in [decisions](DECISIONS.md), and media in [asset provenance](ASSET_PROVENANCE.md). Record the reviewed revision and release evidence in the PR.
 
 ## Release and upkeep
 
-The final review covers five routes from Home. Test the CV and research evidence, student projects and teaching materials, the application and post-deadline routes, reproducible methods and access to data, and a recording and contact for event organisers. Repeat these checks on the live release before closing v1.0. [Maintenance and release checks](CONTRIBUTING.md#discovery-and-release-checks) describe the procedure.
+The release review covers five routes from Home. Test the CV and research evidence, student projects and teaching materials, the application and post-deadline routes, reproducible methods and access to data, and a recording and contact for event organisers. Repeat affected checks on the live site after each release. [Maintenance and release checks](CONTRIBUTING.md#discovery-and-release-checks) describe the procedure.
 
-After acceptance, update the site when verified events occur. Check recent publications, external links and time-sensitive items monthly. Review the CV, group, awards, site discovery and all five visitor routes quarterly. Keep the official call and its expiry under the separate recruitment schedule above.
+Update the site when verified events occur. Check recent publications, external links and time-sensitive items monthly. Review the CV, group, awards, site discovery and all five visitor routes quarterly. Keep the official call and its expiry under the separate recruitment schedule above.
+
+## Scientific visuals and upkeep
+
+The first update after v1.0 brings the profile portrait to Home, connects group members to their work and explains what a COCO zoom resolves. Review the sources, image rights, captions, responsive layout and visitor routes before publication. Keep the existing recruitment and CV review dates.
 
 ## Later improvements
 
-- Select an original simulation visual with a cleared caption, attribution and accessible still.
+- Add a dated group photograph and an original simulation rendering when the selected files, credits and permissions are confirmed.
 - Extend the radio and teaching archives as additional records become available.
 - Consider further software and data resources when release and access conditions are clear.

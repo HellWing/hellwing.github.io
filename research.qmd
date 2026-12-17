@@ -94,7 +94,31 @@ The properties of dark matter affect how small-scale density fluctuations grow i
 
 ### Copernicus Complexio
 
-How many smaller clumps of dark matter orbit inside a halo like the one surrounding the Milky Way? I designed and ran the Copernicus Complexio (COCO) simulations to study structure on these scales. We simulated one region of a larger volume at high resolution. The abundance of subhaloes rose towards lower masses, following a power law down to a millionth of the host mass.
+How many smaller clumps of dark matter orbit inside a halo like the one surrounding the Milky Way? I designed and ran the Copernicus Complexio (COCO) simulations to study these clumps, known as subhaloes. We chose a region about 17.4 <i>h</i>⁻¹ Mpc in radius from the larger COLOR simulation and followed its evolution with much lighter simulation particles.
+
+```{=html}
+<figure class="coco-resolution" id="coco-resolution">
+  <div class="resolution-plot">
+    <strong>How many particles represent the same mass?</strong>
+    <span>10⁸ <i>h</i>⁻¹ M<sub>☉</sub> of dark matter</span>
+    <img src="assets/science/coco-resolution.svg" width="600" height="240" loading="lazy"
+         alt="Two dot arrays compare about 16 particles in COLOR with 881 in the high-resolution region of COCO.">
+    <div><b>COLOR</b>16 particles</div>
+    <div><b>COCO</b>881 particles</div>
+  </div>
+  <figcaption>
+    <strong>What the zoom reveals.</strong> Each dot represents one simulation particle.
+    The COCO zoom samples the same mass with about 55 times as many particles as COLOR.
+    The counts are rounded and the positions are schematic.
+    <span class="research-figure-credit">
+      Particle masses from <a href="https://doi.org/10.1093/mnras/stw214">Hellwing et al. (2016), Table 1</a>
+      · <a href="https://virgo.dur.ac.uk/2016/02/25/COCO/">View the simulated density maps at <i>z</i> = 0</a>
+    </span>
+  </figcaption>
+</figure>
+```
+
+For our power-law fit we counted only subhaloes with more than 100 particles. A subhalo of the mass shown above would pass that cut in COCO and fall below it in COLOR. We found that the number of subhaloes above a given mass rose as we lowered the mass threshold, following a power law down to a millionth of the host mass.
 
 In the warm dark matter model we tested, far fewer low-mass subhaloes formed than in cold dark matter. When we modelled which subhaloes would host luminous galaxies, the warm model predicted fewer very faint satellites. Both models were consistent with the observed numbers of Milky Way satellites as a function of brightness.
 

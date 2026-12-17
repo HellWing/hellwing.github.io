@@ -10,7 +10,9 @@ description: "Meet the Computational Cosmology Group in Warsaw. Explore student 
 
 I lead the Computational Cosmology Group at the Center for Theoretical Physics of the Polish Academy of Sciences in Warsaw, with [Maciej Bilicki](https://www.cft.edu.pl/pracownik/mbilicki/) as co-leader. We bring together numerical simulations, physical modelling and astronomical surveys to investigate dark matter, gravity and the formation of cosmic structure.
 
-The connection between theory and observations is central to this work. Simulations let us follow dark matter and galaxy motions in controlled numerical experiments; survey catalogues let us ask whether those predictions describe the observed Universe. Our research combines these approaches with statistical methods and machine learning.
+Which galaxies should a survey observe when their distances are still unknown? In a [preprint on target selection for WAVES-Wide](https://arxiv.org/abs/2510.11132v3), Gursharanjit Kaur and colleagues used photometry in nine bands to estimate the probability that a galaxy lies below the survey’s redshift limit of 0.2.
+
+In simulations we can ask how the abundance of dark matter clumps inside a halo depends on its surroundings. [Feven Markos Hunde’s work on subhaloes](research.qmd#caught-in-the-cosmic-web) compares haloes of the same mass in filaments, walls and voids.
 
 [Working with us](#working-with-us) · [Doctoral research](#doctoral-research) · [Teaching](teaching.qmd) · [Contact](contact.qmd)
 
