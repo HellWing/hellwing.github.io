@@ -539,9 +539,15 @@ main p {
   }
 
   .home-hero .home-kicker {
+    display: block;
     font-size: 0.7rem;
-    letter-spacing: 0.1em;
+    line-height: 1.45;
+    letter-spacing: 0.08em;
+    text-wrap: balance;
   }
+
+  .home-lead { line-height: 1.5; }
+  .home-actions p, .home-opportunities { margin-top: 1.1rem; }
 
   .home-hero .home-portrait {
     box-shadow: 0.3rem 0.3rem 0 #a7e4dc36;
@@ -1153,7 +1159,7 @@ main:has(.contact-intro, .teaching-intro, #latest-updates) a:focus-visible {
 #recent-courses p:has(.course-term) { margin-bottom: 0.45rem; }
 #cows-example { scroll-margin-top: 5.75rem; }
 
-@media (max-width: 389.98px) {
+@media (max-width: 479.98px) {
   #quarto-header .navbar-brand::before { display: none; }
   #quarto-header .navbar-brand { margin-right: 0; }
   #quarto-header .navbar-brand-container { max-width: calc(100% - 88px); }

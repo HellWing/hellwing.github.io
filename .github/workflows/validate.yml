@@ -28,3 +28,28 @@ jobs:
           export CHROMIUM_PATH="$(command -v google-chrome)"
           python -B scripts/review_visuals.py
           python -B -m unittest discover -s scripts -p 'test_*.py' -v
+
+  panels:
+    if: github.head_ref == 'dev/09-portrait-and-coco'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify the two original panels of the CC BY 4.0 COCO preprint
+        run: |
+          echo 'Cisewski-Kehe, Fasy, Hellwing, Lovell, Drozda & Wu (2022), Fig. 1'
+          echo 'Source https://arxiv.org/abs/2204.00443v1 — https://creativecommons.org/licenses/by/4.0/'
+          cd "$RUNNER_TEMP"
+          curl --fail --location --silent --show-error --max-time 40 https://arxiv.org/pdf/2204.00443v1 -o coco.pdf
+          sha256sum coco.pdf
+          if ! command -v pdfimages; then sudo apt-get -qq update && sudo apt-get -qq install poppler-utils; fi
+          pdftotext -f 3 -l 3 coco.pdf - | head -20
+          pdfimages -list -f 3 -l 3 coco.pdf
+          pdfimages -all -f 3 -l 3 coco.pdf panel
+          for file in panel-*; do
+            file "$file"
+            sha256sum "$file"
+            if [[ "$(stat -c %s "$file")" -lt 2400000 ]]; then
+              echo "::group::Source panel $file"
+              base64 -w 4000 "$file" | sed "s/^/PANEL_$file /"
+              echo "::endgroup::"
+            fi
+          done

@@ -34,18 +34,20 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(S
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.environ["CHROMIUM_PATH"])
         print("Browser", browser.version)
-        for width in (320, 390, 768, 992, 1024, 1366):
+        for width in (320, 375, 390, 412, 480, 768, 992, 1024, 1100, 1200, 1366):
             page = browser.new_page(viewport={"width":width, "height":900}, reduced_motion="reduce")
             cdp = page.context.new_cdp_session(page)
             for path, key in (("", "home"), ("research.html#copernicus-complexio", "zoom"), ("supervision.html", "people")):
                 page.goto(root + path)
                 page.evaluate("document.fonts.ready")
+                if key == "home":
+                    print("HEADER", width, page.evaluate("""() => [...document.querySelectorAll('.navbar-brand-container,.navbar-brand,.navbar-title,.navbar-collapse,.navbar-nav')].map(e=>[e.className,e.clientWidth,e.scrollWidth,e.clientHeight,e.scrollHeight,Math.round(e.getBoundingClientRect().right)])"""))
                 print("LAYOUT", width, key, page.evaluate("""() => ({
                   overflow:document.documentElement.scrollWidth - innerWidth,
                   rects:[...document.querySelectorAll('.home-hero h1,.home-portrait,.home-opportunities,#coco-resolution,.resolution-plot img,#group h2')].map(e=>{
                   const r=e.getBoundingClientRect();
                   return [e.tagName,e.className,...[r.x,r.y,r.width,r.height].map(Math.round)]})})"""))
-                if width in (390, 1366) and (key != "people" or width == 390):
+                if key == "home" and width in (320,390,992,1366):
                     if key == "zoom":
                         page.locator("#coco-resolution img").evaluate("img => img.decode()")
                     picture = cdp.send("Page.captureScreenshot", {"format":"webp", "quality": 84})["data"]
