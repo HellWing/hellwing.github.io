@@ -98,7 +98,7 @@ How many smaller clumps of dark matter orbit inside a halo like the one surround
 
 In the warm dark matter model we tested, far fewer low-mass subhaloes formed than in cold dark matter. When we modelled which subhaloes would host luminous galaxies, the warm model predicted fewer very faint satellites. Both models were consistent with the observed numbers of Milky Way satellites as a function of brightness.
 
-[Hellwing et al. (2016), MNRAS 457, 3492–3509](https://doi.org/10.1093/mnras/stw214) · [Bose et al. (2017), MNRAS 464, 4520–4533](https://doi.org/10.1093/mnras/stw2686) · [Bibliography](publications.qmd#ref-2016MNRAS.457.3492H)
+[Hellwing et al. (2016), MNRAS 457, 3492–3509](https://doi.org/10.1093/mnras/stw214) · [Bose et al. (2017), MNRAS 464, 4520–4533](https://doi.org/10.1093/mnras/stw2686) · [Bibliography](publications.qmd#ref-2016MNRAS.457.3492H) · [COCO and COLOR data access](data.qmd#coco-color)
 
 ### Halo assembly and concentration
 
@@ -140,7 +140,7 @@ Cosmic structure forms a network of filaments, sheets, knots and voids. We study
 
 The V-web uses local velocity shear to classify environments. We studied a normalisation and a threshold that keeps the volume fractions of web environments approximately constant across the redshifts tested, with a prescription that accounts for redshift and smoothing scale. The complementary COsmic Web Skeleton (COWS) method uses thinning and connectivity analysis to trace individual filament spines from V-web structures.
 
-[Olex et al. (2025), A&A 696, A142](https://doi.org/10.1051/0004-6361/202453376) · [Pfeifer et al. (2022), MNRAS 514, 470–479](https://doi.org/10.1093/mnras/stac1382)
+[Olex et al. (2025), A&A 696, A142](https://doi.org/10.1051/0004-6361/202453376) · [Pfeifer et al. (2022), MNRAS 514, 470–479](https://doi.org/10.1093/mnras/stac1382) · [COWS software and worked example](software.qmd#cows)
 
 ```{=html}
 <figure class="research-figure" id="cows-example">

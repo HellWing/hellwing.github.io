@@ -4,6 +4,7 @@ import hashlib
 import re
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
 from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
@@ -27,6 +28,10 @@ REQUIRED_ASSETS = (
     "assets/W_Hellwing_CV.pdf",
     "assets/Hellwing_CV_04_2024.pdf",
     "assets/portrait.jpg",
+    "assets/share-card.png",
+    "robots.txt",
+    "sitemap.xml",
+    "search.json",
     "assets/logo.svg",
     "assets/hero-stars.svg",
     "assets/papers/drozda2025_aniso_skew.png",
@@ -97,6 +102,10 @@ def css_references(css):
 class Page(HTMLParser):
     def __init__(self, html):
         super().__init__()
+        self.title = ""
+        self.in_title = False
+        self.canonicals = []
+        self.metadata = {}
         self.anchors = set()
         self.sections = set()
         self.citations = set()
@@ -112,6 +121,14 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         attrs = {name: value for name, value in attrs if value is not None}
+        if tag == "title":
+            self.in_title = True
+        if tag == "meta":
+            key = attrs.get("name") or attrs.get("property")
+            if key:
+                self.metadata[key] = attrs.get("content", "")
+        if tag == "link" and attrs.get("rel") == "canonical":
+            self.canonicals.append(attrs.get("href"))
         identifier = attrs.get("id", "")
         if identifier:
             self.anchors.add(identifier)
@@ -147,6 +164,8 @@ class Page(HTMLParser):
         self.references.update(css_references(attrs.get("style", "")))
 
     def handle_endtag(self, tag):
+        if tag == "title":
+            self.in_title = False
         if tag == "div" and self.citation_depth:
             self.citation_depth -= 1
         if tag == "a" and self.link is not None:
@@ -157,6 +176,8 @@ class Page(HTMLParser):
             self.in_style = False
 
     def handle_data(self, data):
+        if self.in_title:
+            self.title += data
         if self.link is not None:
             self.link[1].append(data)
         if self.in_style:
@@ -291,6 +312,38 @@ def check_bibliography(publications, root):
     return errors
 
 
+def check_discovery(site, pages):
+    errors = []
+    expected = set()
+    for path, page in pages.items():
+        url = SITE_URL if path == Path("index.html") else SITE_URL + path.as_posix()
+        expected.add(url)
+        if page.canonicals != [url] or page.metadata.get("og:url") != url:
+            errors.append(f"{path}: expected canonical and sharing URL {url}")
+        if not page.title or page.title.count("Wojciech A. Hellwing") > 1:
+            errors.append(f"{path}: missing or repeated page title")
+        description = page.metadata.get("description", "").strip()
+        if not description:
+            errors.append(f"{path}: missing description")
+        for prefix in ("og", "twitter"):
+            if (page.metadata.get(f"{prefix}:title") != page.title
+                    or page.metadata.get(f"{prefix}:description") != description
+                    or not page.metadata.get(f"{prefix}:image:alt")
+                    or page.metadata.get(f"{prefix}:image") != SITE_URL + "assets/share-card.png"):
+                errors.append(f"{path}: check {prefix} preview title, description and image")
+
+    try:
+        locations = ET.parse(site / "sitemap.xml").findall(".//{*}loc")
+        if len(locations) != len(expected) or {e.text for e in locations} != expected:
+            errors.append("sitemap.xml: expected one canonical URL per page")
+        robots = (site / "robots.txt").read_text(encoding="utf-8")
+        if f"Sitemap: {SITE_URL}sitemap.xml" not in robots.splitlines():
+            errors.append("robots.txt: missing sitemap URL")
+    except (OSError, ET.ParseError) as error:
+        errors.append(f"Could not read the sitemap or robots.txt: {error}")
+    return errors
+
+
 def validate_output(site):
     site = site.resolve()
     pages = {}
@@ -320,6 +373,7 @@ def validate_output(site):
             if error:
                 errors.append(error)
 
+    errors.extend(check_discovery(site, pages))
     errors.extend(check_cv(site))
     contact = pages.get(Path("contact.html"))
     if contact:
@@ -354,7 +408,7 @@ def main():
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    print("Site validation passed (render, local links and assets, Contact URLs, CV, Research, bibliography).")
+    print("Site validation passed (render, local links and assets, Contact URLs, CV, Research, bibliography, discovery).")
     return 0
 
 

@@ -1,6 +1,6 @@
 ---
 title: ""
-pagetitle: "Wojciech A. Hellwing — Professor of Astronomy"
+pagetitle: "Computational cosmology at CFT PAN"
 description: "Wojciech A. Hellwing, Professor of Astronomy and computational cosmologist at CFT PAN in Warsaw. Research on gravity, dark matter and the cosmic web."
 page-layout: full
 toc: false
@@ -219,7 +219,7 @@ After research appointments in Durham and Portsmouth and a Marie Skłodowska-Cur
 
 I initiated *Astronomia w Twoim domu* and share cosmology through public lectures, podcasts, television conversations and popular science articles.
 
-[Science outreach and recorded talks](outreach.qmd) · [News](news.qmd) · [Teaching](teaching.qmd)
+[Science outreach and recorded talks](outreach.qmd) · [Teaching](teaching.qmd)
 :::
 
 ::: {.home-detail}

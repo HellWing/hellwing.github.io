@@ -1,13 +1,31 @@
 ---
 title: Contact
+description-meta: "Contact Wojciech A. Hellwing at CFT PAN in Warsaw about research, supervision, postdoctoral opportunities, seminar invitations or press enquiries."
+toc: false
 ---
 
-- Email: [{{< var email >}}](mailto:{{< var email >}})
-- Affiliation: {{< var affiliation >}}  
-- Location: {{< var location >}}
+::: {.contact-intro}
+[Wojciech A. Hellwing]{.contact-name}
 
-For student projects, doctoral supervision, postdoctoral positions and collaborations, see [Working with us](supervision.qmd#working-with-us).
+Head of the [Computational Cosmology Group](supervision.qmd#group)\
+{{< var affiliation >}} (CFT PAN)\
+{{< var location >}}
 
-**Elsewhere**  
-[GitHub]({{< var github >}}) · [ADS](https://ui.adsabs.harvard.edu/search/q=orcid%3A{{< var orcid >}}) · [ORCID](https://orcid.org/{{< var orcid >}}) · [Scholar]({{< var scholar >}})
+[{{< var email >}}](mailto:{{< var email >}}){.contact-email}
+:::
 
+## Research and supervision
+
+For [MSc projects](supervision.qmd#msc-projects), [PhD supervision](supervision.qmd#phd-supervision) or [postdoctoral research](supervision.qmd#postdoctoral-research), see [Working with us](supervision.qmd#working-with-us) for current calls and what to include in your first email.
+
+For a [collaboration](supervision.qmd#collaborations) or a [simulation data enquiry](data.qmd#coco-color), tell me about the scientific question and the measurements you need.
+
+## Invitations and press enquiries
+
+For a seminar, public lecture or interview, please include the topic, audience, proposed date and language. For time-sensitive enquiries, let me know your deadline.
+
+[Short academic profile](about.qmd) · [Recorded talks and interviews](outreach.qmd#watch-and-listen)
+
+## Academic profiles
+
+[Wojciech Hellwing, CFT PAN](https://www.cft.edu.pl/en/pracownik/whellwing/) · [ORCID](https://orcid.org/{{< var orcid >}}) · [ADS](https://ui.adsabs.harvard.edu/search/q=orcid%3A{{< var orcid >}}) · [Scholar]({{< var scholar >}}) · [GitHub]({{< var github >}})

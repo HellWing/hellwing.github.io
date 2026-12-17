@@ -1,12 +1,14 @@
 ---
-title: News
+title: News archive
+description-meta: "Archived website announcements from Wojciech A. Hellwing, with links to research projects, publications and current opportunities at CFT PAN."
+toc: false
 listing:
   contents: posts
   sort: "date desc"
   type: default
+  fields: [date, title]
 ---
 
-## Latest updates
+Find recent work in [Publications](publications.qmd) and [Research projects](projects.qmd). For opportunities in the Computational Cosmology Group, see [Working with us](supervision.qmd#working-with-us).
 
-Updates from the research programme, publications and academic activities. For recorded public talks and interviews, see [Science outreach](outreach.qmd).
-
+## Website announcements {#latest-updates}

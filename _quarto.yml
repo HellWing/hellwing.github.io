@@ -3,6 +3,8 @@ project:
   output-dir: _site
   render:
     - "**/*.qmd"
+  post-render:
+    - python3 scripts/finish_metadata.py
   resources:
     - assets/**
 
@@ -10,6 +12,13 @@ website:
   title: "Wojciech A. Hellwing"
   site-url: "https://hellwing.github.io/"
   description: "Wojciech A. Hellwing, Professor of Astronomy and computational cosmologist at CFT PAN, Warsaw. Gravity, dark matter and the cosmic web."
+  open-graph:
+    image: assets/share-card.png
+    image-alt: "Wojciech A. Hellwing · Computational cosmology · CFT PAN, Warsaw"
+  twitter-card:
+    card-style: summary_large_image
+    image: assets/share-card.png
+    image-alt: "Wojciech A. Hellwing · Computational cosmology · CFT PAN, Warsaw"
   repo-url: https://github.com/HellWing/hellwing.github.io
   repo-actions: [edit, issue]
   favicon: assets/favicon.png
@@ -30,6 +39,8 @@ website:
         href: about.qmd
       - text: Outreach
         href: outreach.qmd
+      - text: Contact
+        href: contact.qmd
       - text: More
         menu:
           - text: Software
@@ -40,10 +51,6 @@ website:
             href: teaching.qmd
           - text: Work with us
             href: supervision.qmd#working-with-us
-          - text: News
-            href: news.qmd
-          - text: Contact
-            href: contact.qmd
     right:
       - text: CV
         href: cv.qmd
@@ -53,10 +60,11 @@ website:
       {{< var affiliation >}}\
       {{< var location >}}
     right: |
-      [Contact](/contact.html) · [About](/about.html) · [Source repository](https://github.com/HellWing/hellwing.github.io)
+      [Contact](/contact.html) · [About](/about.html) · [News archive](/news.html) · [Source repository](https://github.com/HellWing/hellwing.github.io)
 
 format:
   html:
+    canonical-url: true
     theme: [cosmo, theme.scss]
     html-math-method: mathml
     css: styles.css
