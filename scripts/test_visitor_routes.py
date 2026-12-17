@@ -27,9 +27,13 @@ class VisitorTests(BrowserTestCase):
         self.assertEqual(page.url, urljoin(self.root, destination))
 
     def test_portrait_and_zoom(self):
-        for width in (320, 390, 768, 992, 1366):
+        for width in (320, 390, 480, 768, 992, 1024, 1200, 1366):
             with self.subTest(width=width):
                 page = self.home(width)
+                for name in (".navbar-brand-container", ".navbar-brand", ".navbar-title"):
+                    self.assertTrue(page.locator(name).evaluate(
+                        "el => el.scrollWidth <= el.clientWidth && el.scrollHeight <= el.clientHeight"
+                    ), name)
                 portrait = page.locator(".home-hero .home-portrait")
                 portrait.evaluate("img => img.decode()")
                 self.assertEqual(portrait.evaluate("img => img.naturalWidth"), 488)
@@ -42,12 +46,38 @@ class VisitorTests(BrowserTestCase):
                 self.assertAlmostEqual(box["height"], box["width"] * 529 / 488, delta=1)
                 self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
                 self.visit(page, "research.html#copernicus-complexio")
+                page.locator(".coco-method summary").click()
                 diagram = page.locator("#coco-resolution img")
                 diagram.scroll_into_view_if_needed()
                 diagram.evaluate("img => img.decode()")
                 self.assertTrue(diagram.is_visible())
                 self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
                 self.assertTrue(page.locator('#coco-resolution a[href$="/COCO/"]').is_visible())
+
+    def test_coco_comparison_without_scripts(self):
+        for width in (320, 390, 1366):
+            with self.subTest(width=width):
+                page = self.page(viewport={"width": width, "height": 844}, java_script_enabled=False)
+                page.goto(self.root + "research.html#copernicus-complexio")
+                figure = page.locator("#coco-maps")
+                panels = figure.locator("img:visible")
+                self.assertEqual(panels.count(), 2)
+                for image in panels.all():
+                    image.scroll_into_view_if_needed()
+                    image.evaluate("el => el.decode()")
+                    self.assertEqual(image.evaluate("el => [el.naturalWidth, el.naturalHeight]"), [1080, 1080])
+                    self.assertTrue(image.get_attribute("alt").strip())
+                figure.get_by_label("Cold", exact=True).check()
+                self.assertEqual(panels.count(), 1)
+                self.assertTrue(figure.locator(".coco-cold").is_visible())
+                cold = panels.bounding_box()
+                page.keyboard.press("ArrowRight")
+                self.assertTrue(figure.locator(".coco-warm").is_visible())
+                self.assertEqual(panels.bounding_box(), cold)
+                figure.get_by_label("Both", exact=True).check()
+                self.assertEqual(panels.count(), 2)
+                self.assertTrue(figure.locator('a[href$="licenses/by/4.0/"]').is_visible())
+                self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
 
     def test_evaluator(self):
         for width in (1366, 390):

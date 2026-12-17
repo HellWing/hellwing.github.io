@@ -13,7 +13,7 @@ include-after-body:
 :::::::: {.concept-home}
 :::::: {.home-hero}
 ::::: {.home-shell .home-hero-layout}
-[Computational cosmology · Warsaw, Poland]{.home-kicker}
+[Computational cosmology[ · ]{.home-divider}[Warsaw, Poland]{.home-place}]{.home-kicker}
 
 :::: {.home-heading}
 # Wojciech A. Hellwing
@@ -133,7 +133,7 @@ A higher-order approach to cosmological constraints from redshift-space galaxy c
 
 ### Copernicus Complexio
 
-[What can a zoom simulation resolve?](research.qmd#copernicus-complexio) In COCO we followed the growth of dark matter clumps inside larger haloes.
+How does dark matter shape the smallest haloes? [Compare the cold and warm simulations](research.qmd#copernicus-complexio).
 
 [MNRAS **457**, 3492–3509](https://doi.org/10.1093/mnras/stw214) · [Bibliography entry](publications.qmd#ref-2016MNRAS.457.3492H){aria-label="Bibliography entry for Hellwing et al. (2016)"}
 :::

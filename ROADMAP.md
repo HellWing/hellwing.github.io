@@ -29,10 +29,10 @@ Update the site when verified events occur. Check recent publications, external 
 
 ## Scientific visuals and upkeep
 
-The first update after v1.0 brings the profile portrait to Home, connects group members to their work and explains what a COCO zoom resolves. Review the sources, image rights, captions, responsive layout and visitor routes before publication. Keep the existing recruitment and CV review dates.
+[The first update after v1.0](https://github.com/HellWing/hellwing.github.io/pull/9) brings the profile portrait to Home, connects group members to their work and compares the cold and warm COCO simulations. Check the original panels, keyboard operation, narrow layouts and visitor routes before publication. Keep the existing recruitment and CV review dates.
 
 ## Later improvements
 
-- Add a dated group photograph and an original simulation rendering when the selected files, credits and permissions are confirmed.
+- Add a dated group photograph when the selected file, credit and permission are confirmed.
 - Extend the radio and teaching archives as additional records become available.
 - Consider further software and data resources when release and access conditions are clear.

@@ -495,6 +495,17 @@ main p {
   line-height: 1.65;
 }
 
+/* The expanded menu shares its row with the full name on small laptops. */
+@media (min-width: 992px) and (max-width: 1239.98px) {
+  #quarto-header .navbar-brand::before { display: none; }
+  #quarto-header .navbar-brand { font-size: 0.86rem; margin-right: 0.55rem; }
+  #quarto-header .navbar-nav .nav-link {
+    padding-inline: 0.33rem;
+    font-size: 0.8rem;
+  }
+  #quarto-header .navbar-nav.ms-auto .nav-link { padding-inline: 0.6rem; }
+}
+
 @media (max-width: 991.98px) {
   #quarto-header .navbar-container {
     flex-wrap: wrap;
@@ -751,6 +762,84 @@ section.research-pillar {
   object-fit: contain;
 }
 
+#coco-maps {
+  margin: 1.2rem 0;
+  scroll-margin-top: 5.75rem;
+}
+
+.coco-controls { display: none; }
+
+.coco-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.coco-panels a {
+  text-align: center;
+  font-size: 0.86rem;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.coco-panels img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.45rem;
+}
+
+@supports selector(:has(input:checked)) {
+  @media screen {
+    .coco-controls {
+      display: flex;
+      justify-content: center;
+      gap: 0.35rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .coco-controls label {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.4rem clamp(0.5rem, 2vw, 1.1rem);
+      gap: 0.4rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .coco-controls input { accent-color: var(--teal); }
+    .coco-controls label:has(:checked) { border-color: var(--teal); background: #edf6f5; }
+    .coco-controls label:has(:focus-visible) { outline: 2px solid var(--teal); }
+
+    #coco-maps:has([value="cold"]:checked) .coco-warm,
+    #coco-maps:has([value="warm"]:checked) .coco-cold { display: none; }
+
+    #coco-maps:has([value="both"]:not(:checked)) .coco-panels {
+      grid-template-columns: minmax(0, 1fr);
+      max-width: 540px;
+      margin-inline: auto;
+    }
+  }
+}
+
+.coco-method {
+  margin: 1rem 0;
+  border-block: 1px solid var(--border);
+}
+
+.coco-method summary {
+  padding: 0.7rem 0;
+  color: var(--teal);
+  font-weight: 650;
+  cursor: pointer;
+}
+.coco-method summary:focus-visible { outline: 2px solid var(--teal); }
+.coco-method > p { padding-bottom: 0.65rem; }
+
 .coco-resolution {
   margin: 1.15rem 0;
   scroll-margin-top: 5.75rem;
@@ -777,6 +866,7 @@ section.research-pillar {
 .resolution-plot b { display: block; color: var(--mint); font-size: 0.8rem; letter-spacing: 0.12em; }
 .resolution-plot div:first-of-type b { color: #ffbf80; }
 
+#coco-maps figcaption,
 .coco-resolution figcaption,
 .research-figure figcaption {
   margin: 0.6rem 0 0;
@@ -1160,6 +1250,8 @@ main:has(.contact-intro, .teaching-intro, #latest-updates) a:focus-visible {
 #cows-example { scroll-margin-top: 5.75rem; }
 
 @media (max-width: 479.98px) {
+  .home-kicker .home-divider { display: none; }
+  .home-kicker .home-place { display: block; }
   #quarto-header .navbar-brand::before { display: none; }
   #quarto-header .navbar-brand { margin-right: 0; }
   #quarto-header .navbar-brand-container { max-width: calc(100% - 88px); }

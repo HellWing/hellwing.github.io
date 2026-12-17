@@ -1,5 +1,8 @@
 """One-off review of the public v1.0 baseline and the rendered draft. No writes to Pages."""
 from urllib.request import urlopen
+from hashlib import sha256
+for name in ("cdm", "wdm"):
+    print("PANEL HASH", name, sha256(open(f"assets/science/coco-{name}.jpg","rb").read()).hexdigest())
 from playwright.sync_api import sync_playwright
 from browser_test_case import QuietHandler, SITE
 from functools import partial
@@ -44,12 +47,15 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=str(S
                     print("HEADER", width, page.evaluate("""() => [...document.querySelectorAll('.navbar-brand-container,.navbar-brand,.navbar-title,.navbar-collapse,.navbar-nav')].map(e=>[e.className,e.clientWidth,e.scrollWidth,e.clientHeight,e.scrollHeight,Math.round(e.getBoundingClientRect().right)])"""))
                 print("LAYOUT", width, key, page.evaluate("""() => ({
                   overflow:document.documentElement.scrollWidth - innerWidth,
-                  rects:[...document.querySelectorAll('.home-hero h1,.home-portrait,.home-opportunities,#coco-resolution,.resolution-plot img,#group h2')].map(e=>{
+                  rects:[...document.querySelectorAll('.home-hero h1,.home-portrait,.home-opportunities,#coco-maps,.coco-panels img,#group h2')].map(e=>{
                   const r=e.getBoundingClientRect();
                   return [e.tagName,e.className,...[r.x,r.y,r.width,r.height].map(Math.round)]})})"""))
-                if key == "home" and width in (320,390,992,1366):
+                if ((key == 'home' and width in (320,390,992,1366)) or
+                    (key == 'zoom' and width in (390,1366)) or (key == 'people' and width==390)):
                     if key == "zoom":
-                        page.locator("#coco-resolution img").evaluate("img => img.decode()")
+                        page.locator("#coco-maps").evaluate("el => el.scrollIntoView()")
+                        page.locator("#coco-maps img").first.evaluate("img => img.decode()")
+                        page.locator("#coco-maps img").last.evaluate("img => img.decode()")
                     picture = cdp.send("Page.captureScreenshot", {"format":"webp", "quality": 84})["data"]
                     print(f"::group::Review capture {key} {width} px (WebP)")
                     for i in range(0, len(picture), 4000):

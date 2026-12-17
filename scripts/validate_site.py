@@ -21,6 +21,8 @@ REQUIRED_PAGES = (
     "projects.html", "outreach.html",
 )
 RESEARCH_FIGURES = (
+    "assets/science/coco-cdm.jpg",
+    "assets/science/coco-wdm.jpg",
     "assets/science/coco-resolution.svg",
     "assets/science/cows-v-web.png",
     "assets/science/cows-filament-spines.png",
