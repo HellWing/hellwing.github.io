@@ -92,3 +92,8 @@
 - Keep the three research strands and the existing COCO comparison. Use the same present-day mass range in the two halo plots. Label the mass definition separately in each view. Show fitted trends and distinguish mean formation redshift from median concentration. Supply a numerical example when JavaScript is unavailable.
 - Link to the CLUES team's original films and name their creators. Distinguish the simulated Local Group in these films from COCO. Link the author's school lecture separately. Load no third-party player or tracking code.
 - Present the density field and the NEXUS+ classification as different representations of the same volume. Keep the complete panels, including their original framing, and avoid suggesting a pixel-level correspondence between projections.
+
+## 18 December 2026 — Maintenance after acceptance
+
+- Keep application guidance with its expiry date. Use the institute’s own call and PDF so applicants can reach the statement supplied by the recruiting institution. Remove the document link with the call.
+- Identify the working directory and data dependencies for examples where downloading the notebook or a source archive alone leaves out inputs.

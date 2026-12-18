@@ -934,7 +934,7 @@ section.research-pillar {
   outline-color: var(--mint);
 }
 
-.home-opportunities :is(.notice-ref, .notice-label, .notice-scope) {
+.home-opportunities :is(.notice-ref, .notice-label, .notice-scope, .notice-guidance) {
   display: none;
 }
 
@@ -945,6 +945,8 @@ section.research-pillar {
 }
 
 .home-opportunities .group-vacancy a {
+  display: inline-block;
+  min-height: 28px;
   color: white;
 }
 
@@ -956,7 +958,7 @@ section.research-pillar {
   margin: 1rem 0;
 }
 
-#working-with-us .group-vacancy a {
+#working-with-us .group-vacancy > a {
   flex-basis: 100%;
   color: var(--teal);
   text-decoration: none;
@@ -975,6 +977,7 @@ section.research-pillar {
   font-weight: 650;
 }
 
+#working-with-us .notice-documents,
 #working-with-us .notice-scope {
   flex-basis: 100%;
 }
@@ -1111,8 +1114,17 @@ section.award + section.award h3 { margin-top: 0; }
   }
   main:has(.cv-intro) td:first-child { padding-left: 0; }
   .cv-name { font-size: clamp(1.38rem, 7vw, 1.7rem); }
-  .cv-intro a[href*="orcid.org"] { display: inline-block; }
-  .cv-intro p:has(a[href*="orcid.org"]) { font-size: 0.94rem; }
+  .cv-intro p:has(a[href*="orcid.org"]) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.6rem;
+    font-size: 0;
+  }
+  .cv-intro p:has(a[href*="orcid.org"]) a {
+    font-size: 0.94rem;
+    line-height: max(28px, 1.6em);
+  }
 }
 
 /* Publications and direct links from the three research summaries. */
@@ -1222,7 +1234,12 @@ main:has(.papers-intro) section:target::before,
 
 /* Discovery and narrow displays. */
 main .figure > figcaption { color: var(--muted); }
-.nav-footer a { display: inline-block; }
+/* Allow separate targets when links stack or wrap. */
+.nav-footer a, #TOC .toc-action {
+  display: inline-block;
+  min-height: 28px;
+  line-height: max(28px, 1.5em);
+}
 main:has(.contact-intro, .teaching-intro, #latest-updates) a:focus-visible {
   outline: 3px solid var(--teal);
   outline-offset: 3px;
