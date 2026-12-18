@@ -66,6 +66,12 @@
 - Use the site root as the preferred home address. Each page has one canonical URL, a distinct description and a sharing preview. Use an original typographic card for links so no scientific panel is seen outside its explanatory context.
 - Sign-off requires checks on the approved live revision. External profile changes, indexing and search ranking are separate from the website release.
 
+## 18 December 2026 — Search discovery
+
+- Lead the homepage title with the academic name. Keep the topic first on other pages. Link Home directly to the root and retain the existing `index.html` address.
+- Identify the site and biography with linked WebSite and ProfilePage records. Use the same person identifier, institutional profile, ORCID and approved portrait as the public pages.
+- Publish canonical addresses without optional modification dates. A clean checkout assigns new timestamps to unchanged articles. Reconsider dates when page histories reliably reflect edits to shared content as well as individual sources.
+
 ## 17 December 2026 — Home, People and the COCO zoom
 
 - Sprint 08 closed the v1.0 milestone. The [release record](https://github.com/HellWing/hellwing.github.io/pull/8) supersedes the earlier candidate status. This work belongs to maintenance and scientific visuals.

@@ -1,6 +1,7 @@
 """Render the Quarto website and check its generated output offline."""
 
 import hashlib
+import json
 import re
 import subprocess
 import sys
@@ -9,6 +10,7 @@ from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import quote, unquote, urljoin, urlsplit
+from urllib.robotparser import RobotFileParser
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -109,6 +111,10 @@ class Page(HTMLParser):
         self.in_title = False
         self.canonicals = []
         self.metadata = {}
+        self.home_links = []
+        self.json_ld = []
+        self.in_json_ld = False
+        self.noindex = False
         self.anchors = set()
         self.sections = set()
         self.citations = set()
@@ -130,6 +136,11 @@ class Page(HTMLParser):
             key = attrs.get("name") or attrs.get("property")
             if key:
                 self.metadata[key] = attrs.get("content", "")
+                if key.lower() in ("robots", "googlebot"):
+                    self.noindex |= bool(re.search(r"\b(noindex|none)\b", self.metadata[key], re.I))
+        if tag == "script" and attrs.get("type") == "application/ld+json":
+            self.in_json_ld = True
+            self.json_ld.append("")
         if tag == "link" and attrs.get("rel") == "canonical":
             self.canonicals.append(attrs.get("href"))
         identifier = attrs.get("id", "")
@@ -145,6 +156,8 @@ class Page(HTMLParser):
         elif tag == "div" and self.citation_depth:
             self.citation_depth += 1
         if tag == "a":
+            if "navbar-brand" in attrs.get("class", "").split():
+                self.home_links.append(attrs.get("href", ""))
             if attrs.get("name"):
                 self.anchors.add(attrs["name"])
             if "href" in attrs:
@@ -167,6 +180,8 @@ class Page(HTMLParser):
         self.references.update(css_references(attrs.get("style", "")))
 
     def handle_endtag(self, tag):
+        if tag == "script":
+            self.in_json_ld = False
         if tag == "title":
             self.in_title = False
         if tag == "div" and self.citation_depth:
@@ -179,6 +194,8 @@ class Page(HTMLParser):
             self.in_style = False
 
     def handle_data(self, data):
+        if self.in_json_ld:
+            self.json_ld[-1] += data
         if self.in_title:
             self.title += data
         if self.link is not None:
@@ -317,12 +334,56 @@ def check_bibliography(publications, root):
     return errors
 
 
+def check_identity(path, page, url):
+    home = path == Path("index.html")
+    name = "Wojciech A. Hellwing"
+    if home and not page.metadata.get("google-site-verification"):
+        return ["index.html: missing Search Console verification"]
+    if home and not page.title.startswith(name + " – "):
+        return ["index.html: expected a name-first homepage title"]
+    try:
+        record, = (json.loads(script) for script in page.json_ld)
+        if not isinstance(record, dict):
+            raise ValueError
+    except ValueError:
+        return [f"{path}: expected one valid JSON-LD object"]
+
+    kind, relation = ("WebSite", "author") if home else ("ProfilePage", "mainEntity")
+    person = record.get(relation)
+    if (record.get("@context") != "https://schema.org" or record.get("@type") != kind
+            or record.get("url") != url or not isinstance(person, dict)
+            or person.get("@type") != "Person" or person.get("name") != name
+            or person.get("@id") != SITE_URL + "about.html#person"
+            or person.get("url") != SITE_URL + "about.html"):
+        return [f"{path}: check {kind} and person identity"]
+    if home:
+        if (record.get("@id") != SITE_URL + "#website" or record.get("name") != name
+                or page.metadata.get("og:site_name") != name):
+            return ["index.html: inconsistent site name or identifier"]
+    else:
+        links = person.get("sameAs")
+        if (record.get("isPartOf") != {"@id": SITE_URL + "#website"}
+                or person.get("image") != SITE_URL + "assets/portrait.jpg"
+                or not isinstance(links, list) or len(links) < 2
+                or not all(isinstance(link, str) and link in page.references for link in links)
+                or not any(link.startswith("https://orcid.org/") for link in links)
+                or not any(link.startswith("https://www.cft.edu.pl/pracownik/") for link in links)):
+            return ["about.html: check profile links and portrait"]
+    return []
+
+
 def check_discovery(site, pages):
     errors = []
     expected = set()
     for path, page in pages.items():
         url = SITE_URL if path == Path("index.html") else SITE_URL + path.as_posix()
         expected.add(url)
+        if page.noindex:
+            errors.append(f"{path}: indexing disabled on a public page")
+        if not page.home_links or any(not link or urljoin(url, link) != SITE_URL for link in page.home_links):
+            errors.append(f"{path}: navigation should link to the canonical homepage")
+        if path in (Path("index.html"), Path("about.html")):
+            errors.extend(check_identity(path, page, url))
         if page.canonicals != [url] or page.metadata.get("og:url") != url:
             errors.append(f"{path}: expected canonical and sharing URL {url}")
         if not page.title or page.title.count("Wojciech A. Hellwing") > 1:
@@ -338,12 +399,20 @@ def check_discovery(site, pages):
                 errors.append(f"{path}: check {prefix} preview title, description and image")
 
     try:
-        locations = ET.parse(site / "sitemap.xml").findall(".//{*}loc")
+        sitemap = ET.parse(site / "sitemap.xml")
+        locations = sitemap.findall("{http://www.sitemaps.org/schemas/sitemap/0.9}url/{*}loc")
+        if sitemap.findall(".//{*}lastmod"):
+            errors.append("sitemap.xml: omit unverified checkout dates")
         if len(locations) != len(expected) or {e.text for e in locations} != expected:
             errors.append("sitemap.xml: expected one canonical URL per page")
         robots = (site / "robots.txt").read_text(encoding="utf-8")
         if f"Sitemap: {SITE_URL}sitemap.xml" not in robots.splitlines():
             errors.append("robots.txt: missing sitemap URL")
+        rules = RobotFileParser()
+        rules.parse(robots.splitlines())
+        for url in sorted(expected | {SITE_URL + "sitemap.xml"}):
+            if not rules.can_fetch("Googlebot", url):
+                errors.append(f"robots.txt: blocked {url}")
     except (OSError, ET.ParseError) as error:
         errors.append(f"Could not read the sitemap or robots.txt: {error}")
     return errors
