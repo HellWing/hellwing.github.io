@@ -6,6 +6,8 @@ page-layout: full
 toc: false
 anchor-sections: false
 smooth-scroll: false
+include-in-header:
+  text: '<meta name="google-site-verification" content="Ud0o6fwk1lgdCO6YsCI63L9qHDMrKLAHeKCCVUYVTQc" />'
 include-after-body:
   text: '<script type="module" src="assets/home-navigation.js"></script>'
 ---
