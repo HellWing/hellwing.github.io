@@ -127,6 +127,10 @@ Three legacy pairs share one displayed entry apiece. All 98 previous keys plus s
 - The [CFT PAN staff profile](https://www.cft.edu.pl/en/pracownik/whellwing/) and [group directory](https://www.cft.edu.pl/en/grupa-naukowa/computational-cosmology/) identify the institution, group leadership and contact. Application instructions remain with the [official call](https://www.cft.edu.pl/en/praca/postdoc-hellwing-lucid-2026/). The [vacancies index](https://www.cft.edu.pl/en/praca-w-cft/) continues to list WH/34/2026 with a deadline of 29 January 2027 at this check.
 - The archived post preserves the site update of 26 September 2025. Further research and recruitment updates appear in their subject pages.
 
+## Search discovery · 18 December 2026
+
+The [CFT PAN directory](https://www.cft.edu.pl/pracownik/whellwing/) identifies the author and links his [ORCID](https://orcid.org/0000-0003-4634-4442). The publication list also records the shorter name Wojciech Hellwing. The biography supplies the portrait and affiliation. See Google Search Central on [site names](https://developers.google.com/search/docs/appearance/site-names), [profiles](https://developers.google.com/search/docs/appearance/structured-data/profile-page), [canonical links](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) and [sitemap dates](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap).
+
 ## Group research and COCO resolution · 17 December 2026
 
 - [Gursharanjit Kaur’s institutional profile](https://www.cft.edu.pl/pracownik/gursharanjitk/) and [Kaur et al., preprint v3](https://arxiv.org/abs/2510.11132v3) support the WAVES-Wide example. The classifier estimates the probability of falling below the redshift cut using nine-band photometry. [Markos Hunde et al. (2025)](https://doi.org/10.1051/0004-6361/202452246) and [the 2026 paper](https://doi.org/10.1103/b7hg-cpmf) support the second example. The 5 December membership decisions stand.

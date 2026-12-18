@@ -56,7 +56,7 @@ Home and People include the same `_vacancy.md` record. Keep the research descrip
 
 Give every page a short, specific title and a description. Use `description-meta` when the description would repeat the visible introduction. Quarto adds the site name to the browser title. Avoid repeating it in the homepage `pagetitle`.
 
-Quarto generates canonical links, social tags, robots.txt and the sitemap. The configured Python post-render step keeps social titles, descriptions and URLs consistent with the final HTML and uses the site root for the homepage in the sitemap. Edit the sources and run a complete render. Do not edit the output directory.
+Quarto generates the canonical links, social tags and robots.txt. The post-render step puts the name first in the homepage title, updates sharing previews and writes the sitemap from canonical URLs. It omits unreliable checkout dates. Keep the website verification tag on Home. When public identity details change, update the JSON-LD in `index.qmd` and `about.qmd` and the visible links together. Edit the sources and run a complete render.
 
 Run the following checks after installing Python Playwright and its Chromium browser, or set `CHROMIUM_PATH` to an existing executable.
 

@@ -7,7 +7,24 @@ toc: false
 anchor-sections: false
 smooth-scroll: false
 include-in-header:
-  text: '<meta name="google-site-verification" content="Ud0o6fwk1lgdCO6YsCI63L9qHDMrKLAHeKCCVUYVTQc" />'
+  text: |
+    <meta name="google-site-verification" content="Ud0o6fwk1lgdCO6YsCI63L9qHDMrKLAHeKCCVUYVTQc" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://hellwing.github.io/#website",
+      "url": "https://hellwing.github.io/",
+      "name": "Wojciech A. Hellwing",
+      "alternateName": "Wojciech Hellwing",
+      "author": {
+        "@type": "Person",
+        "@id": "https://hellwing.github.io/about.html#person",
+        "name": "Wojciech A. Hellwing",
+        "url": "https://hellwing.github.io/about.html"
+      }
+    }
+    </script>
 include-after-body:
   text: '<script type="module" src="assets/home-navigation.js"></script>'
 ---
