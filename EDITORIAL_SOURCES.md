@@ -83,6 +83,18 @@ Dates follow the current funder records, to month precision. The linked studies 
 | [GalaxyDance · CORDIS 748525](https://cordis.europa.eu/project/id/748525) | [Hellwing, Bilicki and Libeskind, PRD 97](https://arxiv.org/pdf/1802.03391#page=15), observer location and bulk flows. |
 | [Cosmic Web · NCN SONATA 1](https://projekty.ncn.gov.pl/en/?projekt_id=146893) | [Hellwing et al., PRL 112](https://durham-repository.worktribe.com/OutputFile/1442660), pairwise velocity dispersion. |
 
+### Project comparisons · checked 18 December 2026
+
+The [NCN investigator record](https://projekty.ncn.gov.pl/en/?kierownik_id=192) lists the four completed projects. The [NCN award list](https://ncn.gov.pl/sites/default/files/listy-rankingowe/opus30-lap-weave-pl-de-lr.pdf#page=4) names the Polish PI for LUCID. The [CFT PAN description](https://www.cft.edu.pl/en/praca/postdoc-hellwing-lucid-2026/) gives the intended comparison and the [Potsdam group](https://www.aip.de/en/research/cosmography/) identifies the partner. The satellite question illustrates the motivation. No LUCID outcome or grant start is inferred.
+
+| Award | Evidence in the linked version | Award acknowledged on PDF page |
+| --- | --- | --- |
+| COLAB | [Jaber et al., Fig. 8](https://arxiv.org/pdf/2304.14387v2#page=9) and text on p. 8. The 15% compares the filament median with the full sample at fixed halo mass. The globular cluster release accompanies a different study. | 12 |
+| VErTIGO | [Jaber et al., Fig. 4](https://arxiv.org/pdf/2312.00472v2#page=7). At redshift zero, peak mean infall speeds of dark matter particles relative to general relativity. The differences in F6 and N5 fall within the quoted errors. | 11 |
+| LUSTRE | [Naidoo et al., Fig. 6](https://arxiv.org/pdf/2209.14386v2#page=9) and conclusions on p. 10. The scale dependence of growth required an approximation for f(R). The study used ICeCoRe. MIMIC is a related resource. | 10 |
+| GalaxyDance | [Hellwing, Bilicki and Libeskind, Fig. 6](https://arxiv.org/pdf/1802.03391v1#page=11). Median bulk flow for different observer selections relative to random observers. The sign depends on the Virgo criterion. | 15 |
+| SONATA | [Hellwing et al., Fig. 1](https://arxiv.org/pdf/1401.0706v3#page=2) and discussion on p. 3. The comparison uses mock galaxies in the F4 model and general relativity. | 6 |
+
 ## Papers and research · 17 December 2026
 
 The starting point was the 98-key ADS export on the live site. Cross-checks used the [public ORCID works](https://pub.orcid.org/v3.0/0000-0003-4634-4442/works), [arXiv author search](https://arxiv.org/search/?query=Hellwing%2C+W&searchtype=author&size=200), Crossref, OpenAlex, INSPIRE and individual publication records. We checked names and co-authors as well as identifiers. The available ADS and SciX searches did not establish exhaustive coverage. The site gives a date and a [live ADS search](https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0003-4634-4442). It makes no claim to a complete or refereed total. Supporting metadata deposits do not establish authorship of another paper.

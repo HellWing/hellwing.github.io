@@ -27,6 +27,10 @@ The release review covers five routes from Home. Test the CV and research eviden
 
 Update the site when verified events occur. Check recent publications, external links and time-sensitive items monthly. Review the CV, group, awards, site discovery and all five visitor routes quarterly. Keep the official call and its expiry under the separate recruitment schedule above.
 
+## Project descriptions · 18 December 2026
+
+Review the links from Home to the named projects. From LUCID, trace the earlier work on observer location and constrained simulations. Each completed project should lead to its funder record, journal paper and an open manuscript at the relevant figure. Keep the date of the LUCID announcement until a public funding period is available.
+
 ## Scientific visuals and upkeep
 
 [Sprints 09 and 10](https://github.com/HellWing/hellwing.github.io/pull/9) shipped together on 17 December 2026 at [ba2ecfa](https://github.com/HellWing/hellwing.github.io/commit/ba2ecfa1ade3f2079e79cf72f45a3259ef2cb4f8). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50042972858) passed. Sprint 09 adds the homepage portrait, the COCO comparison and the group research update. Sprint 10 adds six mountain photographs to Profile, three images to People and one each to Teaching and Outreach. The dated group photograph records a visit and the membership directory remains the current roster.
