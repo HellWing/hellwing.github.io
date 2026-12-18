@@ -1,6 +1,33 @@
 ---
 title: "Academic profile"
 description: "Wojciech A. Hellwing — Professor of Astronomy, computational cosmologist and research group leader at CFT PAN in Warsaw."
+include-in-header:
+  text: |
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://hellwing.github.io/about.html",
+      "isPartOf": {"@id": "https://hellwing.github.io/#website"},
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://hellwing.github.io/about.html#person",
+        "name": "Wojciech A. Hellwing",
+        "alternateName": "Wojciech Hellwing",
+        "url": "https://hellwing.github.io/about.html",
+        "image": "https://hellwing.github.io/assets/portrait.jpg",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "Center for Theoretical Physics, Polish Academy of Sciences",
+          "url": "https://www.cft.edu.pl/"
+        },
+        "sameAs": [
+          "https://orcid.org/0000-0003-4634-4442",
+          "https://www.cft.edu.pl/pracownik/whellwing/"
+        ]
+      }
+    }
+    </script>
 ---
 
 ::: {.columns}

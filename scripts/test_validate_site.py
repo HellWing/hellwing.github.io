@@ -34,7 +34,7 @@ class OutputTests(unittest.TestCase):
         self.assertEqual(validate_site.validate_output(self.site), [])
         for name in (
             "AGENTS.md", "AGENTS.html", "CONTRIBUTING.md", "CONTRIBUTING.html",
-            "ASSET_PROVENANCE.md", "ASSET_PROVENANCE.html",
+            "ASSET_PROVENANCE.md", "ASSET_PROVENANCE.html", "README.md", "README.html",
             "_review",
         ):
             self.assertFalse((self.site / name).exists())
@@ -42,6 +42,39 @@ class OutputTests(unittest.TestCase):
     def test_duplicate_homepage_name(self):
         self.replace("index.html", "<title>", "<title>Wojciech A. Hellwing – ")
         self.assert_rejected("index.html: missing or repeated page title")
+
+    def test_missing_verification(self):
+        self.replace("index.html", 'name="google-site-verification"', 'name="other"')
+        self.assert_rejected("index.html: missing Search Console verification")
+
+    def test_invalid_site_json(self):
+        self.replace("index.html", '"@context":', '"@context"')
+        self.assert_rejected("index.html: expected one valid JSON-LD object")
+
+    def test_inconsistent_profile_author(self):
+        self.replace("index.html", "about.html#person", "about.html#other")
+        self.assert_rejected("index.html: check WebSite and person identity")
+
+    def test_unrelated_orcid(self):
+        self.replace("about.html", "0000-0003-4634-4442", "0000-0000-0000-0000")
+        self.assert_rejected("about.html: check profile links and portrait")
+
+    def test_nested_navigation_uses_home_directory(self):
+        self.replace("posts/2025-09-26-site-refresh.html", 'class="navbar-brand" href="../"',
+                     'class="navbar-brand" href="../index.html"')
+        self.assert_rejected("site-refresh.html: navigation should link to the canonical homepage")
+
+    def test_noindex_directive(self):
+        self.replace("research.html", "</head>", '<meta name="robots" content="NOINDEX, follow"></head>')
+        self.assert_rejected("research.html: indexing disabled on a public page")
+
+    def test_robots_exclusion(self):
+        self.replace("robots.txt", "Sitemap:", "User-agent: *\nDisallow: /about.html\n\nSitemap:")
+        self.assert_rejected("robots.txt: blocked https://hellwing.github.io/about.html")
+
+    def test_checkout_timestamp(self):
+        self.replace("sitemap.xml", "</loc>", "</loc><lastmod>2026-12-18</lastmod>")
+        self.assert_rejected("sitemap.xml: omit unverified checkout dates")
 
     def test_missing_teaching_description(self):
         self.replace("teaching.html", 'name="description"', 'name="other"')

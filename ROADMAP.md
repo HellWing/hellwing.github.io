@@ -21,6 +21,12 @@ Updated 18 December 2026. [Sprint 04](https://github.com/HellWing/hellwing.githu
 
 Each increment needs a focused PR, validation and explicit approval before publication. Track public evidence in [editorial sources](EDITORIAL_SOURCES.md), durable choices in [decisions](DECISIONS.md), and media in [asset provenance](ASSET_PROVENANCE.md). Record the reviewed revision and release evidence in the PR.
 
+## Search discovery
+
+[PR #12](https://github.com/HellWing/hellwing.github.io/pull/12) added homepage verification on 18 December 2026. The [Pages deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50271990819) succeeded at [46b027b](https://github.com/HellWing/hellwing.github.io/commit/46b027bdf145eeee64c541d82af07fe1b5b2a9d2).
+
+After a search metadata change, check the published homepage title, verification tag, site name and links to the academic profile. Compare the public sitemap with the canonical addresses and check the home link from a nested page. Review index coverage and queries separately in Search Console.
+
 ## Release and upkeep
 
 The release review covers five routes from Home. Test the CV and research evidence, student projects and teaching materials, the application and post-deadline routes, reproducible methods and access to data, and a recording and contact for event organisers. Repeat affected checks on the live site after each release. [Maintenance and release checks](CONTRIBUTING.md#discovery-and-release-checks) describe the procedure.
