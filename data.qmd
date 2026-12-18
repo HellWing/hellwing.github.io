@@ -17,7 +17,7 @@ I led the [COCO introduction paper](https://doi.org/10.1093/mnras/stw214). The [
 
 ### Globular clusters and controlled galaxy assembly histories
 
-Oliver Newton's public release accompanies a study of how galaxy assembly affects globular-cluster formation, evolution and destruction. The release contains reduced simulation data and Python scripts for reproducing the paper's figures. It includes galaxy and cluster histories, present-day cluster properties and the observational comparison data documented by the authors.
+Oliver Newton's public release accompanies a study of how galaxy assembly affects globular-cluster formation, evolution and destruction. The Python scripts use galaxy and cluster histories, present-day cluster properties and observational comparison data to reproduce the figures in the paper.
 
 This work was supported by **COLAB**, the NCN project I led (2020/39/B/ST9/03494). The release is authored and maintained by Oliver Newton; its [Zenodo record](https://doi.org/10.5281/zenodo.16644046) records the project support and the corresponding paper.
 
@@ -26,7 +26,9 @@ This work was supported by **COLAB**, the NCN project I led (2020/39/B/ST9/03494
 - [Reduced data directory](https://github.com/Musical-Neutron/gc-gmics/tree/main/data)
 - [Scientific paper](https://doi.org/10.1093/mnras/staf1226)
 
-**Getting started:** the README maps each input file to the figures it supports and explains installation and configuration. The repository provides individual figure scripts and a `run_all_scripts.py` entry point. Its licence is [GPL-3.0](https://github.com/Musical-Neutron/gc-gmics/blob/main/LICENSE); follow the release's instructions for citing the article, software and underlying observational sources.
+**Getting the data.** The GitHub source ZIP for v1.0.0 contains [Git LFS](https://git-lfs.com/) pointers in place of the HDF5 files. With Git LFS enabled, clone the repository, check out `v1.0.0` and run `git lfs pull` from the repository root to fetch the data.
+
+**Reproducing the figures.** The README maps inputs to figures and explains how to run individual scripts or `run_all_scripts.py`. The code uses the [GPL-3.0 licence](https://github.com/Musical-Neutron/gc-gmics/blob/main/LICENSE). Follow the authors’ instructions for citing the article, software and observational sources.
 
 ## Worked examples for analysis methods {#worked-examples}
 
@@ -34,7 +36,7 @@ These examples introduce the data structures and measurements used by the [resea
 
 | Method | Available material | What to start with |
 | --- | --- | --- |
-| **COWS** | A notebook demonstrating filament extraction from a V-web classification cube and visualising the resulting spines. | [Example notebook](https://github.com/SimonPfeifer/cows/blob/master/docs/example.ipynb) and [documentation](https://python-cows.readthedocs.io/en/latest/index.html). |
+| **COWS** | A notebook demonstrating filament extraction from a V-web classification cube and visualising the resulting spines. | [Example notebook](https://github.com/SimonPfeifer/cows/blob/master/docs/example.ipynb), [sample grid instructions](software.qmd#cows) and [documentation](https://python-cows.readthedocs.io/en/latest/index.html). |
 | **Avcorr** | Example configurations and supporting files for angular catalogues, simulation boxes, multiple realisations and ellipsoidal counts. | [Examples directory](https://github.com/Pawel-96/Avcorr/tree/main/Examples) and the [input/output specification](https://github.com/Pawel-96/Avcorr/blob/main/README.md). |
 | **MIMIC** | Source and pipeline scripts for constructing constrained initial conditions from user-supplied velocity constraints and cosmological functions. | [Pipeline README](https://github.com/knaidoo29/MIMIC/blob/main/README.md) and [methods paper](https://doi.org/10.1103/PhysRevD.107.043533). |
 

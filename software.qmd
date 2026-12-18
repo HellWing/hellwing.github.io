@@ -18,7 +18,7 @@ I co-authored the [COWS methods paper](https://doi.org/10.1093/mnras/stac1382) w
 - [Worked example notebook](https://github.com/SimonPfeifer/cows/blob/master/docs/example.ipynb)
 - [Licence and third-party acknowledgements](https://github.com/SimonPfeifer/cows/blob/master/LICENSE.txt)
 
-The package is distributed on PyPI as `pycows`. The worked example is a useful starting point for understanding the required classification grid and the filament catalogue returned by the code.
+The package is distributed on PyPI as `pycows`. To run the example, clone the repository and open the notebook from `docs/`. It reads the [sample classification grid](https://github.com/SimonPfeifer/cows/blob/master/tests/test_data.npy) from `../tests/test_data.npy`.
 
 ## MIMIC: constrained initial conditions {#mimic}
 

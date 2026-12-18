@@ -1,6 +1,6 @@
 # Website development roadmap
 
-Updated 17 December 2026. [Sprint 04](https://github.com/HellWing/hellwing.github.io/pull/4) shipped on 5 December as [4df214c](https://github.com/HellWing/hellwing.github.io/commit/4df214c972d202fba2ff5f889087a40d307216e8). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/47455900574) succeeded. The approved identity, research strands, group roles, 28 outreach entries and software and data resources form the release baseline.
+Updated 18 December 2026. [Sprint 04](https://github.com/HellWing/hellwing.github.io/pull/4) shipped on 5 December as [4df214c](https://github.com/HellWing/hellwing.github.io/commit/4df214c972d202fba2ff5f889087a40d307216e8). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/47455900574) succeeded. The approved identity, research strands, group roles, 28 outreach entries and software and data resources form the release baseline.
 
 [Sprint 05](https://github.com/HellWing/hellwing.github.io/pull/5) shipped on 16 December as [2848992](https://github.com/HellWing/hellwing.github.io/commit/2848992bf568c876ae17fd0ce70ce314af8a2758). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/49921296836) succeeded. Both the direct homepage link and the route through People reached the official CFT PAN notice.
 
@@ -35,7 +35,9 @@ The pull request records the build and deployment checks. When replacing a photo
 
 ## Sprint 11 · Simulations on Research
 
-In review. Compare halo concentration and formation redshift in filaments and voids at a chosen mass. Follow the CLUES films and the Kraków lecture from the computational cosmology section. Check both relations against the published tables, preserve the existing maps and citation anchors, and verify keyboard, phone and script-free access. Compare the five COCO and COLOR views at full resolution and check the credit and scale.
+[Sprint 11](https://github.com/HellWing/hellwing.github.io/pull/10) shipped on 17 December 2026 at [c0f0518](https://github.com/HellWing/hellwing.github.io/commit/c0f051819739db774a3035c3334a672e8052251b). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50064084558) passed. Research now includes five COCO and COLOR views, fitted trends for halo concentration and formation time, and links to the CLUES films and Kraków lecture.
+
+During routine checks, follow one result from Research to its paper and one funded project to its award record. Check the sample inputs as well as the links when updating a reproducibility example.
 
 ## Later improvements
 

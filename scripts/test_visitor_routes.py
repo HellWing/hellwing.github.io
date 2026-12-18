@@ -99,6 +99,38 @@ class VisitorTests(BrowserTestCase):
                 self.visit(page, "projects.html#lucid")
                 self.assertIn("Principal investigator", page.locator("#lucid").inner_text())
 
+    def test_result_to_funding(self):
+        for width in (1366, 390):
+            with self.subTest(width=width):
+                page = self.home(width)
+                self.visit(page, "#research")
+                self.visit(page, "research.html#novel-statistics")
+                paper = 'a[href$="PhysRevLett.112.221102"]'
+                self.assertTrue(page.locator("#novel-statistics " + paper).is_visible())
+                self.visit(page, "publications.html#ref-2014PhRvL.112v1102H")
+                self.assertTrue(page.locator("#refs .csl-entry:target " + paper).is_visible())
+                self.navigate(page, "projects.html")
+                sonata = page.locator("#cosmic-web-as-a-probe-of-dark-energy-and-dark-matter")
+                self.assertTrue(sonata.locator(paper).is_visible())
+                self.assertTrue(sonata.locator('a[href$="projekt_id=146893"]').is_visible())
+                self.assertTrue(page.locator('#lucid a[href$="#page=4"]').is_visible())
+
+    def test_stacked_link_targets(self):
+        for width in (320, 390, 1366):
+            with self.subTest(width=width):
+                page = self.home(width)
+                self.navigate(page, "cv.html")
+                targets = page.locator(".nav-footer-right a:visible")
+                self.assertGreater(targets.count(), 0)
+                if width < 500:
+                    extra = page.locator('.cv-intro p:has(a[href*="orcid.org"]) a')
+                else:
+                    extra = page.locator("#TOC .toc-action:visible")
+                self.assertGreater(extra.count(), 0)
+                for link in targets.all() + extra.all():
+                    box = link.bounding_box()
+                    self.assertGreaterEqual(min(box["width"], box["height"]), 24, link.inner_text())
+
     def test_student(self):
         for width in (1366, 390):
             with self.subTest(width=width):
