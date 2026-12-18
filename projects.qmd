@@ -14,11 +14,13 @@ The National Science Centre, Poland (NCN), and a Marie Skłodowska-Curie Individ
 
 [{{< var awards.lucid.role >}} · {{< var awards.lucid.period >}}]{.award-role}
 
-**Why might two simulated Milky Ways have different numbers of satellite galaxies?** One possibility is that the simulations assume different kinds of dark matter. Another is that the two galaxies formed in different surroundings.
+**What can the faintest satellites of the Milky Way tell us about dark matter?** In our [COCO simulations](research.qmd#copernicus-complexio), we predicted fewer very faint satellites with warm dark matter than with cold dark matter. Yet both models were consistent with the satellite counts available at the time.
 
-In [GalaxyDance](#galaxydance-marie-skłodowska-curie-individual-fellowship) we found that a nearby cluster like Virgo can change the pattern of galaxy motions we measure. In [LUSTRE](#lustre-local-universe-testing-gravity-and-dark-energy) we used galaxy motions to reconstruct the starting conditions for simulations of our neighbourhood.
+The cosmic web also shapes the population of small dark matter clumps, or subhaloes, that can host satellite galaxies. In [a study led by Feven Markos Hunde](https://doi.org/10.1051/0004-6361/202452246), we compared haloes of similar mass. Those in filaments typically contained more subhaloes than those in voids.
 
-In LUCID we will use observations to constrain each simulation so that it reproduces the Local Group, the Virgo cluster and the surrounding filaments and voids as closely as possible. We will then compare the numbers and motions of dwarf galaxies in the standard cosmological model (ΛCDM) and in models with warm dark matter, massive neutrinos or modified gravity.
+In LUCID we will use observations of nearby galaxies to constrain the initial conditions of our simulations. We aim to reproduce the Local Group, the Virgo cluster and the surrounding filaments and voids in the standard cosmological model (ΛCDM) and in models with warm dark matter, massive neutrinos or modified gravity. For a neighbourhood like ours, how many dwarf galaxies does each model predict, and how do they move?
+
+In [GalaxyDance](#galaxydance-marie-skłodowska-curie-individual-fellowship) we studied how our location affects what we measure. In [LUSTRE](#lustre-local-universe-testing-gravity-and-dark-energy) we used galaxy motions to reconstruct our cosmic neighbourhood.
 
 I lead the Polish team at CFT PAN. We work with [Noam I. Libeskind’s group](https://www.aip.de/en/research/cosmography/) at the Leibniz Institute for Astrophysics Potsdam. The German Research Foundation (DFG) supports the Potsdam team.
 

@@ -87,6 +87,8 @@ Dates follow the current funder records, to month precision. The linked studies 
 
 The [NCN investigator record](https://projekty.ncn.gov.pl/en/?kierownik_id=192) lists the four completed projects. The [NCN award list](https://ncn.gov.pl/sites/default/files/listy-rankingowe/opus30-lap-weave-pl-de-lr.pdf#page=4) names the Polish PI for LUCID. The [CFT PAN description](https://www.cft.edu.pl/en/praca/postdoc-hellwing-lucid-2026/) gives the intended comparison and the [Potsdam group](https://www.aip.de/en/research/cosmography/) identifies the partner. The satellite question illustrates the motivation. No LUCID outcome or grant start is inferred.
 
+The [AIP description](https://www.aip.de/en/career/jobs/postdoctoral-position-cosmology-dfg/) confirms the two teams. Two earlier studies motivate the comparison. [Bose et al. (2017)](https://arxiv.org/abs/1604.07409) used a galaxy formation model with COCO and compared the satellite luminosity functions with observations available then. [Markos Hunde et al. (2025)](https://doi.org/10.1051/0004-6361/202452246), [Fig. 2 and discussion on pp. 5–6](https://arxiv.org/pdf/2409.09226v2#page=5), compared subhalo abundances in bins of host mass. This second study counts dark matter subhaloes. Only some of them host visible galaxies.
+
 | Award | Evidence in the linked version | Award acknowledged on PDF page |
 | --- | --- | --- |
 | COLAB | [Jaber et al., Fig. 8](https://arxiv.org/pdf/2304.14387v2#page=9) and text on p. 8. The 15% compares the filament median with the full sample at fixed halo mass. The globular cluster release accompanies a different study. | 12 |

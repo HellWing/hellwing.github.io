@@ -7,6 +7,16 @@ from browser_test_case import BrowserTestCase
 
 
 class ProjectTests(BrowserTestCase):
+    def test_lucid_background(self):
+        page = self.page(java_script_enabled=False)
+        page.goto(self.root + "projects.html#lucid")
+        lucid = page.locator("#lucid")
+        self.assertTrue(lucid.locator('a[href="https://doi.org/10.1051/0004-6361/202452246"]').is_visible())
+        lucid.get_by_role("link", name="COCO simulations").click()
+        self.assertEqual(urlsplit(page.url).path, "/research.html")
+        self.assertTrue(page.locator("#copernicus-complexio:target").is_visible())
+        self.assertTrue(page.locator('a[href="https://doi.org/10.1093/mnras/stw2686"]').is_visible())
+
     def test_homepage_project_links(self):
         for width in (390, 1366):
             with self.subTest(width=width):

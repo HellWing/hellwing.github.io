@@ -25,9 +25,13 @@ Each increment needs a focused PR, validation and explicit approval before publi
 
 [PR #12](https://github.com/HellWing/hellwing.github.io/pull/12) added homepage verification on 18 December 2026. The [Pages deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50271990819) succeeded at [46b027b](https://github.com/HellWing/hellwing.github.io/commit/46b027bdf145eeee64c541d82af07fe1b5b2a9d2).
 
+[PR #13](https://github.com/HellWing/hellwing.github.io/pull/13) updated the site title, structured identity data, canonical links and sitemap on 18 December 2026. The [Pages deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50298059326) succeeded at [f2aa85d](https://github.com/HellWing/hellwing.github.io/commit/f2aa85d5155d3924431c6c3f4b1b14fa7d582891).
+
 After a search metadata change, check the published homepage title, verification tag, site name and links to the academic profile. Compare the public sitemap with the canonical addresses and check the home link from a nested page. Review index coverage and queries separately in Search Console.
 
 ## Release and upkeep
+
+[PR #11](https://github.com/HellWing/hellwing.github.io/pull/11) shipped on 18 December 2026 at [3168ea5](https://github.com/HellWing/hellwing.github.io/commit/3168ea5682c7dab52926956e8ce37a58b5d6f04b). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50381559284) passed. The release improved mobile links, LUCID application guidance, doctoral school links and instructions for the COWS and COLAB examples.
 
 The release review covers five routes from Home. Test the CV and research evidence, student projects and teaching materials, the application and post-deadline routes, reproducible methods and access to data, and a recording and contact for event organisers. Repeat affected checks on the live site after each release. [Maintenance and release checks](CONTRIBUTING.md#discovery-and-release-checks) describe the procedure.
 

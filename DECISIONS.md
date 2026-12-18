@@ -49,6 +49,7 @@
 ### Project descriptions · 18 December 2026
 
 - Give the scientific question and the comparison that answers it. Use the existing award roles and dates. Distinguish the investigator’s contribution from the team’s result.
+- Introduce LUCID through earlier work on satellite galaxies and their possible dark matter hosts. Distinguish the two populations. Describe the observational constraints as a way to compare similar environments and keep LUCID predictions in the future tense.
 - Keep the journal DOI and add a versioned open manuscript link with a figure number and PDF page. Check both the comparison sample and the acknowledgement before changing a result.
 
 ## 17 December 2026 — Papers and research
