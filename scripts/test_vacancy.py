@@ -30,12 +30,21 @@ class VacancyTests(BrowserTestCase):
         page.reload()
         notice = page.locator(".group-vacancy")
         self.assertTrue(notice.is_visible())
-        url = notice.locator("a").get_attribute("href")
+        url = notice.locator(":scope > a").get_attribute("href")
+        documents = notice.locator(".notice-documents a")
+        pdf = documents.get_attribute("href") if documents.count() else None
+        if pdf:
+            self.assertTrue(documents.is_visible())
+            self.assertTrue(pdf.startswith("https://www.cft.edu.pl/"))
         self.assertTrue(url.startswith("https://www.cft.edu.pl/en/praca/"))
         self.assertEqual(notice.locator("time").inner_text(), f"{closing_day.day} {closing_day:%B %Y}")
         page.locator(".home-work-link").click()
         self.assertEqual(page.url, self.root + WORK)
-        self.assertEqual(notice.locator("a").get_attribute("href"), url)
+        self.assertEqual(notice.locator(":scope > a").get_attribute("href"), url)
+        if pdf:
+            self.assertTrue(documents.is_visible())
+            self.assertEqual(documents.get_attribute("href"), pdf)
+            self.assertTrue(notice.locator(".notice-guidance").is_visible())
         index = (SITE / "search.json").read_text(encoding="utf-8")
         for selector in ("strong", ".notice-ref"):
             self.assertNotIn(notice.locator(selector).inner_text(), index)
