@@ -1,6 +1,6 @@
 # Website development roadmap
 
-Updated 18 December 2026. [Sprint 04](https://github.com/HellWing/hellwing.github.io/pull/4) shipped on 5 December as [4df214c](https://github.com/HellWing/hellwing.github.io/commit/4df214c972d202fba2ff5f889087a40d307216e8). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/47455900574) succeeded. The approved identity, research strands, group roles, 28 outreach entries and software and data resources form the release baseline.
+Updated 19 December 2026. [Sprint 04](https://github.com/HellWing/hellwing.github.io/pull/4) shipped on 5 December as [4df214c](https://github.com/HellWing/hellwing.github.io/commit/4df214c972d202fba2ff5f889087a40d307216e8). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/47455900574) succeeded. The approved identity, research strands, group roles, 28 outreach entries and software and data resources form the release baseline.
 
 [Sprint 05](https://github.com/HellWing/hellwing.github.io/pull/5) shipped on 16 December as [2848992](https://github.com/HellWing/hellwing.github.io/commit/2848992bf568c876ae17fd0ce70ce314af8a2758). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/49921296836) succeeded. Both the direct homepage link and the route through People reached the official CFT PAN notice.
 
@@ -37,7 +37,9 @@ The release review covers five routes from Home. Test the CV and research eviden
 
 Update the site when verified events occur. Check recent publications, external links and time-sensitive items monthly. Review the CV, group, awards, site discovery and all five visitor routes quarterly. Keep the official call and its expiry under the separate recruitment schedule above.
 
-## Project descriptions · 18 December 2026
+## Project descriptions · 19 December 2026
+
+[Draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14) starts with LUCID. Compare the subhalo counts at the 9.7% and 0.8% settings, open the measurements without JavaScript and check the collaboration link. Include a direct invitation on each new ongoing or planned project. Continue the editorial review with COLAB.
 
 Review the links from Home to the named projects. From LUCID, trace the earlier work on observer location and constrained simulations. Each completed project should lead to its funder record, journal paper and an open manuscript at the relevant figure. Keep the date of the LUCID announcement until a public funding period is available.
 

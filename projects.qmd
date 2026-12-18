@@ -14,15 +14,23 @@ The National Science Centre, Poland (NCN), and a Marie Skłodowska-Curie Individ
 
 [{{< var awards.lucid.role >}} · {{< var awards.lucid.period >}}]{.award-role}
 
-**What can the faintest satellites of the Milky Way tell us about dark matter?** In our [COCO simulations](research.qmd#copernicus-complexio), we predicted fewer very faint satellites with warm dark matter than with cold dark matter. Yet both models were consistent with the satellite counts available at the time.
+**If we changed the nature of dark matter, how different would our cosmic neighbourhood look?** In LUCID we will use observations of nearby galaxies to constrain the initial conditions of our simulations. We aim to reproduce the Local Group, the Virgo cluster and the surrounding filaments and voids in each model. How many dwarf galaxies would we find nearby, and how would they move?
 
-The cosmic web also shapes the population of small dark matter clumps, or subhaloes, that can host satellite galaxies. In [a study led by Feven Markos Hunde](https://doi.org/10.1051/0004-6361/202452246), we compared haloes of similar mass. Those in filaments typically contained more subhaloes than those in voids.
-
-In LUCID we will use observations of nearby galaxies to constrain the initial conditions of our simulations. We aim to reproduce the Local Group, the Virgo cluster and the surrounding filaments and voids in the standard cosmological model (ΛCDM) and in models with warm dark matter, massive neutrinos or modified gravity. For a neighbourhood like ours, how many dwarf galaxies does each model predict, and how do they move?
-
-In [GalaxyDance](#galaxydance-marie-skłodowska-curie-individual-fellowship) we studied how our location affects what we measure. In [LUSTRE](#lustre-local-universe-testing-gravity-and-dark-energy) we used galaxy motions to reconstruct our cosmic neighbourhood.
+We will compare the standard cosmological model (ΛCDM) with models that include warm dark matter, massive neutrinos or modified gravity. This builds on two earlier projects. In [GalaxyDance](#galaxydance-marie-skłodowska-curie-individual-fellowship) we studied how our location affects what we measure. In [LUSTRE](#lustre-local-universe-testing-gravity-and-dark-energy) we used galaxy motions to reconstruct our cosmic neighbourhood.
 
 I lead the Polish team at CFT PAN. We work with [Noam I. Libeskind’s group](https://www.aip.de/en/research/cosmography/) at the Leibniz Institute for Astrophysics Potsdam. The German Research Foundation (DFG) supports the Potsdam team.
+
+**Why does the neighbourhood matter?** In our [COCO simulations](research.qmd#copernicus-complexio), the warm dark matter model predicted fewer very faint satellites of the Milky Way than the cold model. Both were consistent with the satellite counts available at the time.
+
+The Milky Way’s dark matter halo contains smaller clumps called subhaloes. Only some host visible satellites. In [a study led by Feven Markos Hunde](https://doi.org/10.1051/0004-6361/202452246), we kept the dark matter model fixed and counted subhaloes in three environments. We compared hosts along dense filaments, in sheet-like walls and inside sparsely populated voids.
+
+{{< include _lucid-haloes.md >}}
+
+Even with the same dark matter physics, the number of potential satellite hosts depends on where we look. Reconstructing our surroundings in LUCID will help us account for this effect when we test different models against observations.
+
+::: {.award-invitation}
+**Interested in collaborating on LUCID?** Don’t be shy. [Get in touch](mailto:{{< var email >}}?subject=LUCID%20collaboration) and tell me what you’d like to explore together.
+:::
 
 [LUCID in the group](supervision.qmd#lucid) · [Working with us](supervision.qmd#working-with-us)
 

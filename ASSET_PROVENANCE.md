@@ -138,3 +138,12 @@ Original PNGs from [Hellwing et al. (2021), Figs. 1–2](https://arxiv.org/pdf/2
 | `assets/science/web-filaments.png` | 2, upper right | 714 × 714 | `379da870f776a83c534a5cca9761edb55f676e0e6f04f029476e6a23e3d8425e` |
 | `assets/science/web-walls.png` | 2, lower | 714 × 714 | `fc0dbe800b0244b537fc25bab996c7d9a4798310bc2c6af3db070bdee8e6e92c` |
 | `assets/science/web-nodes.png` | 2, upper left | 637 × 632 | `ff1fb3f12865373ee84eec2e6552d2d2a55017a8435021999ddb6e20f7a81df7` |
+
+## LUCID and the COLOR simulation
+
+Checked 19 December 2026. Feven Markos Hunde, Oliver Newton, Wojciech A. Hellwing, Maciej Bilicki and Krishna Naidoo (2025), [Caught in the cosmic web](https://doi.org/10.1051/0004-6361/202452246), A&A 700, A65. The [published PDF](https://inspirehep.net/files/99f96869bf69b5ab5c0ebc3a3f3b4910) specifies [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) on p. 1. PDF SHA-256 `9cf294e5d3403e5e04e96d391de1cb9279f6b09fc038f491e0ad056d2686dce4`.
+
+- `assets/science/color-haloes.png` is the RGB image extracted with Poppler pdfimages from Fig. 1, p. 4. Original framing, labels, scale bar and colours retained. 2379 × 1937 px, SHA-256 `fe03b0efcbb7333e3790f66c08380159162228d3c802ad2668232f3d79c175f4`. The three individual examples differ in mass and illustrate the environments only.
+- `_lucid-haloes.md` tabulates approximate readings of the published Fig. 2(b), p. 6, upper panel. The plotted samples are the orange diamonds, blue circles and dark red squares. The alternative [arXiv v2 PDF](https://arxiv.org/pdf/2409.09226v2#page=5) has different pagination. The slider follows the cumulative counts in the figure. Table 4 uses a separate threshold.
+- To reproduce the readings, use PDF coordinates in points from the top left. The 1% and 10% ticks lie at x = 274.3719 and 355.7252. The 1 and 0.1 per host ticks lie at y = 129.9735 and 168.2305. For each resolved marker use `10^((x − 274.3719) / 81.3533)` percent and `100 × 10^((129.9735 − y) / 38.2570)` subhaloes per 100 hosts. Convert both error bar endpoints before taking half the difference for the bootstrap standard deviation. Check each transformed mean against the midpoint of the transformed endpoints before rounding.
+- `assets/lucid-haloes.js` reads the displayed table. It changes the bar scale with the threshold and retains a common zero across environments. No extrapolation or interpolation is applied.

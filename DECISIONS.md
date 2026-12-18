@@ -49,8 +49,13 @@
 ### Project descriptions · 18 December 2026
 
 - Give the scientific question and the comparison that answers it. Use the existing award roles and dates. Distinguish the investigator’s contribution from the team’s result.
-- Introduce LUCID through earlier work on satellite galaxies and their possible dark matter hosts. Distinguish the two populations. Describe the observational constraints as a way to compare similar environments and keep LUCID predictions in the future tense.
 - Keep the journal DOI and add a versioned open manuscript link with a figure number and PDF page. Check both the comparison sample and the acknowledgement before changing a result.
+
+### LUCID · 19 December 2026
+
+- Start with the Local Universe comparison. Use satellite galaxies and the published subhalo counts to explain why our surroundings matter. Distinguish the two populations. Keep the LUCID experiment in the future tense.
+- Show the three illustrative haloes separately from the sample averages. Give the mass threshold as a percentage and counts per 100 hosts. Preserve the uncertainties and make the measurements readable without scripts.
+- Invite collaboration on ongoing and planned projects using a direct link to the public academic email with the project name in the subject. Keep recruitment links separate. Completed awards retain their historical status.
 
 ## 17 December 2026 — Papers and research
 
