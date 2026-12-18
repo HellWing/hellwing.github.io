@@ -23,6 +23,7 @@ website:
   repo-actions: [edit, issue]
   favicon: assets/favicon.png
   navbar:
+    logo-href: "/"
     pinned: true
     background: white
     foreground: "#172B3B"
