@@ -1658,3 +1658,105 @@ body:has(.wh-viewer[open]) { overflow: hidden; }
 @media (max-width: 359px) {
   #web-atlas .atlas-views a { font-size: 0.71rem; }
 }
+
+/* A published example alongside the population statistics for LUCID. */
+.lucid-haloes {
+  margin: 1.65rem 0;
+  container-type: inline-size;
+  font-family: var(--editorial-sans);
+}
+.clump-view {
+  background: #061423;
+  color: #fff;
+  border-top: 3px solid var(--teal);
+  padding: clamp(0.85rem, 3cqi, 1.45rem);
+}
+.clump-kicker {
+  color: var(--mint);
+  font-size: .76rem;
+  font-weight: 650;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+#clump-title {
+  margin: .25rem 0 1.25rem;
+  font: 400 clamp(1.3rem, 3.65cqi, 1.7rem)/1.22 var(--editorial-serif);
+  text-wrap: balance;
+}
+.clump-grid {
+  display: grid;
+  align-items: center;
+  gap: 1.35rem;
+}
+.clump-examples {
+  max-width: 27rem;
+  margin: auto;
+  color: #c5d5df;
+  font-size: .82rem;
+  line-height: 1.45;
+}
+.clump-examples a { display: block; padding: .6rem; background: #000; margin-bottom: .6rem; }
+.clump-examples img { display: block; width: 100%; height: auto; }
+@container (min-width: 40rem) {
+  .clump-grid:has(.clump-chart:not([hidden])) { grid-template-columns: 1fr 1fr; gap: 4cqi; }
+}
+.clump-chart { font-size: .9rem; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.clump-chart label { display: block; max-width: 32ch; text-wrap: balance; }
+.clump-chart label strong { color: #ffce89; }
+#clump-cut {
+  display: block;
+  width: 100%;
+  height: 2rem;
+  margin: .25rem 0 0;
+  cursor: pointer;
+  accent-color: var(--mint);
+}
+.clump-view :focus-visible { outline: 3px solid #ffce89; outline-offset: 3px; }
+.clump-scale { display: flex; justify-content: space-between; color: #c4d6e5; font-size: .77rem; }
+.clump-heading { margin: 1rem 0 .45rem; color: var(--mint); font-weight: 600; }
+.clump-bars > div { margin: .55rem 0; display: grid; grid-template-columns: 1fr auto; gap: .2rem; }
+.clump-bars > div > div { grid-column: 1/-1; background: #2a4053; }
+.clump-bars > div > div::before {
+  content: "";
+  display: block;
+  width: var(--extent);
+  height: .55rem;
+  background: var(--mint);
+}
+.clump-bars > div:nth-child(2) > div::before { background: #95bbff; }
+.clump-bars > div:last-child > div::before { background: #ffce89; }
+.lucid-haloes figcaption { color: var(--ink); margin-top: .75rem; font-size: .92rem; line-height: 1.55; }
+.clump-data { margin-top: .45rem; }
+.clump-data summary { color: var(--teal); cursor: pointer; font-weight: 600; padding-block: .3rem; }
+.clump-data table { width: 100%; margin: .5rem 0; font-size: clamp(.74rem, 2.6cqi, .88rem); font-variant-numeric: tabular-nums; }
+.clump-data :is(th, td) { padding: .3rem .1rem; text-align: right; border-bottom: 1px solid var(--border); }
+.clump-data tr > :first-child { text-align: left; }
+.clump-data caption { color: var(--muted); font-size: .82rem; }
+.award-invitation { border-left: 3px solid var(--teal); padding: .8rem 1rem; background: var(--paper); }
+.award-invitation p:last-child { margin-bottom: 0; }
+@media print {
+  .clump-view { print-color-adjust: exact; break-inside: avoid; }
+}
+
+/* The preliminary maps and published COLOR measurements have separate captions. */
+#lucid-concept {
+  margin: 1.65rem 0;
+  padding: 1rem 0;
+  border-block: 1px solid var(--border);
+}
+#lucid-concept .proposal-title {
+  color: var(--teal);
+  font: 650 .78rem/1.5 var(--editorial-sans);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+#lucid-concept-title {
+  margin: .15rem 0 .7rem;
+  color: var(--navy);
+  font: 400 clamp(1.32rem, 3.6vw, 1.65rem)/1.2 var(--editorial-serif);
+}
+#lucid-concept .proposal-plate { display: block; cursor: zoom-in; }
+#lucid-concept img { display: block; width: 100%; height: auto; }
+#lucid-concept figcaption { margin-top: .8rem; color: var(--ink); font-size: .92rem; }
+#lucid-concept .insets { font-size: .84rem; color: var(--muted); }
+#lucid-concept .insets:last-child { margin-bottom: 0; }

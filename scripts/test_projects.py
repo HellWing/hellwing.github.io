@@ -1,0 +1,105 @@
+"""Check the LUCID figures, supporting evidence and invitation."""
+
+import unittest
+from urllib.parse import parse_qs, urlsplit
+
+from browser_test_case import BrowserTestCase
+
+
+class ProjectTests(BrowserTestCase):
+    def test_collaboration_invitation(self):
+        page = self.page(java_script_enabled=False)
+        page.goto(self.root + "projects.html")
+        # All prospective and current projects come before the completed awards.
+        active = page.locator("section.award:not(#completed-projects section)")
+        self.assertIn("lucid", active.evaluate_all("items => items.map(item => item.id)"))
+        for project in active.all():
+            invitation = project.locator(".award-invitation")
+            self.assertTrue(invitation.is_visible())
+            href = urlsplit(invitation.locator("a").get_attribute("href"))
+            self.assertEqual((href.scheme, href.path), ("mailto", "hellwing@cft.edu.pl"))
+            if project.get_attribute("id") == "lucid":
+                self.assertEqual(parse_qs(href.query)["subject"], ["LUCID collaboration"])
+        self.assertEqual(page.locator("#completed-projects .award-invitation").count(), 0)
+
+    def test_clump_counts(self):
+        # COLOR, Fig. 2(b). Approximate readings from the vector markers, per 100 hosts.
+        expected = [
+            ("0.8%", 83.8, 79.6, 73.2), ("1.2%", 61.4, 61.3, 55.9),
+            ("1.8%", 40.2, 41.6, 36.7), ("2.8%", 25.3, 26.9, 23.3),
+            ("4.2%", 14.9, 16.8, 14.4), ("6.4%", 8.15, 9.34, 5.75),
+            ("9.7%", 4.45, 4.33, 2.24), ("14.8%", 1.48, 1.20, 0.96),
+        ]
+        for width in (320, 390, 1366):
+            with self.subTest(width=width):
+                page = self.page(viewport={"width": width, "height": 844}, reduced_motion="reduce")
+                page.goto(self.root + "projects.html#lucid")
+                figure = page.locator("#lucid .lucid-haloes")
+                slider = figure.get_by_role("slider")
+                self.assertEqual(slider.input_value(), "6")
+                slider.press("Home")
+                for i, (cut, *means) in enumerate(expected):
+                    if i:
+                        slider.press("ArrowRight")
+                    self.assertEqual(slider.get_attribute("aria-valuetext"), cut + " of the host mass")
+                    self.assertEqual(figure.locator("label strong").inner_text(), cut)
+                    values = figure.locator(".clump-bars strong").all_text_contents()
+                    self.assertEqual([float(v.split()[0]) for v in values], means)
+                    limit = float(figure.locator(".clump-limit").inner_text())
+                    self.assertGreaterEqual(limit, max(means))
+                    tracks = figure.locator(".clump-bars > div > div")
+                    for j, value in enumerate(values):
+                        self.assertIn(value, figure.locator("[role=status]").text_content())
+                        self.assertIn("±", value)
+                        ratio = tracks.nth(j).evaluate(
+                            "el => parseFloat(getComputedStyle(el, '::before').width) / el.getBoundingClientRect().width")
+                        self.assertAlmostEqual(ratio, means[j] / limit, delta=0.001)
+                    self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+
+    def test_halo_evidence_without_scripts(self):
+        page = self.page(java_script_enabled=False, viewport={"width": 320, "height": 800})
+        page.goto(self.root + "projects.html#lucid")
+        figure = page.locator("#lucid .lucid-haloes")
+        img = figure.locator("img")
+        img.scroll_into_view_if_needed()
+        img.evaluate("el => el.decode()")
+        self.assertEqual(img.evaluate("el => [el.naturalWidth, el.naturalHeight]"), [2379, 1937])
+        self.assertTrue(img.get_attribute("alt").strip())
+        self.assertFalse(figure.locator(".clump-chart").is_visible())
+        figure.locator("summary").click()
+        self.assertEqual(figure.locator("tbody tr:visible").count(), 8)
+        self.assertTrue(figure.locator('a[href$="licenses/by/4.0/"]').is_visible())
+        self.assertTrue(figure.locator('a[href$="2409.09226v2#page=5"]').is_visible())
+        self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+
+    def test_lucid_background(self):
+        page = self.page(java_script_enabled=False)
+        page.goto(self.root + "projects.html#lucid")
+        lucid = page.locator("#lucid")
+        self.assertTrue(lucid.locator('a[href="https://doi.org/10.1051/0004-6361/202452246"]').is_visible())
+        lucid.get_by_role("link", name="COCO simulations").click()
+        self.assertEqual(urlsplit(page.url).path, "/research.html")
+        self.assertTrue(page.locator("#copernicus-complexio:target").is_visible())
+        self.assertTrue(page.locator('a[href="https://doi.org/10.1093/mnras/stw2686"]').is_visible())
+
+
+    def test_preliminary_maps(self):
+        for width in (320, 390, 1366):
+            with self.subTest(width=width):
+                page = self.page(viewport={"width": width, "height": 844},
+                                 java_script_enabled=False)
+                page.goto(self.root + "projects.html#lucid")
+                figure = page.locator("#lucid #lucid-concept")
+                image = figure.locator("img")
+                image.scroll_into_view_if_needed()
+                image.evaluate("el => el.decode()")
+                self.assertEqual(image.evaluate("el => [el.naturalWidth, el.naturalHeight]"), [1800, 1800])
+                self.assertIn("Preliminary", image.get_attribute("alt"))
+                self.assertIn("preliminary simulations", figure.locator(".proposal-title").inner_text().lower())
+                self.assertEqual(figure.locator(".proposal-plate").get_attribute("href"),
+                                 image.get_attribute("src"))
+                for doi in ("10.18727/0722-6691/5312", "10.1093/mnras/stw2686"):
+                    self.assertTrue(figure.locator(f'a[href="https://doi.org/{doi}"]').is_visible())
+                self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                page.locator("#lucid").get_by_role("link", name="GalaxyDance", exact=True).click()
+                self.assertTrue(page.locator("section.award:target h3").inner_text().startswith("GalaxyDance"))

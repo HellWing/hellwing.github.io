@@ -46,6 +46,13 @@
 - Keep a concise dated public CV. Generate the PDF at its established URL from the same content as the HTML. Retain the historical file for existing links, without directing visitors seeking the current CV to it.
 - Use one shared award record for each project in the CV and Projects. Link each completed award to a paper that acknowledges its support, including cases with other funders. Give LUCID the announcement date until the grant period is public. Recruitment remains on People under the existing expiry rule.
 
+### LUCID · 19 December 2026
+
+- Use only the marked illustration for the preliminary maps. Keep the two inset credits beside the figure.
+- Start with the Local Universe comparison. Use satellite galaxies and the published subhalo counts to explain why our surroundings matter. Distinguish the two populations. Keep the LUCID experiment in the future tense.
+- Show the three illustrative haloes separately from the sample averages. Give the mass threshold as a percentage and counts per 100 hosts. Preserve the uncertainties and make the measurements readable without scripts.
+- Invite collaboration on ongoing and planned projects using a direct link to the public academic email with the project name in the subject. Keep recruitment links separate. Completed awards retain their historical status.
+
 ## 17 December 2026 — Papers and research
 
 - Keep the existing homepage selection and research structure. Use the 2014 velocity study, the 2016 COCO study and the 2021 halo environment study to explain one physical question in each strand. Identify the 2026 annihilation result as a model prediction.
