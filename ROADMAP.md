@@ -39,7 +39,7 @@ Update the site when verified events occur. Check recent publications, external 
 
 ## Project descriptions · 19 December 2026
 
-LUCID uses published COLOR results and a direct invitation to collaborate. Check the 9.7% and 0.8% settings, the table without scripts and the email subject.
+The LUCID introduction uses the CLUES map of the Local Group and Virgo, a link to the HESTIA map, published COLOR results and a direct invitation to collaborate. Check the original labels, adjacent credit and link to Fig. 1. Check the 9.7% and 0.8% settings, the table without scripts and the email subject.
 
 [Draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14) retains the completed projects for individual review, starting with COLAB. Include the invitation on each new active or planned project.
 
