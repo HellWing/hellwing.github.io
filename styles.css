@@ -1737,3 +1737,47 @@ body:has(.wh-viewer[open]) { overflow: hidden; }
 @media print {
   .clump-view { print-color-adjust: exact; break-inside: avoid; }
 }
+
+/* The opening question and a published example from a separate simulation. */
+.lucid-web {
+  margin: 1.1rem 0 1.6rem;
+  container-type: inline-size;
+  font-family: var(--editorial-sans);
+}
+.web-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 46%;
+  align-items: center;
+  gap: 4cqi;
+  padding: clamp(1rem, 3cqi, 1.6rem);
+  border-top: 3px solid var(--teal);
+  background: var(--paper);
+}
+.web-intro p { margin: 0 0 .85rem; font-size: clamp(.99rem, 2.08cqi, 1.12rem); line-height: 1.5; }
+.web-intro p:last-child { margin-bottom: 0; }
+.web-intro .web-label {
+  color: var(--teal);
+  font-weight: 650;
+  font-size: .77rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-bottom: .45rem;
+}
+#web-question {
+  color: var(--navy);
+  font: normal clamp(1.67rem, 4.1cqi, 2.25rem)/1.14 var(--editorial-serif);
+  text-wrap: balance;
+}
+.web-map { display: block; }
+.web-map img { display: block; height: auto; width: 100%; margin: 0; }
+.web-map:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
+.lucid-web figcaption {
+  font-size: .88rem;
+  color: var(--muted);
+  margin: .65rem 0 0;
+  line-height: 1.5;
+}
+@container (max-width: 680px) {
+  .web-pair { grid-template-columns: 1fr; gap: 1.15rem; }
+  .web-map { width: min(100%, 440px); justify-self: center; }
+}

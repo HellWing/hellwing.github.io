@@ -81,3 +81,24 @@ class ProjectTests(BrowserTestCase):
         self.assertEqual(urlsplit(page.url).path, "/research.html")
         self.assertTrue(page.locator("#copernicus-complexio:target").is_visible())
         self.assertTrue(page.locator('a[href="https://doi.org/10.1093/mnras/stw2686"]').is_visible())
+
+    def test_lucid_web_context(self):
+        for width in (320, 390, 768, 1366):
+            with self.subTest(width=width):
+                page = self.page(java_script_enabled=False, viewport={"width": width, "height": 900})
+                page.goto(self.root + "projects.html#lucid")
+                intro = page.locator("#lucid .lucid-web")
+                img = intro.locator("img")
+                self.assertEqual(img.evaluate("async el => { await el.decode(); return [el.naturalWidth, el.naturalHeight] }"), [800, 800])
+                self.assertTrue(img.get_attribute("alt").strip())
+                self.assertEqual(intro.locator(".web-map").get_attribute("href"), img.get_attribute("src"))
+                self.assertEqual(img.get_attribute("src"), "assets/science/clues-box64.png")
+                caption = intro.locator("figcaption")
+                self.assertTrue(caption.is_visible())
+                for name in ("S. Gottlöber", "G. Yepes", "A. Klypin", "A. Khalatyan", "CLUES project"):
+                    self.assertIn(name, caption.inner_text())
+                self.assertTrue(caption.locator('a[href="https://www.clues-project.org/cms/images-and-movies/dark-matter/"]').is_visible())
+                self.assertTrue(page.locator('#lucid a[href$="/slice_box64-medium-labels.png"]').is_visible())
+                self.assertTrue(page.locator('#lucid a[href="https://arxiv.org/pdf/2008.04926#page=5"]').is_visible())
+                self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                page.close()
