@@ -1737,3 +1737,26 @@ body:has(.wh-viewer[open]) { overflow: hidden; }
 @media print {
   .clump-view { print-color-adjust: exact; break-inside: avoid; }
 }
+
+/* The preliminary maps and published COLOR measurements have separate captions. */
+#lucid-concept {
+  margin: 1.65rem 0;
+  padding: 1rem 0;
+  border-block: 1px solid var(--border);
+}
+#lucid-concept .proposal-title {
+  color: var(--teal);
+  font: 650 .78rem/1.5 var(--editorial-sans);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+#lucid-concept-title {
+  margin: .15rem 0 .7rem;
+  color: var(--navy);
+  font: 400 clamp(1.32rem, 3.6vw, 1.65rem)/1.2 var(--editorial-serif);
+}
+#lucid-concept .proposal-plate { display: block; cursor: zoom-in; }
+#lucid-concept img { display: block; width: 100%; height: auto; }
+#lucid-concept figcaption { margin-top: .8rem; color: var(--ink); font-size: .92rem; }
+#lucid-concept .insets { font-size: .84rem; color: var(--muted); }
+#lucid-concept .insets:last-child { margin-bottom: 0; }

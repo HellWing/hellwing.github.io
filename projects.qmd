@@ -20,6 +20,8 @@ We will compare the standard cosmological model (ΛCDM) with models that include
 
 I lead the Polish team at CFT PAN. We work with [Noam I. Libeskind’s group](https://www.aip.de/en/research/cosmography/) at the Leibniz Institute for Astrophysics Potsdam. The German Research Foundation (DFG) supports the Potsdam team.
 
+{{< include _lucid-concept.md >}}
+
 **Why does the neighbourhood matter?** In our [COCO simulations](research.qmd#copernicus-complexio), the warm dark matter model predicted fewer very faint satellites of the Milky Way than the cold model. Both were consistent with the satellite counts available at the time.
 
 The Milky Way’s dark matter halo contains smaller clumps called subhaloes. Only some host visible satellites. In [a study led by Feven Markos Hunde](https://doi.org/10.1051/0004-6361/202452246), we kept the dark matter model fixed and counted subhaloes in three environments. We compared hosts along dense filaments, in sheet-like walls and inside sparsely populated voids.

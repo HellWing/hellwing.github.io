@@ -39,7 +39,9 @@ Update the site when verified events occur. Check recent publications, external 
 
 ## Project descriptions · 19 December 2026
 
-[Draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14) starts with LUCID. Compare the subhalo counts at the 9.7% and 0.8% settings, open the measurements without JavaScript and check the collaboration link. Include a direct invitation on each new ongoing or planned project. Continue the editorial review with COLAB.
+[PR #15](https://github.com/HellWing/hellwing.github.io/pull/15) published the LUCID maps and subhalo comparison on 19 December 2026 at [7bc3d1b](https://github.com/HellWing/hellwing.github.io/commit/7bc3d1b85e8c5d4f51f547c61846275a14200ceb). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50420515867) passed. Check the full-resolution image, data table and collaboration link whenever the illustration changes.
+
+[Draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14) retains the completed projects for individual review, starting with COLAB. Include the invitation on each new active or planned project.
 
 Review the links from Home to the named projects. From LUCID, trace the earlier work on observer location and constrained simulations. Each completed project should lead to its funder record, journal paper and an open manuscript at the relevant figure. Keep the date of the LUCID announcement until a public funding period is available.
 
