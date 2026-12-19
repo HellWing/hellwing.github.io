@@ -12,9 +12,27 @@ What can the motions of galaxies tell us about gravity? How does the cosmic web 
 
 [{{< var awards.lucid.role >}} · {{< var awards.lucid.period >}}]{.award-role}
 
-How much can we infer about dark matter from the dwarf galaxies we see nearby? The answer may depend on the particular arrangement of filaments and voids around us. In LUCID, we will use observations to constrain the initial conditions of simulations. We can then compare what different cosmological models predict for a neighbourhood like our own.
+**If we changed the nature of dark matter, how different would our cosmic neighbourhood look?** In LUCID we will use observations of nearby galaxies to constrain the initial conditions of our simulations. We aim to reproduce the Local Group, the Virgo cluster and the surrounding filaments and voids in each model. How many dwarf galaxies would we find nearby, and how would they move?
 
-I lead the Polish team at CFT PAN. We work with Noam I. Libeskind’s team at the Leibniz Institute for Astrophysics Potsdam, supported by the German Research Foundation (DFG). [LUCID and the nearby Universe](supervision.qmd#lucid) · [Working with us](supervision.qmd#working-with-us)
+We will compare the standard cosmological model (ΛCDM) with models that include warm dark matter, massive neutrinos or modified gravity. This builds on two earlier projects. In [GalaxyDance](#galaxydance-marie-skłodowska-curie-individual-fellowship) we studied how our location affects what we measure. In [LUSTRE](#lustre-local-universe-testing-gravity-and-dark-energy) we used galaxy motions to reconstruct our cosmic neighbourhood.
+
+I lead the Polish team at CFT PAN. We work with [Noam I. Libeskind’s group](https://www.aip.de/en/research/cosmography/) at the Leibniz Institute for Astrophysics Potsdam. The German Research Foundation (DFG) supports the Potsdam team.
+
+{{< include _lucid-concept.md >}}
+
+**Why does the neighbourhood matter?** In our [COCO simulations](research.qmd#copernicus-complexio), the warm dark matter model predicted fewer very faint satellites of the Milky Way than the cold model. Both were consistent with the satellite counts available at the time.
+
+The Milky Way’s dark matter halo contains smaller clumps called subhaloes. Only some host visible satellites. In [a study led by Feven Markos Hunde](https://doi.org/10.1051/0004-6361/202452246), we kept the dark matter model fixed and counted subhaloes in three environments. We compared hosts along dense filaments, in sheet-like walls and inside sparsely populated voids.
+
+{{< include _lucid-haloes.md >}}
+
+Even with the same dark matter physics, the number of potential satellite hosts depends on where we look. Reconstructing our surroundings in LUCID will help us account for this effect when we test different models against observations.
+
+::: {.award-invitation}
+**Interested in collaborating on LUCID?** Don’t be shy. [Get in touch](mailto:{{< var email >}}?subject=LUCID%20collaboration) and tell me what you’d like to explore together.
+:::
+
+[LUCID in the group](supervision.qmd#lucid) · [Working with us](supervision.qmd#working-with-us)
 
 {{< var awards.lucid.scheme >}} · {{< var awards.lucid.number >}} · [NCN award list, p. 4]({{< var awards.lucid.record >}})
 

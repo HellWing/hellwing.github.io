@@ -1,6 +1,6 @@
 # Website development roadmap
 
-Updated 18 December 2026. [Sprint 04](https://github.com/HellWing/hellwing.github.io/pull/4) shipped on 5 December as [4df214c](https://github.com/HellWing/hellwing.github.io/commit/4df214c972d202fba2ff5f889087a40d307216e8). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/47455900574) succeeded. The approved identity, research strands, group roles, 28 outreach entries and software and data resources form the release baseline.
+Updated 19 December 2026. [Sprint 04](https://github.com/HellWing/hellwing.github.io/pull/4) shipped on 5 December as [4df214c](https://github.com/HellWing/hellwing.github.io/commit/4df214c972d202fba2ff5f889087a40d307216e8). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/47455900574) succeeded. The approved identity, research strands, group roles, 28 outreach entries and software and data resources form the release baseline.
 
 [Sprint 05](https://github.com/HellWing/hellwing.github.io/pull/5) shipped on 16 December as [2848992](https://github.com/HellWing/hellwing.github.io/commit/2848992bf568c876ae17fd0ce70ce314af8a2758). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/49921296836) succeeded. Both the direct homepage link and the route through People reached the official CFT PAN notice.
 
@@ -25,13 +25,21 @@ Each increment needs a focused PR, validation and explicit approval before publi
 
 [PR #12](https://github.com/HellWing/hellwing.github.io/pull/12) added homepage verification on 18 December 2026. The [Pages deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50271990819) succeeded at [46b027b](https://github.com/HellWing/hellwing.github.io/commit/46b027bdf145eeee64c541d82af07fe1b5b2a9d2).
 
+[PR #13](https://github.com/HellWing/hellwing.github.io/pull/13) updated the site title, structured identity data, canonical links and sitemap on 18 December 2026. The [Pages deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50298059326) succeeded at [f2aa85d](https://github.com/HellWing/hellwing.github.io/commit/f2aa85d5155d3924431c6c3f4b1b14fa7d582891).
+
 After a search metadata change, check the published homepage title, verification tag, site name and links to the academic profile. Compare the public sitemap with the canonical addresses and check the home link from a nested page. Review index coverage and queries separately in Search Console.
 
 ## Release and upkeep
 
+[PR #11](https://github.com/HellWing/hellwing.github.io/pull/11) shipped on 18 December 2026 at [3168ea5](https://github.com/HellWing/hellwing.github.io/commit/3168ea5682c7dab52926956e8ce37a58b5d6f04b). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50381559284) passed. The release improved mobile links, LUCID application guidance, doctoral school links and instructions for the COWS and COLAB examples.
+
 The release review covers five routes from Home. Test the CV and research evidence, student projects and teaching materials, the application and post-deadline routes, reproducible methods and access to data, and a recording and contact for event organisers. Repeat affected checks on the live site after each release. [Maintenance and release checks](CONTRIBUTING.md#discovery-and-release-checks) describe the procedure.
 
 Update the site when verified events occur. Check recent publications, external links and time-sensitive items monthly. Review the CV, group, awards, site discovery and all five visitor routes quarterly. Keep the official call and its expiry under the separate recruitment schedule above.
+
+## Project descriptions · 19 December 2026
+
+The LUCID update pairs preliminary maps with published COLOR results and a direct invitation to collaborate. Check the full-resolution image, the 9.7% and 0.8% settings, the table without scripts and the email subject. [PR #14](https://github.com/HellWing/hellwing.github.io/pull/14) retains the remaining work for individual review, starting with COLAB.
 
 ## Scientific visuals and upkeep
 
