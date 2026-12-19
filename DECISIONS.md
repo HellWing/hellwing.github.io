@@ -46,6 +46,11 @@
 - Keep a concise dated public CV. Generate the PDF at its established URL from the same content as the HTML. Retain the historical file for existing links, without directing visitors seeking the current CV to it.
 - Use one shared award record for each project in the CV and Projects. Link each completed award to a paper that acknowledges its support, including cases with other funders. Give LUCID the announcement date until the grant period is public. Recruitment remains on People under the existing expiry rule.
 
+### Project descriptions · 18 December 2026
+
+- Give the scientific question and the comparison that answers it. Use the existing award roles and dates. Distinguish the investigator’s contribution from the team’s result.
+- Keep the journal DOI and add a versioned open manuscript link with a figure number and PDF page. Check both the comparison sample and the acknowledgement before changing a result.
+
 ### LUCID · 19 December 2026
 
 - Illustrate LUCID with published work only. Keep the project description focused on the scientific question.

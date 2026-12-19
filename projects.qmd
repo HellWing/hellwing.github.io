@@ -1,10 +1,12 @@
 ---
 title: "Research projects"
-description: "Selected grants and fellowships in computational cosmology, from galaxy motions to the structure of the Local Universe."
+description-meta: "Research led by Wojciech A. Hellwing on galaxy motions, dark matter and the Local Universe. Explore LUCID and five earlier projects, with papers, figures and funding records."
 smooth-scroll: false
 ---
 
-What can the motions of galaxies tell us about gravity? How does the cosmic web influence where galaxies form? I study these questions with support from the National Science Centre, Poland (NCN), and previously held a European Commission fellowship.
+We see the Universe from the Local Group, a small collection of galaxies that includes the Milky Way and Andromeda. How much does our vantage point influence what we infer about gravity and dark matter?
+
+The National Science Centre, Poland (NCN), and a Marie Skłodowska-Curie Individual Fellowship have supported my research on galaxy motions and the cosmic web.
 
 ## New award {#new-award}
 
@@ -38,15 +40,17 @@ Even with the same dark matter physics, the number of potential satellite hosts 
 
 ## Completed projects and fellowship {#completed-projects}
 
-Each paper listed below acknowledges the corresponding award. Several studies received support from more than one project.
+I have selected one result from each project. Each paper acknowledges the corresponding award, sometimes alongside other sources of support.
 
 ### {{< var awards.colab.name >}} — {{< var awards.colab.title >}} {#colab-cosmic-laboratory-for-baryons-and-dark-matter .award}
 
 [{{< var awards.colab.role >}} · {{< var awards.colab.period >}}]{.award-role}
 
-How does a galaxy’s environment affect the mass it builds up in stars? In our simulations, we compared galaxies in dark matter haloes of equal mass. At the low end of the halo mass range, galaxies in filaments tended to have higher stellar masses than those in voids. The difference diminished in more massive haloes.
+**How does a galaxy’s environment affect the mass it builds up in stars?** We compared simulated galaxies whose dark matter haloes had the same mass. For haloes near 10¹¹ *h*⁻¹ M⊙, the median stellar mass in filaments was about 15% above the median for the full sample at that halo mass. Galaxies in voids fell slightly below the overall median. The differences diminished in more massive haloes.
 
-[Galaxy properties across the cosmic web — Jaber et al. (2024)](https://doi.org/10.1093/mnras/stad3347) · [Oliver Newton’s globular cluster data and scripts](data.qmd#colab-release)
+[Jaber et al. (2024), MNRAS](https://doi.org/10.1093/mnras/stad3347) · [Stellar mass by environment, Fig. 8 (PDF)](https://arxiv.org/pdf/2304.14387v2#page=9)
+
+For a separate study supported by COLAB, Oliver Newton released [data and scripts for reproducing the globular cluster analysis](data.qmd#colab-release).
 
 {{< var awards.colab.scheme >}} · [Grant {{< var awards.colab.number >}}]({{< var awards.colab.record >}})
 
@@ -54,9 +58,9 @@ How does a galaxy’s environment affect the mass it builds up in stars? In our 
 
 [{{< var awards.vertigo.role >}} · {{< var awards.vertigo.period >}}]{.award-role}
 
-How fast do pairs of dark matter particles fall towards each other? In simulations, we showed that the way their mean infall speed varies with separation can help distinguish competing theories of gravity.
+**How fast do pairs of dark matter particles fall towards each other?** We measured the mean infall speed as a function of separation. In our simulations, the peak of this curve at the present epoch exceeded the prediction of general relativity by about 14% in one model of modified gravity (F5) and 16% in another (N1). For two weaker modifications, the differences fell within the simulation uncertainties.
 
-[Pairwise motions in standard and modified gravity — Jaber et al. (2024)](https://doi.org/10.1103/PhysRevD.109.123528) · [Tests of gravity](research.qmd#novel-statistics)
+[Jaber et al. (2024), Physical Review D](https://doi.org/10.1103/PhysRevD.109.123528) · [Peak infall speed, Fig. 4 (PDF)](https://arxiv.org/pdf/2312.00472v2#page=7) · [Tests of gravity](research.qmd#novel-statistics)
 
 {{< var awards.vertigo.scheme >}} · [Grant {{< var awards.vertigo.number >}}]({{< var awards.vertigo.record >}})
 
@@ -64,9 +68,11 @@ How fast do pairs of dark matter particles fall towards each other? In simulatio
 
 [{{< var awards.lustre.role >}} · {{< var awards.lustre.period >}}]{.award-role}
 
-How would nearby structures look if gravity differed from general relativity? With colleagues in Potsdam, we used observed galaxy motions to reconstruct the initial conditions for simulations of the Local Universe. We found that the assumed law of gravity matters even at this first step.
+**What did our cosmic neighbourhood look like when the Universe was young?** With colleagues in Potsdam, we used observed galaxy motions to infer the initial distribution of matter. The same motions imply different starting conditions under different laws of gravity.
 
-[Constrained simulations — Naidoo et al. (2023)](https://doi.org/10.1103/PhysRevD.107.043533) · [MIMIC software](software.qmd#mimic)
+In one model of modified gravity (nDGP), a single growth rate at each epoch describes how structure develops on all the scales used in the reconstruction. In another, *f*(*R*) gravity, growth depends on scale. Our use of a single rate was therefore an approximation in that case.
+
+[Naidoo et al. (2023), Physical Review D](https://doi.org/10.1103/PhysRevD.107.043533) · [Density and velocity fields, Fig. 6 (PDF)](https://arxiv.org/pdf/2209.14386v2#page=9) · [Related software, MIMIC](software.qmd#mimic)
 
 {{< var awards.lustre.scheme >}} · [Grant {{< var awards.lustre.number >}}]({{< var awards.lustre.record >}})
 
@@ -74,9 +80,9 @@ How would nearby structures look if gravity differed from general relativity? Wi
 
 [{{< var awards.dance.role >}} · {{< var awards.dance.period >}}]{.award-role}
 
-A bulk flow measures the average motion of galaxies in a region. In simulations, observers in environments like our Local Group could measure bulk flows that differed by as much as 20% from those measured by randomly placed observers on scales up to 50 *h*⁻¹ Mpc.
+**Would a distant observer measure the same bulk flow as we do?** A bulk flow is the average motion of galaxies in a region relative to the cosmic expansion. We placed observers in simulations, some at random and others in environments like the Local Group. Those with a nearby cluster like Virgo measured a smaller median bulk flow than the random observers. The difference reached about 20% on scales below 50 *h*⁻¹ Mpc. Without the nearby cluster, the effect changed sign.
 
-[Uneven flows — Hellwing, Bilicki & Libeskind (2018)](https://doi.org/10.1103/PhysRevD.97.103519) · [CORDIS results](https://cordis.europa.eu/project/id/748525/results)
+[Hellwing, Bilicki & Libeskind (2018), Physical Review D](https://doi.org/10.1103/PhysRevD.97.103519) · [Observer locations, Fig. 6 (PDF)](https://arxiv.org/pdf/1802.03391v1#page=11) · [CORDIS results](https://cordis.europa.eu/project/id/748525/results)
 
 {{< var awards.dance.scheme >}} · [Grant agreement {{< var awards.dance.number >}}]({{< var awards.dance.record >}})
 
@@ -84,9 +90,9 @@ A bulk flow measures the average motion of galaxies in a region. In simulations,
 
 [{{< var awards.sonata.role >}} · {{< var awards.sonata.period >}}]{.award-role}
 
-Could the motion of galaxies through the cosmic web reveal departures from general relativity? In simulations, we found that the spread in relative velocities along the line of sight was particularly sensitive to changes in gravity. We proposed ways to look for this effect in galaxy surveys.
+**What can we learn from the scatter in galaxy motions?** I led a study in which we compared pairs of galaxies at the same separation in mock catalogues. In the F4 model of modified gravity, the mean infall speed differed appreciably from the prediction of general relativity only over a limited range of separations. The spread in relative velocities along the line of sight differed across the full range. To apply this test to surveys, we need to model how galaxies populate dark matter haloes.
 
-[Galaxy velocities and modified gravity — Hellwing et al. (2014)](https://doi.org/10.1103/PhysRevLett.112.221102)
+[Hellwing et al. (2014), Physical Review Letters](https://doi.org/10.1103/PhysRevLett.112.221102) · [Mean motion and velocity dispersion, Fig. 1 (PDF)](https://arxiv.org/pdf/1401.0706v3#page=2)
 
 {{< var awards.sonata.scheme >}} · [Grant {{< var awards.sonata.number >}}]({{< var awards.sonata.record >}})
 

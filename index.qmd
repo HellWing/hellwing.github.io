@@ -192,7 +192,7 @@ In [LUCID](projects.qmd#lucid), I lead the Polish team studying dark matter and 
 ::: {.home-project}
 [NCN · SONATA BIS]{.home-kicker}
 
-### VErTIGO
+### [VErTIGO](projects.qmd#vertigo-velocities-testing-gravity-and-cosmology)
 
 How the motion of galaxies and nonlinear clustering can constrain gravity, with complementary dynamical and statistical observables.
 :::
@@ -200,7 +200,7 @@ How the motion of galaxies and nonlinear clustering can constrain gravity, with 
 ::: {.home-project}
 [NCN / DFG · BEETHOVEN]{.home-kicker}
 
-### LUSTRE
+### [LUSTRE](projects.qmd#lustre-local-universe-testing-gravity-and-dark-energy)
 
 Numerical experiments on the observed cosmic neighbourhood, using constrained simulations to test gravity and dark energy.
 :::
@@ -208,7 +208,7 @@ Numerical experiments on the observed cosmic neighbourhood, using constrained si
 ::: {.home-project}
 [NCN · OPUS]{.home-kicker}
 
-### COLAB
+### [COLAB](projects.qmd#colab-cosmic-laboratory-for-baryons-and-dark-matter)
 
 The role of the cosmic environment in the interplay between dark matter, baryons and galaxy formation.
 :::
