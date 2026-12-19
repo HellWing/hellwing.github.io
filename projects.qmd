@@ -14,11 +14,9 @@ What can the motions of galaxies tell us about gravity? How does the cosmic web 
 
 **If we changed the nature of dark matter, how different would our cosmic neighbourhood look?** In LUCID we will use observations of nearby galaxies to constrain the initial conditions of our simulations. We aim to reproduce the Local Group, the Virgo cluster and the surrounding filaments and voids in each model. How many dwarf galaxies would we find nearby, and how would they move?
 
-We will compare the standard cosmological model (ΛCDM) with models that include warm dark matter, massive neutrinos or modified gravity. This builds on two earlier projects. In [GalaxyDance](#galaxydance-marie-skłodowska-curie-individual-fellowship) we studied how our location affects what we measure. In [LUSTRE](#lustre-local-universe-testing-gravity-and-dark-energy) we used galaxy motions to reconstruct our cosmic neighbourhood.
+We want to distinguish the effects of dark matter and gravity from those of our surroundings. This builds on two earlier projects. In [GalaxyDance](#galaxydance-marie-skłodowska-curie-individual-fellowship) we studied how our location affects what we measure. In [LUSTRE](#lustre-local-universe-testing-gravity-and-dark-energy) we used galaxy motions to reconstruct our cosmic neighbourhood.
 
 I lead the Polish team at CFT PAN. We work with [Noam I. Libeskind’s group](https://www.aip.de/en/research/cosmography/) at the Leibniz Institute for Astrophysics Potsdam. The German Research Foundation (DFG) supports the Potsdam team.
-
-{{< include _lucid-concept.md >}}
 
 **Why does the neighbourhood matter?** In our [COCO simulations](research.qmd#copernicus-complexio), the warm dark matter model predicted fewer very faint satellites of the Milky Way than the cold model. Both were consistent with the satellite counts available at the time.
 
