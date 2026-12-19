@@ -39,7 +39,7 @@ Update the site when verified events occur. Check recent publications, external 
 
 ## Project descriptions · 19 December 2026
 
-The LUCID update pairs preliminary maps with published COLOR results and a direct invitation to collaborate. Check the full-resolution image, the 9.7% and 0.8% settings, the table without scripts and the email subject. [PR #14](https://github.com/HellWing/hellwing.github.io/pull/14) retains the remaining work for individual review, starting with COLAB.
+LUCID uses published COLOR results and a direct invitation to collaborate. Check the 9.7% and 0.8% settings, the table without scripts and the email subject.
 
 ## Scientific visuals and upkeep
 
