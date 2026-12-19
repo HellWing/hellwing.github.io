@@ -49,6 +49,7 @@
 ### LUCID · 19 December 2026
 
 - Illustrate LUCID with published work only. Keep the project description focused on the scientific question.
+- Use the labelled CLUES map with the four creators and the project credited beside it. Link to the HESTIA paper for the Local Void. Distinguish both earlier simulations from LUCID and the published COLOR measurements.
 - Start with the Local Universe comparison. Use satellite galaxies and the published subhalo counts to explain why our surroundings matter. Distinguish the two populations. Keep the LUCID experiment in the future tense.
 - Show the three illustrative haloes separately from the sample averages. Give the mass threshold as a percentage and counts per 100 hosts. Preserve the uncertainties and make the measurements readable without scripts.
 - Invite collaboration on ongoing and planned projects using a direct link to the public academic email with the project name in the subject. Keep recruitment links separate. Completed awards retain their historical status.
