@@ -91,8 +91,6 @@ The [AIP description](https://www.aip.de/en/career/jobs/postdoctoral-position-co
 
 The COLOR comparison uses the upper middle panel of Fig. 2(b) in the [published article, p. 6](https://inspirehep.net/files/99f96869bf69b5ab5c0ebc3a3f3b4910#page=6). At redshift zero, these samples have the same median host mass of 10¹¹ h⁻¹ solar masses, about 142 billion solar masses for h = 0.704. The eight settings follow the plotted thresholds above the shaded resolution limit. The mean filament-to-void count ratio is about 1.99 near the 9.7% cut and 1.15 near the 0.8% cut. These are counts of subhaloes, irrespective of luminosity. See [the figure provenance and calculation](ASSET_PROVENANCE.md#lucid-and-the-color-simulation).
 
-The LUCID illustration compares preliminary simulations of the same neighbourhood. Its survey inset follows [Taylor, Cluver et al. (2023), Fig. 1B](https://doi.org/10.18727/0722-6691/5312). The survey dates are historical. The satellite inset adapts [Bose, Hellwing et al. (2017), Fig. 11, left](https://arxiv.org/pdf/1604.07409#page=11). It compares counts brighter than a given absolute V-band magnitude.
-
 | Award | Evidence in the linked version | Award acknowledged on PDF page |
 | --- | --- | --- |
 | COLAB | [Jaber et al., Fig. 8](https://arxiv.org/pdf/2304.14387v2#page=9) and text on p. 8. The 15% compares the filament median with the full sample at fixed halo mass. The globular cluster release accompanies a different study. | 12 |

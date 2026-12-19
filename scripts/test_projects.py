@@ -83,27 +83,6 @@ class ProjectTests(BrowserTestCase):
         self.assertTrue(page.locator('a[href="https://doi.org/10.1093/mnras/stw2686"]').is_visible())
 
 
-    def test_preliminary_maps(self):
-        for width in (320, 390, 1366):
-            with self.subTest(width=width):
-                page = self.page(viewport={"width": width, "height": 844},
-                                 java_script_enabled=False)
-                page.goto(self.root + "projects.html#lucid")
-                figure = page.locator("#lucid #lucid-concept")
-                image = figure.locator("img")
-                image.scroll_into_view_if_needed()
-                image.evaluate("el => el.decode()")
-                self.assertEqual(image.evaluate("el => [el.naturalWidth, el.naturalHeight]"), [1800, 1800])
-                self.assertIn("Preliminary", image.get_attribute("alt"))
-                self.assertIn("preliminary simulations", figure.locator(".proposal-title").inner_text().lower())
-                self.assertEqual(figure.locator(".proposal-plate").get_attribute("href"),
-                                 image.get_attribute("src"))
-                for doi in ("10.18727/0722-6691/5312", "10.1093/mnras/stw2686"):
-                    self.assertTrue(figure.locator(f'a[href="https://doi.org/{doi}"]').is_visible())
-                self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
-                page.locator("#lucid").get_by_role("link", name="GalaxyDance", exact=True).click()
-                self.assertTrue(page.locator("section.award:target h3").inner_text().startswith("GalaxyDance"))
-
     def test_homepage_project_links(self):
         for width in (390, 1366):
             with self.subTest(width=width):
