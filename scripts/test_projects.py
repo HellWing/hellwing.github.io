@@ -82,7 +82,6 @@ class ProjectTests(BrowserTestCase):
         self.assertTrue(page.locator("#copernicus-complexio:target").is_visible())
         self.assertTrue(page.locator('a[href="https://doi.org/10.1093/mnras/stw2686"]').is_visible())
 
-
     def test_colab_galaxy_map(self):
         for width in (320, 390, 768, 1366):
             with self.subTest(width=width):
@@ -123,6 +122,8 @@ class ProjectTests(BrowserTestCase):
                 page = self.page(java_script_enabled=False, viewport={"width": width, "height": 900})
                 page.goto(self.root + "projects.html#vertigo-velocities-testing-gravity-and-cosmology")
                 figure = page.locator("section:target .vertigo-infall")
+                for link in ("2312.00472v2#page=7", "2103.14019v2#page=12", "research.html#novel-statistics"):
+                    self.assertTrue(page.locator(f'section:target a[href$="{link}"]').is_visible())
                 labels = figure.locator(".infall-axis span")
                 self.assertEqual(labels.all_text_contents(), ["250", "300", "350", "400"])
                 for label in labels.all():
@@ -144,6 +145,39 @@ class ProjectTests(BrowserTestCase):
                         self.assertAlmostEqual(centre, (mean - 250) / 150, delta=.001)
                         self.assertAlmostEqual(span, 2 * scatter / 150, delta=.001)
                     self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                page.close()
+
+    def test_lustre_maps(self):
+        # Fig. 5 of Naidoo et al. The two N1 panels use different initial conditions.
+        panels = (("shared", "n1-shared"), ("reconstructed", "n1-reconstructed"),
+                  ("reference", "reference"))
+        for width in (320, 390, 768, 1366):
+            with self.subTest(width=width):
+                page = self.page(java_script_enabled=False, viewport={"width": width, "height": 920})
+                page.goto(self.root + "projects.html#lustre-local-universe-testing-gravity-and-dark-energy")
+                award = page.locator("section.award:target")
+                figure = award.locator(".lustre-maps")
+                selected = figure.locator("input:checked")
+                for choice, name in panels:
+                    if choice != "shared":
+                        selected.press("ArrowDown")
+                    self.assertEqual(selected.input_value(), choice)
+                    image = figure.locator("img:visible")
+                    self.assertEqual(image.count(), 1)
+                    self.assertEqual(image.get_attribute("src"), f"assets/science/lustre-{name}.png")
+                    image.scroll_into_view_if_needed()
+                    image.evaluate("el => el.decode()")
+                    self.assertEqual(image.evaluate("el => [el.naturalWidth, el.naturalHeight]"), [467, 467])
+                    self.assertTrue(image.get_attribute("alt").strip())
+                    frame = image.evaluate("el => [el.offsetLeft, el.offsetTop, el.offsetWidth, el.offsetHeight]")
+                    if choice == "shared":
+                        initial = frame
+                    self.assertEqual(frame, initial)
+                    self.assertEqual(frame[2], frame[3])
+                    self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                for link in ("licenses/by/4.0/", "software.html#mimic", "projekt_id=427932",
+                             "#vertigo-velocities-testing-gravity-and-cosmology"):
+                    self.assertTrue(award.locator(f'a[href$="{link}"]').is_visible())
                 page.close()
 
     def test_homepage_project_links(self):
@@ -174,6 +208,7 @@ class ProjectTests(BrowserTestCase):
             "10.1103/PhysRevD.103.103524": "2103.14019v2#page=12",
             "10.1103/PhysRevD.109.123528": "2312.00472v2#page=7",
             "10.1103/PhysRevD.107.043533": "2209.14386v2#page=9",
+            "10.1093/mnras/stad1851": "2305.05694v1#page=8",
             "10.1103/PhysRevD.97.103519": "1802.03391v1#page=11",
             "10.1103/PhysRevLett.112.221102": "1401.0706v3#page=2",
         }

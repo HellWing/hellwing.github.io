@@ -1929,3 +1929,66 @@ body:has(.wh-viewer[open]) { overflow: hidden; }
   .infall-track::after { width: .42rem; height: .42rem; }
 }
 .vertigo-infall figcaption { margin-top: .75rem; color: var(--muted); font-size: .83rem; line-height: 1.5; }
+
+/* LUSTRE. The published panels share a fixed frame for direct comparison. */
+.lustre-maps {
+  margin: 1.4rem 0;
+  container-type: inline-size;
+  font-family: var(--editorial-sans);
+}
+.lustre-view {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  background: #061423;
+  color: #fff;
+  border-top: 3px solid var(--teal);
+  font-size: .92rem;
+  line-height: 1.45;
+}
+.lustre-guide { grid-column: 2; grid-row: 1; padding: clamp(1rem, 3cqi, 1.5rem); }
+#lustre-title {
+  margin: .4rem 0 .65rem;
+  font: 400 clamp(1.35rem, 3.65cqi, 1.75rem)/1.15 var(--editorial-serif);
+  text-wrap: balance;
+}
+.lustre-guide p, .lustre-view .lustre-key { margin: 0; }
+.lustre-guide fieldset { display: none; margin: .9rem 0 0; padding: 0; border: 0; min-width: 0; }
+.lustre-guide legend { float: none; color: var(--mint); font-size: .85rem; margin-bottom: .35rem; padding: 0; }
+.lustre-guide label {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  min-height: 44px;
+  padding: .5rem .75rem;
+  background: #153249;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: .87rem;
+}
+.lustre-guide label + label { margin-top: .35rem; }
+.lustre-guide input { flex: 0 0 1rem; height: 1rem; accent-color: var(--navy); margin: 0; cursor: pointer; }
+.lustre-guide label:has(:checked) { background: var(--mint); color: var(--navy); }
+.lustre-guide label:has(:focus-visible) { outline: 2px solid white; outline-offset: 2px; }
+.lustre-panels { grid-column: 1; grid-row: 1; }
+.lustre-panels img { display: block; width: 100%; height: auto; margin: 0; }
+.lustre-key {
+  padding: .9rem 1.15rem;
+  grid-column: 1 / -1;
+  background: #10263a;
+  color: #e2edf6;
+  font-size: .86rem;
+}
+@supports selector(:has(input)) {
+  .lustre-guide fieldset { display: block; }
+  .lustre-panels img { display: none; }
+  .lustre-view:has([value="reference"]:checked) .lustre-reference,
+  .lustre-view:has([value="shared"]:checked) .lustre-shared,
+  .lustre-view:has([value="reconstructed"]:checked) .lustre-reconstructed { display: block; }
+}
+@container (max-width: 41rem) {
+  .lustre-view { grid-template-columns: 1fr; }
+  .lustre-guide { grid-column: 1; grid-row: 2; }
+  .lustre-panels { width: min(100%, 467px); justify-self: center; }
+}
+.lustre-maps figcaption { margin-top: .75rem; color: var(--muted); font-size: .83rem; line-height: 1.5; }

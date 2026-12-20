@@ -169,3 +169,15 @@ Mariana Jaber, Wojciech A. Hellwing, Jorge E. García-Farieta, Suhani Gupta and 
 - `_vertigo-infall.md` presents approximate peak mean infall speeds and one standard deviation across five realisations per model. The markers and error bars are read from the plotted simulation points. The dotted analytic solutions and the lower panel are excluded.
 - To reproduce the values, read the vector error bars at x = 348.1002, 459.3146 and 533.4576 points (z = 0, 0.3, 0.5). In points measured down from the top of the page, y = 166.9773 and 75.2301 correspond to 250 and 400 km/s. Set k = 150 / (166.9773 − 75.2301). For each bar, convert its midpoint y to 250 + (166.9773 − y) × k and multiply its half-height by k. Check the midpoint against the marker. Round both values independently to the nearest km/s.
 - The display uses the same 250–400 km/s axis at each snapshot. Values are approximate readings of a published graphic. The percentages in the prose come from the authors’ text, independent of display rounding.
+
+## LUSTRE density maps · 20 December 2026
+
+Krishna Naidoo, Wojciech A. Hellwing, Maciej Bilicki, Noam Libeskind, Simon Pfeifer and Yehuda Hoffman, [Constrained simulations of the local Universe with Modified Gravity](https://doi.org/10.1103/PhysRevD.107.043533), Phys. Rev. D 107, 043533 (2023). The three panels in `_lustre-maps.md` are crops of [Fig. 5, p. 9](https://arxiv.org/pdf/2209.14386v2#page=9) from the [arXiv:2209.14386v2 preprint](https://arxiv.org/abs/2209.14386v2), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). PDF SHA-256 `609db5bbce537081404e86de8606f8b33abd86c4767cbf9cc4b9f656fcde9fb0`.
+
+Each PNG is a 467 × 467 pixel crop rendered directly with pdftocairo at 288 dpi. Coordinates start at the upper left of page 9. Cropping excludes the surrounding axes, colour scale and other panels. The embedded labels, observer cross, colours and arrows are retained. The projection at redshift zero spans 100 h⁻¹ Mpc and includes particles within 10 h⁻¹ Mpc of SGZ = 0 in the first realisation. See the [description on p. 7](https://arxiv.org/pdf/2209.14386v2#page=7).
+
+| File under `assets/science/` | Panel | Origin (x, y) | PNG SHA-256 |
+| --- | --- | --- | --- |
+| `lustre-reference.png` | ΛCDM, bottom left | 399, 734 | `f33087ab11162cec09c6a5a35a0ae4d051352069a475760309f8e1f95287e5bf` |
+| `lustre-n1-shared.png` | N1 with ΛCDM initial conditions, bottom centre | 920, 734 | `2104ae4dacda162659d8dcae73c2a727fcc7b70a7b6d861e8bee1d659c2147fa` |
+| `lustre-n1-reconstructed.png` | N1 with N1 initial conditions, top centre | 920, 235 | `dceceb46ebe02f519b0cc8b3d6bf3f1da765d3b5b06635265561e3963be9f27a` |

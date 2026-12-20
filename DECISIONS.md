@@ -71,6 +71,12 @@
 - Compare three simulation snapshots on the same velocity scale with scatter across the realisations. Give the numerical values alongside the markers and retain keyboard access without JavaScript.
 - Use redshift 0.3 to connect two different statistics. The mock survey measures the directional dependence of galaxy clustering. It is a separate study, with its own tracers and scale dependence. Avoid inferring a detection in observations or a direct conversion from infall speed to the clustering quadrupole.
 
+### LUSTRE · 20 December 2026
+
+- Start with Virgo to explain what a simulation of our own neighbourhood needs to reproduce. Credit the Polish and Potsdam teams and identify the lead author of each study.
+- Compare three density maps in the same frame. The arrows connect final positions of matched particles. Discuss the velocity comparison from the same simulations in the text and attribute the F5 discrepancy to the limitations of the reconstruction method.
+- Separate the Cosmicflows-2 gravity experiment from the Cosmicflows-3 cluster comparison. Give the per-cluster criterion, the number of simulations ranked and the distance between the simulated and observed positions of Virgo. Leave the knot in the first experiment unnamed.
+
 ## 17 December 2026 — Papers and research
 
 - Keep the existing homepage selection and research structure. Use the 2014 velocity study, the 2016 COCO study and the 2021 halo environment study to explain one physical question in each strand. Identify the 2026 annihilation result as a model prediction.

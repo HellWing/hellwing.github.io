@@ -88,11 +88,25 @@ In a study led by Jorge García-Farieta, we measured how galaxy clustering varie
 
 [{{< var awards.lustre.role >}} · {{< var awards.lustre.period >}}]{.award-role}
 
-**What did our cosmic neighbourhood look like when the Universe was young?** With colleagues in Potsdam, we used observed galaxy motions to infer the initial distribution of matter. The same motions imply different starting conditions under different laws of gravity.
+**Can we make the Virgo cluster form in the right place?** A simulation can produce the right number of galaxy clusters and still put Virgo on the wrong side of the sky. In LUSTRE I led the Polish team working with colleagues at the Leibniz Institute for Astrophysics Potsdam to reconstruct our cosmic neighbourhood.
 
-In one model of modified gravity (nDGP), a single growth rate at each epoch describes how structure develops on all the scales used in the reconstruction. In another, *f*(*R*) gravity, growth depends on scale. Our use of a single rate was therefore an approximation in that case.
+Gravity draws galaxies towards concentrations of matter. By measuring how galaxies move relative to the expansion of the Universe, we can work backwards to infer where matter was billions of years ago. We use this early map as the starting point for a simulation.
 
-[Naidoo et al. (2023), Physical Review D](https://doi.org/10.1103/PhysRevD.107.043533) · [Density and velocity fields, Fig. 6 (PDF)](https://arxiv.org/pdf/2209.14386v2#page=9) · [Related software, MIMIC](software.qmd#mimic)
+**What happens if we change gravity?** The same galaxy motions can imply a different starting map. In a study led by Krishna Naidoo, we used the Cosmicflows-2 catalogue to test this idea. Compare two runs of N1, the version of nDGP gravity we also studied in [VErTIGO](#vertigo-velocities-testing-gravity-and-cosmology).
+
+{{< include _lustre-maps.md >}}
+
+When we gave N1 the standard model’s starting map, clusters grew denser and voids emptier. When we reconstructed the map using N1 gravity, the simulated motions towards and away from us agreed with those in the standard model within 30 *h*⁻¹ Mpc of the observer.
+
+In N1 a single growth rate describes all the scales we used at a given epoch. In F5, a version of *f*(*R*) gravity, structure grows at different rates on different scales. We approximated these rates by a single value when converting velocities into displacements. The resulting mismatch in radial velocities showed the limits of this approximation.
+
+[Related software, MIMIC](software.qmd#mimic)
+
+**How close did we get to Virgo?** In a separate study led by Simon Pfeifer, we ranked 100 simulations based on Cosmicflows-3. For each of 11 observed clusters, we asked how often a dark matter halo at least as massive as the simulated candidate would fall as close to the observed position by chance.
+
+In the highest-ranked simulation, that probability was below 5% for **9 of the 11 clusters**. Virgo was the closest match. The simulated cluster lay 1.83 *h*⁻¹ Mpc from its observed position, about one eighth of the distance from us to Virgo.
+
+[Pfeifer et al. (2023), MNRAS](https://doi.org/10.1093/mnras/stad1851) · [Observed and simulated clusters, Fig. 6 (PDF)](https://arxiv.org/pdf/2305.05694v1#page=8)
 
 {{< var awards.lustre.scheme >}} · [Grant {{< var awards.lustre.number >}}]({{< var awards.lustre.record >}})
 

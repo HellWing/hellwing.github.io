@@ -43,7 +43,9 @@ The LUCID introduction uses the CLUES map of the Local Group and Virgo, a link t
 
 [COLAB shipped in PR #18](https://github.com/HellWing/hellwing.github.io/pull/18) at [9a408d0](https://github.com/HellWing/hellwing.github.io/commit/9a408d03f2c65dec36b28d747d6ba86b4027a22b). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50565305647) passed. Check the credited HESTIA map with keyboard and touch, the 15 positions in Fig. 2 and the separate Local Group predictions in Table 2.
 
-[Draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14) continues with VErTIGO. Check the three epochs against the simulation points in Fig. 4, then compare the z = 0.3 example with the mock survey in Fig. 7. After editorial review, continue with LUSTRE, GalaxyDance and SONATA individually. Include the invitation on each new active or planned project.
+[VErTIGO shipped in PR #19](https://github.com/HellWing/hellwing.github.io/pull/19) at [dd5f8b5](https://github.com/HellWing/hellwing.github.io/commit/dd5f8b59fb873af7368181e6370547ab9736bfb1). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50568641829) passed. The chart compares peak infall speeds at three epochs. The accompanying example uses redshift 0.3 to connect this result to mock galaxy surveys.
+
+[Draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14) continues with LUSTRE. Compare the three density maps in Fig. 5 and the radial velocities in Fig. 6 of Naidoo et al. Check the separate Virgo example against the cluster ranking in Pfeifer et al. After editorial review, continue with GalaxyDance and SONATA individually. Include the invitation on each new active or planned project.
 
 Review the links from Home to the named projects. From LUCID, trace the earlier work on observer location and constrained simulations. Each completed project should lead to its funder record, journal paper and an open manuscript at the relevant figure. Keep the date of the LUCID announcement until a public funding period is available.
 
