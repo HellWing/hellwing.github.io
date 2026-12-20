@@ -77,6 +77,12 @@
 - Compare three density maps in the same frame. The arrows connect final positions of matched particles. Discuss the velocity comparison from the same simulations in the text and attribute the F5 discrepancy to the limitations of the reconstruction method.
 - Separate the Cosmicflows-2 gravity experiment from the Cosmicflows-3 cluster comparison. Give the per-cluster criterion, the number of simulations ranked and the distance between the simulated and observed positions of Virgo. Leave the knot in the first experiment unnamed.
 
+### Reading the gravity models · 20 December 2026
+
+- Give the physical motivation for the parameter choices before the VErTIGO results. Each family samples a smaller and a larger enhancement in the linear growth rate relative to GR. F5 and N1 came close at one wavelength. Their growth rates differ elsewhere.
+- Use one model key in both projects. F labels the absolute value of the present background field through a power of ten. N gives the crossover length in Hubble lengths. Keep the mathematical definitions and screening mechanisms available on demand.
+- Hold redshift fixed and change wavelength in the growth comparison. In the separate infall chart, change redshift and measure peak mean speed. Keep GR as the reference and the same colours for each model family. Link from LUSTRE to the growth example and explain the role of scale dependence in the reconstruction.
+
 ## 17 December 2026 — Papers and research
 
 - Keep the existing homepage selection and research structure. Use the 2014 velocity study, the 2016 COCO study and the 2021 halo environment study to explain one physical question in each strand. Identify the 2026 annihilation result as a model prediction.

@@ -181,3 +181,17 @@ Each PNG is a 467 × 467 pixel crop rendered directly with pdftocairo at 288 dpi
 | `lustre-reference.png` | ΛCDM, bottom left | 399, 734 | `f33087ab11162cec09c6a5a35a0ae4d051352069a475760309f8e1f95287e5bf` |
 | `lustre-n1-shared.png` | N1 with ΛCDM initial conditions, bottom centre | 920, 734 | `2104ae4dacda162659d8dcae73c2a727fcc7b70a7b6d861e8bee1d659c2147fa` |
 | `lustre-n1-reconstructed.png` | N1 with N1 initial conditions, top centre | 920, 235 | `dceceb46ebe02f519b0cc8b3d6bf3f1da765d3b5b06635265561e3963be9f27a` |
+
+## Linear growth at three wavelengths
+
+20 December 2026. The original HTML and CSS chart in `_gravity-growth.md` uses twelve approximate numerical readings of the four solid curves in [Fig. 1, right panel, p. 3](https://arxiv.org/pdf/1811.09197v1#page=3) from César Hernández-Aguayo, Jiamin Hou, Baojiu Li, Carlton M. Baugh and Ariel G. Sánchez, [Large-scale redshift space distortions in modified gravity theories](https://doi.org/10.1093/mnras/stz516), MNRAS 485, 2194–2213 (2019). PDF SHA-256 `7d053055a617485426a472f9f087bcf09faa4067f66a2b825fadf525c8a02768`. No original artwork is embedded.
+
+- The right panel shows 100 × (f_model/f_GR − 1) after conversion to per cent. Use the solid curves at redshift zero. The left panel shows the growth factor D, a different quantity.
+- Measure x and y in points from the top left of page 3. For k in h Mpc⁻¹, x = 508.6525 + 60.8298 log₁₀(k). Interpolate y along each plotted line segment at x. The 0 and 20% ticks are at y = 280.1872 and 107.5090. The percentage is (280.1872 − y) / 8.63391. Round once to one decimal place. The display has a common range of 0–16%.
+- Convert λ = 2π/k to millions of light-years using h = 0.697 and 1 Mpc ≈ 3.26156 million light-years. Round the wavelength labels to one significant digit. The two nDGP curves are horizontal in this linear calculation. The chart makes no assumption that the F and N choices have equal growth rates.
+
+| k | x | Wavelength in million light-years | F6 | F5 | N5 | N1 |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0.30 | 476.8459 | 98.0 | 6.3% | 15.2% | 1.8% | 6.5% |
+| 0.10 | 447.8227 | 294.0 | 1.0% | 6.8% | 1.8% | 6.5% |
+| 0.03 | 416.0161 | 980.1 | 0.1% | 0.9% | 1.8% | 6.5% |

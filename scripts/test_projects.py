@@ -110,6 +110,65 @@ class ProjectTests(BrowserTestCase):
                 self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
                 page.close()
 
+    def test_gravity_parameters(self):
+        page = self.page(java_script_enabled=False, viewport={"width": 320, "height": 900})
+        page.goto(self.root + "projects.html#lustre-local-universe-testing-gravity-and-dark-energy")
+        recap = page.locator("section:target .gravity-recap")
+        recap.locator(":scope > summary").press("Enter")
+        self.assertTrue(recap.locator(".gravity-models").is_visible())
+        keys = page.locator(".gravity-models")
+        self.assertEqual(keys.count(), 2)
+        for key in keys.all():
+            self.assertEqual(key.locator("dt").all_text_contents(), ["F6", "F5", "N5", "N1"])
+            self.assertEqual(key.locator("dd").all_text_contents(),
+                             ["10−6", "10−5", "5 Hubble lengths", "1 Hubble length"])
+            key.locator("summary").press("Enter")
+            self.assertIn("df/dR", key.locator("details").text_content())
+            self.assertIn("rcH0/c", key.locator("details").text_content())
+            for pdf in ("2103.14019v2#page=3", "2312.00472v2#page=3"):
+                self.assertTrue(key.locator(f'a[href$="{pdf}"]').is_visible())
+        self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+        recap.locator('a[href="#gravity-growth"]').click()
+        self.assertTrue(page.locator("#gravity-growth:target").is_visible())
+
+    def test_growth_by_wavelength(self):
+        # Hernández-Aguayo et al., Fig. 1 right. Solid curves, z = 0.
+        samples = {
+            "short": (6.3, 15.2, 1.8, 6.5),
+            "medium": (1.0, 6.8, 1.8, 6.5),
+            "long": (0.1, 0.9, 1.8, 6.5),
+        }
+        for width in (320, 390, 768, 1366):
+            with self.subTest(width=width):
+                page = self.page(java_script_enabled=False, viewport={"width": width, "height": 900})
+                page.goto(self.root + "projects.html#gravity-growth")
+                figure = page.locator("#gravity-growth")
+                ticks = figure.locator(".growth-axis span")
+                self.assertEqual(ticks.all_text_contents(), ["0%", "5%", "10%", "15%"])
+                self.assertTrue(all(t.bounding_box()["height"] < 25 for t in ticks.all()))
+                chosen = figure.locator("input:checked")
+                self.assertEqual(chosen.input_value(), "medium")
+                chosen.press("ArrowLeft")
+                for scale, values in samples.items():
+                    if scale != "short":
+                        chosen.press("ArrowRight")
+                    self.assertEqual(chosen.input_value(), scale)
+                    rows = figure.locator(".growth-row:visible")
+                    self.assertEqual(rows.locator("dt").all_text_contents(), ["F6", "F5", "N5", "N1"])
+                    self.assertEqual(rows.locator("dd").all_text_contents(), [f"+{v:.1f}%" for v in values])
+                    for bar, value in zip(rows.locator(".growth-bar").all(), values):
+                        start, length, fill = bar.evaluate("""el => {
+                            const r = el.getBoundingClientRect();
+                            return [r.left, r.width, parseFloat(getComputedStyle(el, '::before').width)];
+                        }""")
+                        self.assertAlmostEqual(fill / length, value / 16, delta=.001)
+                        for i, tick in enumerate(ticks.all()):
+                            self.assertAlmostEqual(tick.bounding_box()["x"], start + length * i * 5 / 16, delta=.2)
+                    self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                self.assertEqual(page.locator(".vertigo-infall input:checked").input_value(), "now")
+                self.assertEqual(page.locator(".lustre-maps input:checked").input_value(), "shared")
+                page.close()
+
     def test_vertigo_infall(self):
         # Fig. 4, upper panel. Approximate speed and standard deviation in km/s.
         epochs = {
@@ -205,6 +264,7 @@ class ProjectTests(BrowserTestCase):
         figures = {
             "10.3847/2041-8213/acc2bb": "2212.05066v2#page=3",
             "10.1093/mnras/stad3347": "2304.14387v2#page=9",
+            "10.1093/mnras/stz516": "1811.09197v1#page=3",
             "10.1103/PhysRevD.103.103524": "2103.14019v2#page=12",
             "10.1103/PhysRevD.109.123528": "2312.00472v2#page=7",
             "10.1103/PhysRevD.107.043533": "2209.14386v2#page=9",

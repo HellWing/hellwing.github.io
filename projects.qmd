@@ -70,7 +70,13 @@ For these [predictions (Table 2, PDF)](https://arxiv.org/pdf/2212.05066v2#page=8
 
 **Can two universes expand at the same rate but pull matter together at different speeds?** In VErTIGO we compared simulations with the same expansion history and different laws of gravity. We followed how matter gathered into the cosmic web and asked what traces of that motion we could see in a galaxy survey.
 
-In a study led by Mariana Jaber, we used the growth of clustering to predict how fast pairs of dark matter particles approach one another. We tested this prediction in simulations by measuring the mean infall speed at different separations, after accounting for cosmic expansion.
+**What do F5 and N1 mean?** The letter identifies the theory and the digit selects a parameter value. We chose these values to explore how much faster structure could grow than in Einstein’s general relativity (GR). Within each family we tested a modest increase in the growth rate (F6 or N5) and a larger one (F5 or N1).
+
+{{< include _gravity-models.md >}}
+
+{{< include _gravity-growth.md >}}
+
+**How does faster growth affect motion?** In a study led by Mariana Jaber, we used the growth of clustering to predict how fast pairs of dark matter particles approach one another. We tested this prediction in simulations by measuring the mean infall speed at different separations, after accounting for cosmic expansion.
 
 At the present epoch, the peak of this curve exceeded the prediction of general relativity by **about 14% in F5** and **16% in N1**. For the weaker modifications of gravity, F6 and N5, the differences fell within the scatter among simulations.
 
@@ -92,13 +98,24 @@ In a study led by Jorge García-Farieta, we measured how galaxy clustering varie
 
 Gravity draws galaxies towards concentrations of matter. By measuring how galaxies move relative to the expansion of the Universe, we can work backwards to infer where matter was billions of years ago. We use this early map as the starting point for a simulation.
 
-**What happens if we change gravity?** The same galaxy motions can imply a different starting map. In a study led by Krishna Naidoo, we used the Cosmicflows-2 catalogue to test this idea. Compare two runs of N1, the version of nDGP gravity we also studied in [VErTIGO](#vertigo-velocities-testing-gravity-and-cosmology).
+**What happens if we change gravity?** The same galaxy motions can imply a different starting map. In a study led by Krishna Naidoo, we used the Cosmicflows-2 catalogue to test this idea. We tested the stronger variant from each of the two families studied in [VErTIGO](#vertigo-velocities-testing-gravity-and-cosmology). In **N1** gravity can spread into an extra dimension. In **F5** an extra field responds to spacetime curvature.
+
+<details class="gravity-recap">
+<summary>What do the numbers in N1 and F5 mean?</summary>
+
+{{< include _gravity-models.md >}}
+
+[Compare growth at three wavelengths](#gravity-growth)
+
+</details>
+
+Compare two runs with the same N1 gravity. Only the starting map changes.
 
 {{< include _lustre-maps.md >}}
 
 When we gave N1 the standard model’s starting map, clusters grew denser and voids emptier. When we reconstructed the map using N1 gravity, the simulated motions towards and away from us agreed with those in the standard model within 30 *h*⁻¹ Mpc of the observer.
 
-In N1 a single growth rate describes all the scales we used at a given epoch. In F5, a version of *f*(*R*) gravity, structure grows at different rates on different scales. We approximated these rates by a single value when converting velocities into displacements. The resulting mismatch in radial velocities showed the limits of this approximation.
+In N1 a single growth rate describes all the scales we used at a given epoch. In F5, structure grows at different rates on different scales. We approximated these rates by a single value when converting velocities into displacements. The resulting mismatch in radial velocities showed the limits of this approximation.
 
 [Related software, MIMIC](software.qmd#mimic)
 
