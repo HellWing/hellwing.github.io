@@ -74,6 +74,10 @@ For these [predictions (Table 2, PDF)](https://arxiv.org/pdf/2212.05066v2#page=8
 
 {{< include _gravity-models.md >}}
 
+{{< include _elephant-web.md >}}
+
+The same filaments stand out in all three maps. Subtract the GR map and you can see where matter has gathered differently along them. How fast are the density fluctuations growing today?
+
 {{< include _gravity-growth.md >}}
 
 **How does faster growth affect motion?** In a study led by Mariana Jaber, we used the growth of clustering to predict how fast pairs of dark matter particles approach one another. We tested this prediction in simulations by measuring the mean infall speed at different separations, after accounting for cosmic expansion.

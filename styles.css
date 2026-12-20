@@ -2101,3 +2101,76 @@ body:has(.wh-viewer[open]) { overflow: hidden; }
   .growth-choices label { flex-direction: column; font-size: .84rem; line-height: 1.25; gap: .3rem; padding: .55rem .15rem; }
   .growth-view { --model-col: 1.9rem; --value-col: 4rem; font-size: .88rem; }
 }
+
+/* ELEPHANT. Keep the same field in view when changing model or quantity. */
+.elephant-web {
+  margin: 1.25rem 0;
+  scroll-margin-top: 6rem;
+  container-type: inline-size;
+  font: .9rem/1.48 var(--editorial-sans);
+  color: var(--ink);
+}
+.elephant-compare { display: grid; grid-template-columns: 53% 47%; background: var(--paper); }
+.elephant-guide { grid-column: 2; grid-row: 1; align-self: center; padding: clamp(.9rem, 2.8cqi, 1.4rem); }
+.elephant-kicker { color: var(--teal); font-size: .73rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; }
+#elephant-title { font: 400 clamp(1.38rem, 3.6cqi, 1.7rem)/1.13 var(--editorial-serif); margin: .45rem 0 .65rem; color: var(--navy); text-wrap: balance; }
+.elephant-guide p { margin: 0; }
+.elephant-guide fieldset { display: none; margin: .8rem 0; border: 0; padding: 0; min-width: 0; }
+.elephant-guide legend, .elephant-heading { float: none; margin: 0 0 .3rem; padding: 0; font-size: .82rem; font-weight: 600; }
+.elephant-heading { margin-top: .6rem; }
+.elephant-choices { display: flex; gap: .35rem; }
+.elephant-choices label {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  min-height: 44px;
+  padding: .3rem .1rem;
+  color: var(--navy);
+  font-weight: 650;
+  background: #e2ebec;
+  cursor: pointer;
+}
+.elephant-choices input { margin: 0; accent-color: var(--teal); cursor: pointer; }
+.elephant-choices label:has(:checked) { background: var(--navy); color: white; }
+.elephant-choices label:has(:focus-visible) { outline: 2px solid var(--teal); outline-offset: 2px; }
+.elephant-legend { font-size: .84rem; line-height: 1.45; color: #355565; }
+.elephant-panels { grid-column: 1; grid-row: 1; align-self: center; }
+.elephant-panels > div { position: relative; }
+.elephant-panels img { display: block; width: 100%; height: auto; margin: 0; }
+.elephant-panels span {
+  position: absolute;
+  top: .8rem;
+  left: .8rem;
+  padding: .25rem .55rem;
+  background: #081525eb;
+  color: white;
+  font-size: .86rem;
+  font-weight: 650;
+}
+.elephant-web figcaption { margin-top: .75rem; color: var(--muted); font-size: .83rem; line-height: 1.5; }
+@supports selector(:has(input)) {
+  @media screen {
+    .elephant-guide fieldset { display: block; }
+    .elephant-panels > div { display: none; }
+    .elephant-compare:has([value="gr"]:checked) .elephant-gr,
+    .elephant-compare:has([value="f5"]:checked) .elephant-f5,
+    .elephant-compare:has([value="n1"]:checked) .elephant-n1,
+    .elephant-compare:has([value="df"]:checked) .elephant-df,
+    .elephant-compare:has([value="dn"]:checked) .elephant-dn { display: block; }
+    .elephant-legend { display: grid; }
+    .elephant-legend p { grid-area: 1 / 1; }
+    .elephant-difference,
+    .elephant-compare:has([value^="d"]:checked) .elephant-density { visibility: hidden; }
+    .elephant-compare:has([value^="d"]:checked) .elephant-difference { visibility: visible; }
+  }
+}
+@container (max-width: 40rem) {
+  .elephant-compare { grid-template-columns: minmax(0, 1fr); }
+  .elephant-guide { display: contents; }
+  .elephant-intro { padding: .9rem; }
+  .elephant-panels { grid-row: 2; }
+  .elephant-guide fieldset { margin-inline: .9rem; }
+  .elephant-legend { padding: 0 .9rem .9rem; }
+}

@@ -195,3 +195,19 @@ Each PNG is a 467 × 467 pixel crop rendered directly with pdftocairo at 288 dpi
 | 0.30 | 476.8459 | 98.0 | 6.3% | 15.2% | 1.8% | 6.5% |
 | 0.10 | 447.8227 | 294.0 | 1.0% | 6.8% | 1.8% | 6.5% |
 | 0.03 | 416.0161 | 980.1 | 0.1% | 0.9% | 1.8% | 6.5% |
+
+## ELEPHANT density fields · 20 December 2026
+
+The site owner confirmed permission to reuse these five panels with credit to Suhani Gupta on 20 December 2026.
+
+Suhani Gupta (2023), *Linear and non-linear statistics of the cosmic density field in modified gravity cosmologies*, PhD thesis, CFT PAN, [Fig. 1.4, printed p. 29](https://www.cft.edu.pl/wp-content/uploads/2024/12/65649f371b99c2b863e285be_DOCTORAL_THESIS_SUHANI_GUPTA_compressed-4.pdf#page=61). The linked institutional PDF is compressed. The crops use the full-resolution edition of the same figure (PDF SHA-256 `7e0069e82dcea276703b02b3cafc4d3387c8a58a0f6263cc1c72105831900df9`). Credit and source link appear in `_elephant-web.md`.
+
+Extract the five 1920 × 1440 RGB panels on PDF page 61. In each, take the same 1104 × 1104 square starting at (325, 176) from the upper left to exclude the axes, border and colour bar. Encode as lossless WebP. The decoded RGB values match the original crops exactly. Both difference maps are the author’s original results. No subtraction of colour values, interpolation or recolouring enters the assets.
+
+| File under `assets/science/` | Original panel | WebP SHA-256 |
+| --- | --- | --- |
+| `elephant-gr.webp` | Top · ΛCDM | `4d4d6318624f32b9f2ed0b55b4a447cf3dc2ca22f39c38f815eac9175eb9422a` |
+| `elephant-f5.webp` | Middle left · F5 | `f3829ae1527d844ab1cdebc07d5283f73e88cddad92e2bbfc1d315788511fe22` |
+| `elephant-n1.webp` | Middle right · N1 | `a49ef36429ac86ff2d7309d8fdb1cb7454997890013ec667fc6f3cceaeead2ce` |
+| `elephant-f5-difference.webp` | Bottom left · F5 minus ΛCDM | `05ff0bb8f89dd9e3155ab0c19c226ba067be0fbebc712a8807af5be6959f4b06` |
+| `elephant-n1-difference.webp` | Bottom right · N1 minus ΛCDM | `9d4df540cb26d95133110b0c26fc6ca796f2af95ec86edd7e13dd173e7d49599` |

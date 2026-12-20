@@ -83,6 +83,11 @@
 - Use one model key in both projects. F labels the absolute value of the present background field through a power of ten. N gives the crossover length in Hubble lengths. Keep the mathematical definitions and screening mechanisms available on demand.
 - Hold redshift fixed and change wavelength in the growth comparison. In the separate infall chart, change redshift and measure peak mean speed. Keep GR as the reference and the same colours for each model family. Link from LUSTRE to the growth example and explain the role of scale dependence in the reconstruction.
 
+### ELEPHANT in VErTIGO · 20 December 2026
+
+- Show the same field of view from three runs that share their initial conditions. Start with the GR density map. Give the reader a particular filament to follow before showing the F5 and N1 differences from GR.
+- Keep the original subtractions and explain their separate colour scale. The maps show the distribution of matter at one time. The following chart compares linear growth rates at different wavelengths. Keep the constrained Local Universe comparison in LUSTRE separate.
+
 ## 17 December 2026 — Papers and research
 
 - Keep the existing homepage selection and research structure. Use the 2014 velocity study, the 2016 COCO study and the 2021 halo environment study to explain one physical question in each strand. Identify the 2026 annihilation result as a model prediction.

@@ -131,6 +131,44 @@ class ProjectTests(BrowserTestCase):
         recap.locator('a[href="#gravity-growth"]').click()
         self.assertTrue(page.locator("#gravity-growth:target").is_visible())
 
+    def test_elephant_density_and_residuals(self):
+        # Gupta (2023), Fig. 1.4. The residuals come directly from the thesis.
+        maps = (("gr", "gr"), ("f5", "f5"), ("n1", "n1"),
+                ("df", "f5-difference"), ("dn", "n1-difference"))
+        for width in (320, 390, 768, 1366):
+            with self.subTest(width=width):
+                page = self.page(java_script_enabled=False, viewport={"width": width, "height": 920})
+                page.goto(self.root + "projects.html#elephant-web")
+                frame = page.locator("#elephant-web")
+                self.assertTrue(frame.locator('a[href$=".pdf#page=61"]').is_visible())
+                self.assertEqual(frame.locator("img").count(), 5)
+                for key, name in maps:
+                    if key != "gr":
+                        frame.locator("input:checked").press("ArrowRight")
+                    self.assertEqual(frame.locator("input:checked").input_value(), key)
+                    panel = frame.locator("img:visible")
+                    self.assertEqual(panel.count(), 1)
+                    self.assertEqual(panel.get_attribute("src"), f"assets/science/elephant-{name}.webp")
+                    panel.scroll_into_view_if_needed()
+                    panel.evaluate("el => el.decode()")
+                    self.assertEqual(panel.evaluate("el => [el.naturalWidth, el.naturalHeight]"), [1104, 1104])
+                    self.assertTrue(panel.get_attribute("alt").strip())
+                    position = panel.evaluate("""el => {
+                        const r = el.getBoundingClientRect();
+                        return [r.left, r.top + scrollY, r.width, r.height];
+                    }""")
+                    if key == "gr":
+                        initial = position
+                    for a, b in zip(position, initial):
+                        self.assertAlmostEqual(a, b, delta=1)
+                    self.assertEqual(frame.locator(".elephant-difference").is_visible(), key in ("df", "dn"))
+                    self.assertEqual(frame.locator(".elephant-legend p:visible").count(), 1)
+                    self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                for selector, value in ((".gravity-growth", "medium"), (".vertigo-infall", "now"),
+                                        (".lustre-maps", "shared")):
+                    self.assertEqual(page.locator(selector + " input:checked").input_value(), value)
+                page.close()
+
     def test_growth_by_wavelength(self):
         # Hernández-Aguayo et al., Fig. 1 right. Solid curves, z = 0.
         samples = {
