@@ -105,9 +105,45 @@ class ProjectTests(BrowserTestCase):
                 self.assertFalse(markers.last.is_visible())
                 self.assertTrue(figure.locator('a[href$="licenses/by/4.0/"]').is_visible())
                 self.assertTrue(award.locator('a[href$="2212.05066v2#page=8"]').is_visible())
-                for link in ("software.html#cows", "data.html#colab-release"):
+                for link in ("software.html#cows", "data.html#colab-release",
+                             "2212.05066v2#page=3", "2304.14387v2#page=9"):
                     self.assertTrue(award.locator(f'a[href$="{link}"]').is_visible())
                 self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                page.close()
+
+    def test_vertigo_infall(self):
+        # Fig. 4, upper panel. Approximate speed and standard deviation in km/s.
+        epochs = {
+            "now": [(328, 5), (332, 4), (375, 4), (340, 6), (381, 8)],
+            "middle": [(304, 2), (308, 2), (341, 3), (313, 7), (343, 4)],
+            "early": [(278, 1), (282, 2), (311, 3), (286, 1), (314, 5)],
+        }
+        for width in (320, 390, 768, 1366):
+            with self.subTest(width=width):
+                page = self.page(java_script_enabled=False, viewport={"width": width, "height": 900})
+                page.goto(self.root + "projects.html#vertigo-velocities-testing-gravity-and-cosmology")
+                figure = page.locator("section:target .vertigo-infall")
+                labels = figure.locator(".infall-axis span")
+                self.assertEqual(labels.all_text_contents(), ["250", "300", "350", "400"])
+                for label in labels.all():
+                    self.assertLess(label.bounding_box()["height"], 25)
+                for epoch, values in epochs.items():
+                    if epoch != "now":
+                        figure.locator("input:checked").press("ArrowLeft")
+                    self.assertEqual(figure.locator("input:checked").input_value(), epoch)
+                    rows = figure.locator(".infall-row:visible")
+                    self.assertEqual(rows.locator("dt").all_inner_texts(), ["GR", "F6", "F5", "N5", "N1"])
+                    for i, (mean, scatter) in enumerate(values):
+                        row = rows.nth(i)
+                        self.assertEqual(row.locator("dd").inner_text(), f"{mean} ± {scatter}")
+                        centre, span = row.locator(".infall-track").evaluate("""el => {
+                            const line = getComputedStyle(el, '::before');
+                            const w = el.getBoundingClientRect().width;
+                            return [parseFloat(line.left) / w, parseFloat(line.width) / w];
+                        }""")
+                        self.assertAlmostEqual(centre, (mean - 250) / 150, delta=.001)
+                        self.assertAlmostEqual(span, 2 * scatter / 150, delta=.001)
+                    self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
                 page.close()
 
     def test_homepage_project_links(self):
@@ -135,6 +171,7 @@ class ProjectTests(BrowserTestCase):
         figures = {
             "10.3847/2041-8213/acc2bb": "2212.05066v2#page=3",
             "10.1093/mnras/stad3347": "2304.14387v2#page=9",
+            "10.1103/PhysRevD.103.103524": "2103.14019v2#page=12",
             "10.1103/PhysRevD.109.123528": "2312.00472v2#page=7",
             "10.1103/PhysRevD.107.043533": "2209.14386v2#page=9",
             "10.1103/PhysRevD.97.103519": "1802.03391v1#page=11",

@@ -41,7 +41,9 @@ Update the site when verified events occur. Check recent publications, external 
 
 The LUCID introduction uses the CLUES map of the Local Group and Virgo, a link to the HESTIA map, published COLOR results and a direct invitation to collaborate. Check the original labels, adjacent credit and link to Fig. 1. Check the 9.7% and 0.8% settings, the table without scripts and the email subject.
 
-[Draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14) retains the completed projects for individual review. COLAB is ready for editorial review. Compare the 15 positions in the HESTIA example with Fig. 2 and the forecasts with Table 2. Check that the markers can be toggled by keyboard and touch. VErTIGO follows COLAB, then LUSTRE, GalaxyDance and SONATA. Include the invitation on each new active or planned project.
+[COLAB shipped in PR #18](https://github.com/HellWing/hellwing.github.io/pull/18) at [9a408d0](https://github.com/HellWing/hellwing.github.io/commit/9a408d03f2c65dec36b28d747d6ba86b4027a22b). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50565305647) passed. Check the credited HESTIA map with keyboard and touch, the 15 positions in Fig. 2 and the separate Local Group predictions in Table 2.
+
+[Draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14) continues with VErTIGO. Check the three epochs against the simulation points in Fig. 4, then compare the z = 0.3 example with the mock survey in Fig. 7. After editorial review, continue with LUSTRE, GalaxyDance and SONATA individually. Include the invitation on each new active or planned project.
 
 Review the links from Home to the named projects. From LUCID, trace the earlier work on observer location and constrained simulations. Each completed project should lead to its funder record, journal paper and an open manuscript at the relevant figure. Keep the date of the LUCID announcement until a public funding period is available.
 

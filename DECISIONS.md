@@ -65,6 +65,12 @@
 - Retain the full sample at fixed halo mass as the reference for the filament result. Express the halo mass in solar masses using the study’s cosmology.
 - Distinguish the 15 objects in one HESTIA simulation from the mass-scaled Local Group forecasts and their uncertainties. Credit Newton and colleagues for the predictions. Keep the COWS method and globular cluster release separate from both analyses.
 
+### VErTIGO · 20 December 2026
+
+- Hold the expansion history fixed in the opening comparison. Describe the peak of the mean pairwise infall speed across separations. The points refer to simulated dark matter particles.
+- Compare three simulation snapshots on the same velocity scale with scatter across the realisations. Give the numerical values alongside the markers and retain keyboard access without JavaScript.
+- Use redshift 0.3 to connect two different statistics. The mock survey measures the directional dependence of galaxy clustering. It is a separate study, with its own tracers and scale dependence. Avoid inferring a detection in observations or a direct conversion from infall speed to the clustering quadrupole.
+
 ## 17 December 2026 — Papers and research
 
 - Keep the existing homepage selection and research structure. Use the 2014 velocity study, the 2016 COCO study and the 2021 halo environment study to explain one physical question in each strand. Identify the 2026 annihilation result as a model prediction.

@@ -68,9 +68,19 @@ For these [predictions (Table 2, PDF)](https://arxiv.org/pdf/2212.05066v2#page=8
 
 [{{< var awards.vertigo.role >}} · {{< var awards.vertigo.period >}}]{.award-role}
 
-**How fast do pairs of dark matter particles fall towards each other?** We measured the mean infall speed as a function of separation. In our simulations, the peak of this curve at the present epoch exceeded the prediction of general relativity by about 14% in one model of modified gravity (F5) and 16% in another (N1). For two weaker modifications, the differences fell within the simulation uncertainties.
+**Can two universes expand at the same rate but pull matter together at different speeds?** In VErTIGO we compared simulations with the same expansion history and different laws of gravity. We followed how matter gathered into the cosmic web and asked what traces of that motion we could see in a galaxy survey.
 
-[Jaber et al. (2024), Physical Review D](https://doi.org/10.1103/PhysRevD.109.123528) · [Peak infall speed, Fig. 4 (PDF)](https://arxiv.org/pdf/2312.00472v2#page=7) · [Tests of gravity](research.qmd#novel-statistics)
+In a study led by Mariana Jaber, we used the growth of clustering to predict how fast pairs of dark matter particles approach one another. We tested this prediction in simulations by measuring the mean infall speed at different separations, after accounting for cosmic expansion.
+
+At the present epoch, the peak of this curve exceeded the prediction of general relativity by **about 14% in F5** and **16% in N1**. For the weaker modifications of gravity, F6 and N5, the differences fell within the scatter among simulations.
+
+{{< include _vertigo-infall.md >}}
+
+**Would F5 and N1 look alike in a galaxy survey?** Select redshift 0.3 above. The two models predict almost identical peak infall speeds for dark matter. In a galaxy survey we can look for a different signature. A galaxy’s motion changes its redshift, shifting its apparent position along our line of sight on a three-dimensional map.
+
+In a study led by Jorge García-Farieta, we measured how galaxy clustering varied with direction in mock surveys at the same redshift. The clustering quadrupole, a measure of this variation, showed a clear departure from general relativity in N1. For F5, the difference was within the uncertainties.
+
+[García-Farieta et al. (2021), Physical Review D](https://doi.org/10.1103/PhysRevD.103.103524) · [Galaxy clustering, Fig. 7 (PDF)](https://arxiv.org/pdf/2103.14019v2#page=12) · [Tests of gravity](research.qmd#novel-statistics)
 
 {{< var awards.vertigo.scheme >}} · [Grant {{< var awards.vertigo.number >}}]({{< var awards.vertigo.record >}})
 
