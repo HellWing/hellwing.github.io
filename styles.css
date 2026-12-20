@@ -1830,3 +1830,102 @@ body:has(.wh-viewer[open]) { overflow: hidden; }
 @container (max-width: 39rem) {
   .hestia-view { grid-template-columns: 1fr; background: #061423; }
 }
+
+/* VErTIGO. All snapshots use the same 250–400 km/s scale. */
+.vertigo-infall {
+  margin: 1.4rem 0;
+  container-type: inline-size;
+  font-family: var(--editorial-sans);
+}
+.infall-view {
+  --model-col: 2.7rem;
+  --value-col: 5.4rem;
+  color: #fff;
+  background: #061423;
+  border-top: 3px solid var(--teal);
+  padding: clamp(.85rem, 3.5cqi, 1.55rem);
+  font-variant-numeric: tabular-nums;
+}
+#infall-title {
+  margin: .35rem 0 .75rem;
+  font: 400 clamp(1.4rem, 4cqi, 1.85rem)/1.2 var(--editorial-serif);
+  text-wrap: balance;
+}
+.infall-view fieldset { display: none; margin: 0; border: 0; padding: 0; min-width: 0; }
+.infall-view legend, .infall-view p {
+  float: none;
+  color: #d3e2ec;
+  font-size: .88rem;
+  line-height: 1.5;
+}
+.infall-view p { margin: .7rem 0 0; }
+.infall-view legend { margin-bottom: .65rem; }
+.infall-choices { display: flex; gap: .35rem; }
+.infall-choices label {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  gap: .5rem;
+  min-height: 44px;
+  font-size: .9rem;
+  font-weight: 600;
+  color: white;
+  background: #153249;
+  cursor: pointer;
+}
+.infall-choices input { margin: 0; accent-color: var(--navy); cursor: pointer; }
+.infall-choices label:has(:checked) { background: var(--mint); color: var(--navy); }
+.infall-choices label:has(:focus-visible) { outline: 2px solid #fff; outline-offset: 2px; }
+.infall-axis {
+  display: flex;
+  justify-content: space-between;
+  margin: 1.25rem var(--value-col) .35rem var(--model-col);
+  font-size: .8rem;
+  color: #d3e2ec;
+}
+.infall-axis span { white-space: nowrap; width: 0; display: flex; justify-content: center; }
+.infall-epoch dl { margin: 0; }
+.infall-row { display: grid; grid-template-columns: var(--model-col) 1fr; align-items: center; }
+.infall-row dd {
+  display: grid;
+  grid-template-columns: 1fr var(--value-col);
+  align-items: center;
+  text-align: right;
+  font-size: .95rem;
+  margin: 0;
+}
+.infall-row dt { font-weight: 600; }
+.infall-row:nth-child(2), .infall-row:nth-child(3) { color: var(--mint); }
+.infall-row:nth-child(n+4) { color: #ffc98c; }
+.infall-track {
+  position: relative;
+  height: 2.15rem;
+  background: linear-gradient(90deg, #34465b 1px, transparent 1px) 0 0 / calc(100% / 3) 100%;
+  box-shadow: inset -1px 0 #34465b;
+}
+.infall-track::before, .infall-track::after {
+  content: "";
+  position: absolute;
+  left: calc((var(--speed) - 250) * 100% / 150);
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: currentColor;
+}
+.infall-track::before { width: calc(2 * var(--scatter) * 100% / 150); height: 2px; }
+.infall-track::after { width: .56rem; height: .56rem; border-radius: 50%; }
+@supports selector(:has(input)) {
+  .infall-view fieldset { display: block; }
+  .infall-epoch, .infall-epoch-title { display: none; }
+  .infall-view:has([value="early"]:checked) .early,
+  .infall-view:has([value="middle"]:checked) .middle,
+  .infall-view:has([value="now"]:checked) .now { display: block; }
+}
+@container (max-width: 28rem) {
+  .infall-view { --model-col: 2rem; --value-col: 4.15rem; }
+  .infall-row dt, .infall-row dd { font-size: .82rem; }
+  .infall-choices label { gap: .22rem; font-size: .8rem; }
+  .infall-axis { font-size: .72rem; }
+  .infall-track::after { width: .42rem; height: .42rem; }
+}
+.vertigo-infall figcaption { margin-top: .75rem; color: var(--muted); font-size: .83rem; line-height: 1.5; }

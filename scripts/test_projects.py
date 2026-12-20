@@ -110,6 +110,43 @@ class ProjectTests(BrowserTestCase):
                 self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
                 page.close()
 
+    def test_vertigo_infall(self):
+        # Fig. 4, upper panel. Approximate speed and standard deviation in km/s.
+        epochs = {
+            "now": [(328, 5), (332, 4), (375, 4), (340, 6), (381, 8)],
+            "middle": [(304, 2), (308, 2), (341, 3), (313, 7), (343, 4)],
+            "early": [(278, 1), (282, 2), (311, 3), (286, 1), (314, 5)],
+        }
+        for width in (320, 390, 768, 1366):
+            with self.subTest(width=width):
+                page = self.page(java_script_enabled=False, viewport={"width": width, "height": 900})
+                page.goto(self.root + "projects.html#vertigo-velocities-testing-gravity-and-cosmology")
+                figure = page.locator("section:target .vertigo-infall")
+                for link in ("2312.00472v2#page=7", "2103.14019v2#page=12", "research.html#novel-statistics"):
+                    self.assertTrue(page.locator(f'section:target a[href$="{link}"]').is_visible())
+                labels = figure.locator(".infall-axis span")
+                self.assertEqual(labels.all_text_contents(), ["250", "300", "350", "400"])
+                for label in labels.all():
+                    self.assertLess(label.bounding_box()["height"], 25)
+                for epoch, values in epochs.items():
+                    if epoch != "now":
+                        figure.locator("input:checked").press("ArrowLeft")
+                    self.assertEqual(figure.locator("input:checked").input_value(), epoch)
+                    rows = figure.locator(".infall-row:visible")
+                    self.assertEqual(rows.locator("dt").all_inner_texts(), ["GR", "F6", "F5", "N5", "N1"])
+                    for i, (mean, scatter) in enumerate(values):
+                        row = rows.nth(i)
+                        self.assertEqual(row.locator("dd").inner_text(), f"{mean} ± {scatter}")
+                        centre, span = row.locator(".infall-track").evaluate("""el => {
+                            const line = getComputedStyle(el, '::before');
+                            const w = el.getBoundingClientRect().width;
+                            return [parseFloat(line.left) / w, parseFloat(line.width) / w];
+                        }""")
+                        self.assertAlmostEqual(centre, (mean - 250) / 150, delta=.001)
+                        self.assertAlmostEqual(span, 2 * scatter / 150, delta=.001)
+                    self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                page.close()
+
     def test_lucid_web_context(self):
         for width in (320, 390, 768, 1366):
             with self.subTest(width=width):
