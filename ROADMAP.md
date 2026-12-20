@@ -37,9 +37,13 @@ The release review covers five routes from Home. Test the CV and research eviden
 
 Update the site when verified events occur. Check recent publications, external links and time-sensitive items monthly. Review the CV, group, awards, site discovery and all five visitor routes quarterly. Keep the official call and its expiry under the separate recruitment schedule above.
 
-## Project descriptions · 19 December 2026
+## Project descriptions · 20 December 2026
 
 The LUCID introduction uses the CLUES map of the Local Group and Virgo, a link to the HESTIA map, published COLOR results and a direct invitation to collaborate. Check the original labels, adjacent credit and link to Fig. 1. Check the 9.7% and 0.8% settings, the table without scripts and the email subject.
+
+COLAB connects galaxy formation in the cosmic web to the detection of ultra-diffuse galaxies. Check the 15 markers in the HESTIA example against Fig. 2 and the Local Group forecasts against Table 2. Verify keyboard and touch operation, the credits and the separate links to COWS and globular cluster data.
+
+Continue the individual reviews in [draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14), starting with VErTIGO, then LUSTRE, GalaxyDance and SONATA.
 
 ## Scientific visuals and upkeep
 

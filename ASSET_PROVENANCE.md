@@ -153,3 +153,11 @@ Checked 19 December 2026. Feven Markos Hunde, Oliver Newton, Wojciech A. Hellwin
 [CLUES dark matter gallery](https://www.clues-project.org/cms/images-and-movies/dark-matter/) · [Box 64-186592, labelled map](https://www.clues-project.org/misc/images/darkmatter/slice_box64-medium-labels.png). Image by S. Gottlöber, G. Yepes, A. Klypin and A. Khalatyan, CLUES project. The site owner, a member of CLUES, approved use on this site with attribution on 19 December 2026. No general reuse licence is implied.
 
 `assets/science/clues-box64.png` is the original 800 × 800 PNG, unchanged apart from its filename. SHA-256 `da5f127434c5beba1db8bf9f75096cf35e0a2888efaa90bde4713c1c73e6dab8`. The Local Group and Virgo labels belong to the simulation. The inline and full-size views use the same file. The separate HESTIA link opens Fig. 1 of the paper.
+
+## COLAB and HESTIA · 20 December 2026
+
+Oliver Newton et al. (2023), [The Undiscovered Ultradiffuse Galaxies of the Local Group](https://doi.org/10.3847/2041-8213/acc2bb), ApJL 946, L37, Fig. 2, p. 3. © 2023 the authors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) as stated on p. 1 of the [journal PDF](https://iopscience.iop.org/article/10.3847/2041-8213/acc2bb/pdf). PDF SHA-256 `6d422407ae6163a87d058c564aae82ddc3d9ba7b2d80a06e49d7e40aba1339a5`.
+
+- `assets/science/colab-hestia.jpg` is the original JPEG stream extracted using `pdfimages -j` (object 137, 1000 × 1000 px). No recropping, resampling or recolouring. SHA-256 `2f4efc0df57b25b32e632732a747c5fc76b5b8cb5cb3383413e1f6b37c9b4588`.
+- `_colab-hestia.md` reproduces the separate vector scale bar and the centres of all 15 cyan circles from Fig. 2. In page coordinates measured in points from the top left, subtract the image origin (48.414, 398.964) from each circle centre and multiply by 1000 / 240.072. Round to 0.01 image pixels. The scale label is reset and the marker strokes are brighter and slightly thicker for small screens. Readers can switch the circles on or off without scripting.
+- These are the projected positions in the single 17_11 simulation. Some circles overlap. They do not indicate survey detections or the normalised counts in Table 2.

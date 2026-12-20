@@ -1,4 +1,4 @@
-"""Check the LUCID figures, supporting evidence and invitation."""
+"""Check project figures, supporting evidence and collaboration links."""
 
 import unittest
 from urllib.parse import parse_qs, urlsplit
@@ -81,6 +81,34 @@ class ProjectTests(BrowserTestCase):
         self.assertEqual(urlsplit(page.url).path, "/research.html")
         self.assertTrue(page.locator("#copernicus-complexio:target").is_visible())
         self.assertTrue(page.locator('a[href="https://doi.org/10.1093/mnras/stw2686"]').is_visible())
+
+    def test_colab_galaxy_map(self):
+        for width in (320, 390, 768, 1366):
+            with self.subTest(width=width):
+                page = self.page(java_script_enabled=False, viewport={"width": width, "height": 900})
+                page.goto(self.root + "projects.html#colab-cosmic-laboratory-for-baryons-and-dark-matter")
+                award = page.locator("section.award:target")
+                figure = award.locator(".colab-hestia")
+                image = figure.locator("img")
+                image.scroll_into_view_if_needed()
+                self.assertEqual(image.evaluate("el => [el.naturalWidth, el.naturalHeight]"), [1000, 1000])
+                self.assertTrue(image.get_attribute("alt").strip())
+                self.assertEqual(figure.locator("svg").bounding_box(), image.bounding_box())
+                markers = figure.locator("circle")
+                self.assertEqual(markers.count(), 15)
+                toggle = figure.get_by_role("checkbox", name="Mark the 15", exact=False)
+                self.assertFalse(markers.first.is_visible())
+                toggle.press("Space")
+                self.assertEqual(figure.locator("circle:visible").count(), 15)
+                toggle.click()
+                self.assertFalse(markers.last.is_visible())
+                self.assertTrue(figure.locator('a[href$="licenses/by/4.0/"]').is_visible())
+                self.assertTrue(award.locator('a[href$="2212.05066v2#page=8"]').is_visible())
+                for link in ("software.html#cows", "data.html#colab-release",
+                             "2212.05066v2#page=3", "2304.14387v2#page=9"):
+                    self.assertTrue(award.locator(f'a[href$="{link}"]').is_visible())
+                self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                page.close()
 
     def test_lucid_web_context(self):
         for width in (320, 390, 768, 1366):

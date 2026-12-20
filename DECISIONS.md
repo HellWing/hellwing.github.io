@@ -54,6 +54,12 @@
 - Show the three illustrative haloes separately from the sample averages. Give the mass threshold as a percentage and counts per 100 hosts. Preserve the uncertainties and make the measurements readable without scripts.
 - Invite collaboration on ongoing and planned projects using a direct link to the public academic email with the project name in the subject. Keep recruitment links separate. Completed awards retain their historical status.
 
+### COLAB · 20 December 2026
+
+- Explain why testing dark matter with a galaxy census requires both a model of galaxy formation and an estimate of survey completeness. Pair the stellar mass comparison with an example of a survey selection effect.
+- Retain the full sample at fixed halo mass as the reference for the filament result. Express the halo mass in solar masses using the study’s cosmology.
+- Distinguish the 15 objects in one HESTIA simulation from the mass-scaled Local Group forecasts and their uncertainties. Credit Newton and colleagues for the predictions. Keep the COWS method and globular cluster release separate from both analyses.
+
 ## 17 December 2026 — Papers and research
 
 - Keep the existing homepage selection and research structure. Use the 2014 velocity study, the 2016 COCO study and the 2021 halo environment study to explain one physical question in each strand. Identify the 2026 annihilation result as a model prediction.
