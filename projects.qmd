@@ -40,17 +40,27 @@ Even with the same dark matter physics, the number of potential satellite hosts 
 
 ## Completed projects and fellowship {#completed-projects}
 
-I have selected one result from each project. Each paper acknowledges the corresponding award, sometimes alongside other sources of support.
+The papers below acknowledge the corresponding awards, often alongside other sources of support.
 
 ### {{< var awards.colab.name >}} — {{< var awards.colab.title >}} {#colab-cosmic-laboratory-for-baryons-and-dark-matter .award}
 
 [{{< var awards.colab.role >}} · {{< var awards.colab.period >}}]{.award-role}
 
-**How does a galaxy’s environment affect the mass it builds up in stars?** We compared simulated galaxies whose dark matter haloes had the same mass. For haloes near 10¹¹ *h*⁻¹ M⊙, the median stellar mass in filaments was about 15% above the median for the full sample at that halo mass. Galaxies in voids fell slightly below the overall median. The differences diminished in more massive haloes.
+**Can we test dark matter by counting dwarf galaxies?** Dark matter models differ in how many small haloes they predict. In COLAB we studied what connects these haloes to the galaxies we count in surveys. How much gas turns into stars, and how easily can we see their light?
+
+**A galaxy’s place in the cosmic web.** In a study led by Mariana Jaber, we compared simulated galaxies in haloes of the same mass. For haloes of roughly 140 billion solar masses, the median stellar mass of galaxies in filaments was **about 15% higher** than the median for all galaxies at that halo mass. In voids it was slightly lower. The differences diminished in more massive haloes.
 
 [Jaber et al. (2024), MNRAS](https://doi.org/10.1093/mnras/stad3347) · [Stellar mass by environment, Fig. 8 (PDF)](https://arxiv.org/pdf/2304.14387v2#page=9)
 
-For a separate study supported by COLAB, Oliver Newton released [data and scripts for reproducing the globular cluster analysis](data.qmd#colab-release).
+**Which galaxies escape detection?** Two dwarf galaxies can emit the same amount of light, yet the one with its stars spread over a larger area is harder to see. Oliver Newton and colleagues used the HESTIA simulations to look for these ultra-diffuse galaxies in models of our cosmic neighbourhood.
+
+{{< include _colab-hestia.md >}}
+
+Combining three simulations, Newton’s team predicted **12 isolated ultra-diffuse galaxies** in the Local Group (68% range 9–15). Given the sky coverage and sensitivity of the Sloan Digital Sky Survey, only **2** (68% range 1–4) would be detectable. A survey covering the whole sky at similar depth could find nearly all of them.
+
+For these [predictions (Table 2, PDF)](https://arxiv.org/pdf/2212.05066v2#page=8), the team scaled each simulation to a mass of 8 trillion solar masses within 2.5 Mpc of the midpoint between the Milky Way and Andromeda.
+
+**Other work from COLAB.** I co-authored the paper introducing [COWS, Simon Pfeifer’s code for tracing cosmic filaments](software.qmd#cows). Oliver Newton released [data and scripts for a separate study of galaxy mergers and globular clusters](data.qmd#colab-release).
 
 {{< var awards.colab.scheme >}} · [Grant {{< var awards.colab.number >}}]({{< var awards.colab.record >}})
 

@@ -37,11 +37,11 @@ The release review covers five routes from Home. Test the CV and research eviden
 
 Update the site when verified events occur. Check recent publications, external links and time-sensitive items monthly. Review the CV, group, awards, site discovery and all five visitor routes quarterly. Keep the official call and its expiry under the separate recruitment schedule above.
 
-## Project descriptions · 19 December 2026
+## Project descriptions · 20 December 2026
 
 The LUCID introduction uses the CLUES map of the Local Group and Virgo, a link to the HESTIA map, published COLOR results and a direct invitation to collaborate. Check the original labels, adjacent credit and link to Fig. 1. Check the 9.7% and 0.8% settings, the table without scripts and the email subject.
 
-[Draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14) retains the completed projects for individual review, starting with COLAB. Include the invitation on each new active or planned project.
+[Draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14) retains the completed projects for individual review. COLAB is ready for editorial review. Compare the 15 positions in the HESTIA example with Fig. 2 and the forecasts with Table 2. Check that the markers can be toggled by keyboard and touch. VErTIGO follows COLAB, then LUSTRE, GalaxyDance and SONATA. Include the invitation on each new active or planned project.
 
 Review the links from Home to the named projects. From LUCID, trace the earlier work on observer location and constrained simulations. Each completed project should lead to its funder record, journal paper and an open manuscript at the relevant figure. Keep the date of the LUCID announcement until a public funding period is available.
 
