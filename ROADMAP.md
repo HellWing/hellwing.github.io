@@ -41,9 +41,11 @@ Update the site when verified events occur. Check recent publications, external 
 
 The LUCID introduction uses the CLUES map of the Local Group and Virgo, a link to the HESTIA map, published COLOR results and a direct invitation to collaborate. Check the original labels, adjacent credit and link to Fig. 1. Check the 9.7% and 0.8% settings, the table without scripts and the email subject.
 
-COLAB connects galaxy formation in the cosmic web to the detection of ultra-diffuse galaxies. Check the 15 markers in the HESTIA example against Fig. 2 and the Local Group forecasts against Table 2. Verify keyboard and touch operation, the credits and the separate links to COWS and globular cluster data.
+[COLAB shipped in PR #18](https://github.com/HellWing/hellwing.github.io/pull/18) at [9a408d0](https://github.com/HellWing/hellwing.github.io/commit/9a408d03f2c65dec36b28d747d6ba86b4027a22b). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50565305647) passed. Check the credited HESTIA map with keyboard and touch, the 15 positions in Fig. 2 and the separate Local Group predictions in Table 2.
 
-Continue the individual reviews in [draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14), starting with VErTIGO, then LUSTRE, GalaxyDance and SONATA.
+VErTIGO compares three epochs with the simulation points in Fig. 4 and connects the z = 0.3 example to the mock survey in Fig. 7. Check the five speed and scatter readings at each epoch, including keyboard and touch control.
+
+Continue the individual reviews in [draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14), starting with LUSTRE, then GalaxyDance and SONATA.
 
 ## Scientific visuals and upkeep
 
