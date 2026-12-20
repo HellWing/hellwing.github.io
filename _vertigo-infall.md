@@ -75,7 +75,7 @@
       </div>
     </div>
     <p>Dots show the peak speeds. The lines span one standard deviation on either side of the mean across five simulations.</p>
-    <p>GR denotes general relativity. The two alternatives are <i>f</i>(R) gravity (F6, F5) and the normal branch of the DGP model (N5, N1).</p>
+    <p>GR is the reference. Teal marks the two field amplitudes (F6, F5) and amber the two crossover lengths (N5, N1).</p>
   </div>
   <figcaption>Approximate values read from the upper panel of <a href="https://arxiv.org/pdf/2312.00472v2#page=7">Fig. 4 (PDF)</a> in <a href="https://doi.org/10.1103/PhysRevD.109.123528">Jaber et al. (2024), Phys. Rev. D 109, 123528</a>. Redrawn from the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> preprint and rounded to the nearest km/s.</figcaption>
 </figure>

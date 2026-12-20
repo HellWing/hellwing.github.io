@@ -169,3 +169,45 @@ Mariana Jaber, Wojciech A. Hellwing, Jorge E. García-Farieta, Suhani Gupta and 
 - `_vertigo-infall.md` presents approximate peak mean infall speeds and one standard deviation across five realisations per model. The markers and error bars are read from the plotted simulation points. The dotted analytic solutions and the lower panel are excluded.
 - To reproduce the values, read the vector error bars at x = 348.1002, 459.3146 and 533.4576 points (z = 0, 0.3, 0.5). In points measured down from the top of the page, y = 166.9773 and 75.2301 correspond to 250 and 400 km/s. Set k = 150 / (166.9773 − 75.2301). For each bar, convert its midpoint y to 250 + (166.9773 − y) × k and multiply its half-height by k. Check the midpoint against the marker. Round both values independently to the nearest km/s.
 - The display uses the same 250–400 km/s axis at each snapshot. Values are approximate readings of a published graphic. The percentages in the prose come from the authors’ text, independent of display rounding.
+
+## LUSTRE density maps · 20 December 2026
+
+Krishna Naidoo, Wojciech A. Hellwing, Maciej Bilicki, Noam Libeskind, Simon Pfeifer and Yehuda Hoffman, [Constrained simulations of the local Universe with Modified Gravity](https://doi.org/10.1103/PhysRevD.107.043533), Phys. Rev. D 107, 043533 (2023). The three panels in `_lustre-maps.md` are crops of [Fig. 5, p. 9](https://arxiv.org/pdf/2209.14386v2#page=9) from the [arXiv:2209.14386v2 preprint](https://arxiv.org/abs/2209.14386v2), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). PDF SHA-256 `609db5bbce537081404e86de8606f8b33abd86c4767cbf9cc4b9f656fcde9fb0`.
+
+Each PNG is a 467 × 467 pixel crop rendered directly with pdftocairo at 288 dpi. Coordinates start at the upper left of page 9. Cropping excludes the surrounding axes, colour scale and other panels. The embedded labels, observer cross, colours and arrows are retained. The projection at redshift zero spans 100 h⁻¹ Mpc and includes particles within 10 h⁻¹ Mpc of SGZ = 0 in the first realisation. See the [description on p. 7](https://arxiv.org/pdf/2209.14386v2#page=7).
+
+| File under `assets/science/` | Panel | Origin (x, y) | PNG SHA-256 |
+| --- | --- | --- | --- |
+| `lustre-reference.png` | ΛCDM, bottom left | 399, 734 | `f33087ab11162cec09c6a5a35a0ae4d051352069a475760309f8e1f95287e5bf` |
+| `lustre-n1-shared.png` | N1 with ΛCDM initial conditions, bottom centre | 920, 734 | `2104ae4dacda162659d8dcae73c2a727fcc7b70a7b6d861e8bee1d659c2147fa` |
+| `lustre-n1-reconstructed.png` | N1 with N1 initial conditions, top centre | 920, 235 | `dceceb46ebe02f519b0cc8b3d6bf3f1da765d3b5b06635265561e3963be9f27a` |
+
+## Linear growth at three wavelengths
+
+20 December 2026. The original HTML and CSS chart in `_gravity-growth.md` uses twelve approximate numerical readings of the four solid curves in [Fig. 1, right panel, p. 3](https://arxiv.org/pdf/1811.09197v1#page=3) from César Hernández-Aguayo, Jiamin Hou, Baojiu Li, Carlton M. Baugh and Ariel G. Sánchez, [Large-scale redshift space distortions in modified gravity theories](https://doi.org/10.1093/mnras/stz516), MNRAS 485, 2194–2213 (2019). PDF SHA-256 `7d053055a617485426a472f9f087bcf09faa4067f66a2b825fadf525c8a02768`. No original artwork is embedded.
+
+- The right panel shows 100 × (f_model/f_GR − 1) after conversion to per cent. Use the solid curves at redshift zero. The left panel shows the growth factor D, a different quantity.
+- Measure x and y in points from the top left of page 3. For k in h Mpc⁻¹, x = 508.6525 + 60.8298 log₁₀(k). Interpolate y along each plotted line segment at x. The 0 and 20% ticks are at y = 280.1872 and 107.5090. The percentage is (280.1872 − y) / 8.63391. Round once to one decimal place. The display has a common range of 0–16%.
+- Convert λ = 2π/k to millions of light-years using h = 0.697 and 1 Mpc ≈ 3.26156 million light-years. Round the wavelength labels to one significant digit. The two nDGP curves are horizontal in this linear calculation. The chart makes no assumption that the F and N choices have equal growth rates.
+
+| k | x | Wavelength in million light-years | F6 | F5 | N5 | N1 |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0.30 | 476.8459 | 98.0 | 6.3% | 15.2% | 1.8% | 6.5% |
+| 0.10 | 447.8227 | 294.0 | 1.0% | 6.8% | 1.8% | 6.5% |
+| 0.03 | 416.0161 | 980.1 | 0.1% | 0.9% | 1.8% | 6.5% |
+
+## ELEPHANT density fields · 20 December 2026
+
+The site owner confirmed permission to reuse these five panels with credit to Suhani Gupta on 20 December 2026.
+
+Suhani Gupta (2023), *Linear and non-linear statistics of the cosmic density field in modified gravity cosmologies*, PhD thesis, CFT PAN, [Fig. 1.4, printed p. 29](https://www.cft.edu.pl/wp-content/uploads/2024/12/65649f371b99c2b863e285be_DOCTORAL_THESIS_SUHANI_GUPTA_compressed-4.pdf#page=61). The linked institutional PDF is compressed. The crops use the full-resolution edition of the same figure (PDF SHA-256 `7e0069e82dcea276703b02b3cafc4d3387c8a58a0f6263cc1c72105831900df9`). Credit and source link appear in `_elephant-web.md`.
+
+Extract the five 1920 × 1440 RGB panels on PDF page 61. In each, take the same 1104 × 1104 square starting at (325, 176) from the upper left to exclude the axes, border and colour bar. Encode as lossless WebP. The decoded RGB values match the original crops exactly. Both difference maps are the author’s original results. No subtraction of colour values, interpolation or recolouring enters the assets.
+
+| File under `assets/science/` | Original panel | WebP SHA-256 |
+| --- | --- | --- |
+| `elephant-gr.webp` | Top · ΛCDM | `4d4d6318624f32b9f2ed0b55b4a447cf3dc2ca22f39c38f815eac9175eb9422a` |
+| `elephant-f5.webp` | Middle left · F5 | `f3829ae1527d844ab1cdebc07d5283f73e88cddad92e2bbfc1d315788511fe22` |
+| `elephant-n1.webp` | Middle right · N1 | `a49ef36429ac86ff2d7309d8fdb1cb7454997890013ec667fc6f3cceaeead2ce` |
+| `elephant-f5-difference.webp` | Bottom left · F5 minus ΛCDM | `05ff0bb8f89dd9e3155ab0c19c226ba067be0fbebc712a8807af5be6959f4b06` |
+| `elephant-n1-difference.webp` | Bottom right · N1 minus ΛCDM | `9d4df540cb26d95133110b0c26fc6ca796f2af95ec86edd7e13dd173e7d49599` |

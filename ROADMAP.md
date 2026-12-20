@@ -1,6 +1,6 @@
 # Website development roadmap
 
-Updated 19 December 2026. [Sprint 04](https://github.com/HellWing/hellwing.github.io/pull/4) shipped on 5 December as [4df214c](https://github.com/HellWing/hellwing.github.io/commit/4df214c972d202fba2ff5f889087a40d307216e8). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/47455900574) succeeded. The approved identity, research strands, group roles, 28 outreach entries and software and data resources form the release baseline.
+Updated 20 December 2026. [Sprint 04](https://github.com/HellWing/hellwing.github.io/pull/4) shipped on 5 December as [4df214c](https://github.com/HellWing/hellwing.github.io/commit/4df214c972d202fba2ff5f889087a40d307216e8). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/47455900574) succeeded. The approved identity, research strands, group roles, 28 outreach entries and software and data resources form the release baseline.
 
 [Sprint 05](https://github.com/HellWing/hellwing.github.io/pull/5) shipped on 16 December as [2848992](https://github.com/HellWing/hellwing.github.io/commit/2848992bf568c876ae17fd0ce70ce314af8a2758). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/49921296836) succeeded. Both the direct homepage link and the route through People reached the official CFT PAN notice.
 
@@ -43,9 +43,11 @@ The LUCID introduction uses the CLUES map of the Local Group and Virgo, a link t
 
 [COLAB shipped in PR #18](https://github.com/HellWing/hellwing.github.io/pull/18) at [9a408d0](https://github.com/HellWing/hellwing.github.io/commit/9a408d03f2c65dec36b28d747d6ba86b4027a22b). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50565305647) passed. Check the credited HESTIA map with keyboard and touch, the 15 positions in Fig. 2 and the separate Local Group predictions in Table 2.
 
-VErTIGO compares three epochs with the simulation points in Fig. 4 and connects the z = 0.3 example to the mock survey in Fig. 7. Check the five speed and scatter readings at each epoch, including keyboard and touch control.
+[VErTIGO shipped in PR #19](https://github.com/HellWing/hellwing.github.io/pull/19) at [dd5f8b5](https://github.com/HellWing/hellwing.github.io/commit/dd5f8b59fb873af7368181e6370547ab9736bfb1). The [Pages build and deployment](https://github.com/HellWing/hellwing.github.io/actions/runs/50568641829) passed. The chart compares peak infall speeds at three epochs. The accompanying example uses redshift 0.3 to connect this result to mock galaxy surveys.
 
-Continue the individual reviews in [draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14), starting with LUSTRE, then GalaxyDance and SONATA.
+[Draft PR #14](https://github.com/HellWing/hellwing.github.io/pull/14) adds a guide to the gravity models in VErTIGO and LUSTRE. Compare the same ELEPHANT slice under GR, F5 and N1. Check both difference maps against Gupta’s Fig. 1.4 and verify that the field stays fixed when switching models. Check the two parameter definitions and the linear growth rates at three wavelengths against Fig. 1 of Hernández-Aguayo et al. Keep these rates separate from the simulated infall speeds. Compare the three density maps in Fig. 5 and the radial velocities in Fig. 6 of Naidoo et al. Check the separate Virgo example against the cluster ranking in Pfeifer et al. After editorial review, continue with GalaxyDance and SONATA individually. Include the invitation on each new active or planned project.
+
+Review the links from Home to the named projects. From LUCID, trace the earlier work on observer location and constrained simulations. Each completed project should lead to its funder record, journal paper and an open manuscript at the relevant figure. Keep the date of the LUCID announcement until a public funding period is available.
 
 ## Scientific visuals and upkeep
 

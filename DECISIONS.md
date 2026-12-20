@@ -46,6 +46,11 @@
 - Keep a concise dated public CV. Generate the PDF at its established URL from the same content as the HTML. Retain the historical file for existing links, without directing visitors seeking the current CV to it.
 - Use one shared award record for each project in the CV and Projects. Link each completed award to a paper that acknowledges its support, including cases with other funders. Give LUCID the announcement date until the grant period is public. Recruitment remains on People under the existing expiry rule.
 
+### Project descriptions · 18 December 2026
+
+- Give the scientific question and the comparison that answers it. Use the existing award roles and dates. Distinguish the investigator’s contribution from the team’s result.
+- Keep the journal DOI and add a versioned open manuscript link with a figure number and PDF page. Check both the comparison sample and the acknowledgement before changing a result.
+
 ### LUCID · 19 December 2026
 
 - Illustrate LUCID with published work only. Keep the project description focused on the scientific question.
@@ -65,6 +70,23 @@
 - Hold the expansion history fixed in the opening comparison. Describe the peak of the mean pairwise infall speed across separations. The points refer to simulated dark matter particles.
 - Compare three simulation snapshots on the same velocity scale with scatter across the realisations. Give the numerical values alongside the markers and retain keyboard access without JavaScript.
 - Use redshift 0.3 to connect two different statistics. The mock survey measures the directional dependence of galaxy clustering. It is a separate study, with its own tracers and scale dependence. Avoid inferring a detection in observations or a direct conversion from infall speed to the clustering quadrupole.
+
+### LUSTRE · 20 December 2026
+
+- Start with Virgo to explain what a simulation of our own neighbourhood needs to reproduce. Credit the Polish and Potsdam teams and identify the lead author of each study.
+- Compare three density maps in the same frame. The arrows connect final positions of matched particles. Discuss the velocity comparison from the same simulations in the text and attribute the F5 discrepancy to the limitations of the reconstruction method.
+- Separate the Cosmicflows-2 gravity experiment from the Cosmicflows-3 cluster comparison. Give the per-cluster criterion, the number of simulations ranked and the distance between the simulated and observed positions of Virgo. Leave the knot in the first experiment unnamed.
+
+### Reading the gravity models · 20 December 2026
+
+- Give the physical motivation for the parameter choices before the VErTIGO results. Each family samples a smaller and a larger enhancement in the linear growth rate relative to GR. F5 and N1 came close at one wavelength. Their growth rates differ elsewhere.
+- Use one model key in both projects. F labels the absolute value of the present background field through a power of ten. N gives the crossover length in Hubble lengths. Keep the mathematical definitions and screening mechanisms available on demand.
+- Hold redshift fixed and change wavelength in the growth comparison. In the separate infall chart, change redshift and measure peak mean speed. Keep GR as the reference and the same colours for each model family. Link from LUSTRE to the growth example and explain the role of scale dependence in the reconstruction.
+
+### ELEPHANT in VErTIGO · 20 December 2026
+
+- Show the same field of view from three runs that share their initial conditions. Start with the GR density map. Give the reader a particular filament to follow before showing the F5 and N1 differences from GR.
+- Keep the original subtractions and explain their separate colour scale. The maps show the distribution of matter at one time. The following chart compares linear growth rates at different wavelengths. Keep the constrained Local Universe comparison in LUSTRE separate.
 
 ## 17 December 2026 — Papers and research
 

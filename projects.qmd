@@ -1,10 +1,12 @@
 ---
 title: "Research projects"
-description: "Selected grants and fellowships in computational cosmology, from galaxy motions to the structure of the Local Universe."
+description-meta: "Research led by Wojciech A. Hellwing on galaxy motions, dark matter and the Local Universe. Explore LUCID and five earlier projects, with papers, figures and funding records."
 smooth-scroll: false
 ---
 
-What can the motions of galaxies tell us about gravity? How does the cosmic web influence where galaxies form? I study these questions with support from the National Science Centre, Poland (NCN), and previously held a European Commission fellowship.
+We see the Universe from the Local Group, a small collection of galaxies that includes the Milky Way and Andromeda. How much does our vantage point influence what we infer about gravity and dark matter?
+
+The National Science Centre, Poland (NCN), and a Marie Skłodowska-Curie Individual Fellowship have supported my research on galaxy motions and the cosmic web.
 
 ## New award {#new-award}
 
@@ -38,7 +40,7 @@ Even with the same dark matter physics, the number of potential satellite hosts 
 
 ## Completed projects and fellowship {#completed-projects}
 
-Each paper listed below acknowledges the corresponding award. Several studies received support from more than one project.
+The papers below acknowledge the corresponding awards, often alongside other sources of support.
 
 ### {{< var awards.colab.name >}} — {{< var awards.colab.title >}} {#colab-cosmic-laboratory-for-baryons-and-dark-matter .award}
 
@@ -68,7 +70,17 @@ For these [predictions (Table 2, PDF)](https://arxiv.org/pdf/2212.05066v2#page=8
 
 **Can two universes expand at the same rate but pull matter together at different speeds?** In VErTIGO we compared simulations with the same expansion history and different laws of gravity. We followed how matter gathered into the cosmic web and asked what traces of that motion we could see in a galaxy survey.
 
-In a study led by Mariana Jaber, we used the growth of clustering to predict how fast pairs of dark matter particles approach one another. We tested this prediction in simulations by measuring the mean infall speed at different separations, after accounting for cosmic expansion.
+**What do F5 and N1 mean?** The letter identifies the theory and the digit selects a parameter value. We chose these values to explore how much faster structure could grow than in Einstein’s general relativity (GR). Within each family we tested a modest increase in the growth rate (F6 or N5) and a larger one (F5 or N1).
+
+{{< include _gravity-models.md >}}
+
+{{< include _elephant-web.md >}}
+
+The same filaments stand out in all three maps. Subtract the GR map and you can see where matter has gathered differently along them. How fast are the density fluctuations growing today?
+
+{{< include _gravity-growth.md >}}
+
+**How does faster growth affect motion?** In a study led by Mariana Jaber, we used the growth of clustering to predict how fast pairs of dark matter particles approach one another. We tested this prediction in simulations by measuring the mean infall speed at different separations, after accounting for cosmic expansion.
 
 At the present epoch, the peak of this curve exceeded the prediction of general relativity by **about 14% in F5** and **16% in N1**. For the weaker modifications of gravity, F6 and N5, the differences fell within the scatter among simulations.
 
@@ -86,9 +98,36 @@ In a study led by Jorge García-Farieta, we measured how galaxy clustering varie
 
 [{{< var awards.lustre.role >}} · {{< var awards.lustre.period >}}]{.award-role}
 
-How would nearby structures look if gravity differed from general relativity? With colleagues in Potsdam, we used observed galaxy motions to reconstruct the initial conditions for simulations of the Local Universe. We found that the assumed law of gravity matters even at this first step.
+**Can we make the Virgo cluster form in the right place?** A simulation can produce the right number of galaxy clusters and still put Virgo on the wrong side of the sky. In LUSTRE I led the Polish team working with colleagues at the Leibniz Institute for Astrophysics Potsdam to reconstruct our cosmic neighbourhood.
 
-[Constrained simulations — Naidoo et al. (2023)](https://doi.org/10.1103/PhysRevD.107.043533) · [MIMIC software](software.qmd#mimic)
+Gravity draws galaxies towards concentrations of matter. By measuring how galaxies move relative to the expansion of the Universe, we can work backwards to infer where matter was billions of years ago. We use this early map as the starting point for a simulation.
+
+**What happens if we change gravity?** The same galaxy motions can imply a different starting map. In a study led by Krishna Naidoo, we used the Cosmicflows-2 catalogue to test this idea. We tested the stronger variant from each of the two families studied in [VErTIGO](#vertigo-velocities-testing-gravity-and-cosmology). In **N1** gravity can spread into an extra dimension. In **F5** an extra field responds to spacetime curvature.
+
+<details class="gravity-recap">
+<summary>What do the numbers in N1 and F5 mean?</summary>
+
+{{< include _gravity-models.md >}}
+
+[Compare growth at three wavelengths](#gravity-growth)
+
+</details>
+
+Compare two runs with the same N1 gravity. Only the starting map changes.
+
+{{< include _lustre-maps.md >}}
+
+When we gave N1 the standard model’s starting map, clusters grew denser and voids emptier. When we reconstructed the map using N1 gravity, the simulated motions towards and away from us agreed with those in the standard model within 30 *h*⁻¹ Mpc of the observer.
+
+In N1 a single growth rate describes all the scales we used at a given epoch. In F5, structure grows at different rates on different scales. We approximated these rates by a single value when converting velocities into displacements. The resulting mismatch in radial velocities showed the limits of this approximation.
+
+[Related software, MIMIC](software.qmd#mimic)
+
+**How close did we get to Virgo?** In a separate study led by Simon Pfeifer, we ranked 100 simulations based on Cosmicflows-3. For each of 11 observed clusters, we asked how often a dark matter halo at least as massive as the simulated candidate would fall as close to the observed position by chance.
+
+In the highest-ranked simulation, that probability was below 5% for **9 of the 11 clusters**. Virgo was the closest match. The simulated cluster lay 1.83 *h*⁻¹ Mpc from its observed position, about one eighth of the distance from us to Virgo.
+
+[Pfeifer et al. (2023), MNRAS](https://doi.org/10.1093/mnras/stad1851) · [Observed and simulated clusters, Fig. 6 (PDF)](https://arxiv.org/pdf/2305.05694v1#page=8)
 
 {{< var awards.lustre.scheme >}} · [Grant {{< var awards.lustre.number >}}]({{< var awards.lustre.record >}})
 
@@ -96,9 +135,9 @@ How would nearby structures look if gravity differed from general relativity? Wi
 
 [{{< var awards.dance.role >}} · {{< var awards.dance.period >}}]{.award-role}
 
-A bulk flow measures the average motion of galaxies in a region. In simulations, observers in environments like our Local Group could measure bulk flows that differed by as much as 20% from those measured by randomly placed observers on scales up to 50 *h*⁻¹ Mpc.
+**Would a distant observer measure the same bulk flow as we do?** A bulk flow is the average motion of galaxies in a region relative to the cosmic expansion. We placed observers in simulations, some at random and others in environments like the Local Group. Those with a nearby cluster like Virgo measured a smaller median bulk flow than the random observers. The difference reached about 20% on scales below 50 *h*⁻¹ Mpc. Without the nearby cluster, the effect changed sign.
 
-[Uneven flows — Hellwing, Bilicki & Libeskind (2018)](https://doi.org/10.1103/PhysRevD.97.103519) · [CORDIS results](https://cordis.europa.eu/project/id/748525/results)
+[Hellwing, Bilicki & Libeskind (2018), Physical Review D](https://doi.org/10.1103/PhysRevD.97.103519) · [Observer locations, Fig. 6 (PDF)](https://arxiv.org/pdf/1802.03391v1#page=11) · [CORDIS results](https://cordis.europa.eu/project/id/748525/results)
 
 {{< var awards.dance.scheme >}} · [Grant agreement {{< var awards.dance.number >}}]({{< var awards.dance.record >}})
 
@@ -106,9 +145,9 @@ A bulk flow measures the average motion of galaxies in a region. In simulations,
 
 [{{< var awards.sonata.role >}} · {{< var awards.sonata.period >}}]{.award-role}
 
-Could the motion of galaxies through the cosmic web reveal departures from general relativity? In simulations, we found that the spread in relative velocities along the line of sight was particularly sensitive to changes in gravity. We proposed ways to look for this effect in galaxy surveys.
+**What can we learn from the scatter in galaxy motions?** I led a study in which we compared pairs of galaxies at the same separation in mock catalogues. In the F4 model of modified gravity, the mean infall speed differed appreciably from the prediction of general relativity only over a limited range of separations. The spread in relative velocities along the line of sight differed across the full range. To apply this test to surveys, we need to model how galaxies populate dark matter haloes.
 
-[Galaxy velocities and modified gravity — Hellwing et al. (2014)](https://doi.org/10.1103/PhysRevLett.112.221102)
+[Hellwing et al. (2014), Physical Review Letters](https://doi.org/10.1103/PhysRevLett.112.221102) · [Mean motion and velocity dispersion, Fig. 1 (PDF)](https://arxiv.org/pdf/1401.0706v3#page=2)
 
 {{< var awards.sonata.scheme >}} · [Grant {{< var awards.sonata.number >}}]({{< var awards.sonata.record >}})
 
